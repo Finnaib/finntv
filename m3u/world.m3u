@@ -1104,365 +1104,695 @@ http://mhav1.com:2095/live/ht2990/742579548/206465.ts
 # Canada
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="CAN: TSN Sport 1" tvg-logo="" group-title="Canada",CAN: TSN Sport 1
-http://mhav1.com:2095/live/ht2990/742579548/110425.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: 3ABN Canada" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: 3ABN Canada
+http://mhav1.com:2095/live/ht2990/742579548/301078.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="CAN: TSN Sport4" tvg-logo="" group-title="Canada",CAN: TSN Sport4
-http://mhav1.com:2095/live/ht2990/742579548/110459.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: A&E" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/13f04ed1fed1952011a48330beac26e9.png" group-title="Canada",CA: A&E
+http://mhav1.com:2095/live/ht2990/742579548/301023.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA]  Global Halifax HD" tvg-logo="" group-title="Canada",[CA]  Global Halifax HD
-http://mhav1.com:2095/live/ht2990/742579548/57695.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: ABC EAST" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: ABC EAST
+http://mhav1.com:2095/live/ht2990/742579548/301011.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] A&E FHD" tvg-logo="" group-title="Canada",[CA] A&E FHD
-http://mhav1.com:2095/live/ht2990/742579548/57755.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: ABC Spark" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/04f43391b1d803993bba912b8702656b.jpg" group-title="Canada",CA: ABC Spark
+http://mhav1.com:2095/live/ht2990/742579548/301108.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] ABC HD" tvg-logo="" group-title="Canada",[CA] ABC HD
-http://mhav1.com:2095/live/ht2990/742579548/57754.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: AMC" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/d43019d899bda40802bf0fa6e3d8666f.png" group-title="Canada",CA: AMC
+http://mhav1.com:2095/live/ht2990/742579548/301106.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] ABC SPARK FHD" tvg-logo="" group-title="Canada",[CA] ABC SPARK FHD
-http://mhav1.com:2095/live/ht2990/742579548/57753.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: AMI" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-01/fd7bc52123a5ed88106e7749f026477e.png" group-title="Canada",CA: AMI
+http://mhav1.com:2095/live/ht2990/742579548/301009.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] ADULT SWIM HD" tvg-logo="" group-title="Canada",[CA] ADULT SWIM HD
-http://mhav1.com:2095/live/ht2990/742579548/57752.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: ANIMAL PLANET" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/817e7fdec49c50192f11ad1039a5273a.png" group-title="Canada",CA: ANIMAL PLANET
+http://mhav1.com:2095/live/ht2990/742579548/301030.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] AMC FHD" tvg-logo="" group-title="Canada",[CA] AMC FHD
-http://mhav1.com:2095/live/ht2990/742579548/57750.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: APTN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/d883d25d7029235c8181aac6dba1b609.png" group-title="Canada",CA: APTN
+http://mhav1.com:2095/live/ht2990/742579548/301076.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] AMI HD" tvg-logo="" group-title="Canada",[CA] AMI HD
-http://mhav1.com:2095/live/ht2990/742579548/57749.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Addik TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5e861a3a513d7a067771e58d8a6f10ca.png" group-title="Canada",CA: Addik TV
+http://mhav1.com:2095/live/ht2990/742579548/301107.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Aptn HD" tvg-logo="" group-title="Canada",[CA] Aptn HD
-http://mhav1.com:2095/live/ht2990/742579548/57748.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Adult Swim" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/d5c58112babfd62f5385d2340fbea818.png" group-title="Canada",CA: Adult Swim
+http://mhav1.com:2095/live/ht2990/742579548/301077.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] BBC NEWS HD" tvg-logo="" group-title="Canada",[CA] BBC NEWS HD
-http://mhav1.com:2095/live/ht2990/742579548/57474.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Amazing Discoveries TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-09/28a7a07ed9751e124265b7a53ffaacab.png" group-title="Canada",CA: Amazing Discoveries TV
+http://mhav1.com:2095/live/ht2990/742579548/301010.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] BBC Toronto Gaunda Punjab" tvg-logo="" group-title="Canada",[CA] BBC Toronto Gaunda Punjab
-http://mhav1.com:2095/live/ht2990/742579548/57746.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Antena TV" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Antena TV
+http://mhav1.com:2095/live/ht2990/742579548/301008.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] BBC WORLD NEWS HD" tvg-logo="" group-title="Canada",[CA] BBC WORLD NEWS HD
-http://mhav1.com:2095/live/ht2990/742579548/57745.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: BBC EARTH" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: BBC EARTH
+http://mhav1.com:2095/live/ht2990/742579548/301007.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] BNN HD" tvg-logo="" group-title="Canada",[CA] BNN HD
-http://mhav1.com:2095/live/ht2990/742579548/57741.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: BBC NEWS" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-11/2bb9178c3b382ede798b6693317a7e11.svg" group-title="Canada",CA: BBC NEWS
+http://mhav1.com:2095/live/ht2990/742579548/301157.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] BRAVO HD" tvg-logo="" group-title="Canada",[CA] BRAVO HD
-http://mhav1.com:2095/live/ht2990/742579548/57740.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: BNN Bloomberg" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/52586ab40772d1a469e5e0b022d8e6b2.png" group-title="Canada",CA: BNN Bloomberg
+http://mhav1.com:2095/live/ht2990/742579548/301156.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Bloomberg Television" tvg-logo="" group-title="Canada",[CA] Bloomberg Television
-http://mhav1.com:2095/live/ht2990/742579548/57742.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Banning City TV" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Banning City TV
+http://mhav1.com:2095/live/ht2990/742579548/301075.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CASA" tvg-logo="" group-title="Canada",[CA] CASA
-http://mhav1.com:2095/live/ht2990/742579548/57727.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Boomerang" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-02/37fb9ff0d4303788cc397af7c35d6048.svg" group-title="Canada",CA: Boomerang
+http://mhav1.com:2095/live/ht2990/742579548/301006.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC CALGARY HD" tvg-logo="" group-title="Canada",[CA] CBC CALGARY HD
-http://mhav1.com:2095/live/ht2990/742579548/57726.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Bravo" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-07/7780fa06ed8402a887f84d992bc6d565.svg" group-title="Canada",CA: Bravo
+http://mhav1.com:2095/live/ht2990/742579548/301074.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC CHARLOTTETOWN HD" tvg-logo="" group-title="Canada",[CA] CBC CHARLOTTETOWN HD
-http://mhav1.com:2095/live/ht2990/742579548/57724.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Calgary" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/58e257b26be174adbb29e6b9dfadd1d9.jpeg" group-title="Canada",CA: CBC Calgary
+http://mhav1.com:2095/live/ht2990/742579548/301155.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Central HD" tvg-logo="" group-title="Canada",[CA] CBC Central HD
-http://mhav1.com:2095/live/ht2990/742579548/57725.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Charlottetown" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/7b13ad87ed3364875ed9954dd3462bc9.png" group-title="Canada",CA: CBC Charlottetown
+http://mhav1.com:2095/live/ht2990/742579548/301154.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Eastern HD" tvg-logo="" group-title="Canada",[CA] CBC Eastern HD
-http://mhav1.com:2095/live/ht2990/742579548/57723.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Edmonton" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/73e7c6cc648cb12b171877ee909b9103.png" group-title="Canada",CA: CBC Edmonton
+http://mhav1.com:2095/live/ht2990/742579548/301153.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Edmonton" tvg-logo="" group-title="Canada",[CA] CBC Edmonton
-http://mhav1.com:2095/live/ht2990/742579548/57722.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Fredericton" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-09/20c9663c8748c74238007f51a93bec25.png" group-title="Canada",CA: CBC Fredericton
+http://mhav1.com:2095/live/ht2990/742579548/301152.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC HALIFAX HD" tvg-logo="" group-title="Canada",[CA] CBC HALIFAX HD
-http://mhav1.com:2095/live/ht2990/742579548/57721.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Halifax" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/4765eb0aaac8bbd3d7b9db04ab97edac.jpeg" group-title="Canada",CA: CBC Halifax
+http://mhav1.com:2095/live/ht2990/742579548/301151.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC NOVA SCOTIA" tvg-logo="" group-title="Canada",[CA] CBC NOVA SCOTIA
-http://mhav1.com:2095/live/ht2990/742579548/57719.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Montreal" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/26fc9af487741d6560e4a951a19c76b9.png" group-title="Canada",CA: CBC Montreal
+http://mhav1.com:2095/live/ht2990/742579548/301150.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC News Network HD" tvg-logo="" group-title="Canada",[CA] CBC News Network HD
-http://mhav1.com:2095/live/ht2990/742579548/57720.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC News Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/db9b59c7a813e74b52ebd8a0d835481b.png" group-title="Canada",CA: CBC News Network
+http://mhav1.com:2095/live/ht2990/742579548/301149.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC OTTAWA HD" tvg-logo="" group-title="Canada",[CA] CBC OTTAWA HD
-http://mhav1.com:2095/live/ht2990/742579548/57718.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Ottawa" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/5fd89013e269a050b82255f941ef26d6.png" group-title="Canada",CA: CBC Ottawa
+http://mhav1.com:2095/live/ht2990/742579548/301148.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC REGINA HD" tvg-logo="" group-title="Canada",[CA] CBC REGINA HD
-http://mhav1.com:2095/live/ht2990/742579548/57717.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Regina" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/9315a6c41dd692a09cc24a33e5d2d02d.png" group-title="Canada",CA: CBC Regina
+http://mhav1.com:2095/live/ht2990/742579548/301147.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Toronto" tvg-logo="" group-title="Canada",[CA] CBC Toronto
-http://mhav1.com:2095/live/ht2990/742579548/57715.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC ST Johns" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-09/752e60bbb0cc3e78bf8a19227dab94c4.png" group-title="Canada",CA: CBC ST Johns
+http://mhav1.com:2095/live/ht2990/742579548/301146.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Toronto (CBLT)" tvg-logo="" group-title="Canada",[CA] CBC Toronto (CBLT)
-http://mhav1.com:2095/live/ht2990/742579548/57714.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Toronto" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/fa9327f7cb5583629396952f0ae9e322.jpeg" group-title="Canada",CA: CBC Toronto
+http://mhav1.com:2095/live/ht2990/742579548/301145.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC VANCOUVER" tvg-logo="" group-title="Canada",[CA] CBC VANCOUVER
-http://mhav1.com:2095/live/ht2990/742579548/57713.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Vancouver" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/15b918aaca645fce480a51cad2f0a66f.jpeg" group-title="Canada",CA: CBC Vancouver
+http://mhav1.com:2095/live/ht2990/742579548/301144.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC WINNIPEG HD" tvg-logo="" group-title="Canada",[CA] CBC WINNIPEG HD
-http://mhav1.com:2095/live/ht2990/742579548/57710.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Windsor" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/7d8041e50848d09cf7ee9bcf3c38560d.png" group-title="Canada",CA: CBC Windsor
+http://mhav1.com:2095/live/ht2990/742579548/301143.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Windsor" tvg-logo="" group-title="Canada",[CA] CBC Windsor
-http://mhav1.com:2095/live/ht2990/742579548/57711.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Winnipeg CBWT DT" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/3ca44df3a29a8b4cfe85c76ad9c39dde.jpg" group-title="Canada",CA: CBC Winnipeg CBWT DT
+http://mhav1.com:2095/live/ht2990/742579548/301142.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CBC Yellowknife HD" tvg-logo="" group-title="Canada",[CA] CBC Yellowknife HD
-http://mhav1.com:2095/live/ht2990/742579548/57709.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBC Yellowknife" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/81115b28db83ecf8045e9fad97115916.jpg" group-title="Canada",CA: CBC Yellowknife
+http://mhav1.com:2095/live/ht2990/742579548/301005.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CHCH FHD" tvg-logo="" group-title="Canada",[CA] CHCH FHD
-http://mhav1.com:2095/live/ht2990/742579548/57708.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CBS East" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/2bacaec436582655a0c7820a72d32a1b.png" group-title="Canada",CA: CBS East
+http://mhav1.com:2095/live/ht2990/742579548/301141.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CITY TORONTO" tvg-logo="" group-title="Canada",[CA] CITY TORONTO
-http://mhav1.com:2095/live/ht2990/742579548/57704.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CHCH TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/ed8c102a6fe6661792083b721edca5b2.png" group-title="Canada",CA: CHCH TV
+http://mhav1.com:2095/live/ht2990/742579548/301140.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CITY TV HD" tvg-logo="" group-title="Canada",[CA] CITY TV HD
-http://mhav1.com:2095/live/ht2990/742579548/57703.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CMT Canada" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-06/e6b9d3f12a18bc5bd361aee5afcd623b.png" group-title="Canada",CA: CMT Canada
+http://mhav1.com:2095/live/ht2990/742579548/301067.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CMT HD" tvg-logo="" group-title="Canada",[CA] CMT HD
-http://mhav1.com:2095/live/ht2990/742579548/57699.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CNBC" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/5a32a5ed3d3dd459f7ab61ba806ba506.svg" group-title="Canada",CA: CNBC
+http://mhav1.com:2095/live/ht2990/742579548/301000.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CNBC HD" tvg-logo="" group-title="Canada",[CA] CNBC HD
-http://mhav1.com:2095/live/ht2990/742579548/57698.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CNN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/eeb470948d2348b6f6fddf49375b86ab.png" group-title="Canada",CA: CNN
+http://mhav1.com:2095/live/ht2990/742579548/301137.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CNN HD" tvg-logo="" group-title="Canada",[CA] CNN HD
-http://mhav1.com:2095/live/ht2990/742579548/57697.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CP 24" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/1fca600f2e44ea27e7bf259c55fc81ba.png" group-title="Canada",CA: CP 24
+http://mhav1.com:2095/live/ht2990/742579548/301136.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CNN INTERNATIONAL HD" tvg-logo="" group-title="Canada",[CA] CNN INTERNATIONAL HD
-http://mhav1.com:2095/live/ht2990/742579548/57696.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CPAC" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/4363c1bc496c270f40b699ea7344e33d.png" group-title="Canada",CA: CPAC
+http://mhav1.com:2095/live/ht2990/742579548/301064.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CP24 HD" tvg-logo="" group-title="Canada",[CA] CP24 HD
-http://mhav1.com:2095/live/ht2990/742579548/57689.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/b4734eb5f62a306273a572dc9926feb3.png" group-title="Canada",CA: CTV
+http://mhav1.com:2095/live/ht2990/742579548/301135.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CRAVE 1 | HD" tvg-logo="" group-title="Canada",[CA] CRAVE 1 | HD
-http://mhav1.com:2095/live/ht2990/742579548/57685.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/88919c0e9383e36349b19128fe4cedcf.png" group-title="Canada",CA: CTV 2
+http://mhav1.com:2095/live/ht2990/742579548/301063.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CRAVE 2 HD" tvg-logo="" group-title="Canada",[CA] CRAVE 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/57684.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV 2 Atlantic" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/f73abd6c1c908aa48229ef1e81d80097.png" group-title="Canada",CA: CTV 2 Atlantic
+http://mhav1.com:2095/live/ht2990/742579548/301134.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CRAVE 3 HD" tvg-logo="" group-title="Canada",[CA] CRAVE 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/57682.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV 2 Barrie" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/92ba2cad2219cb24d623da9841753dd1.png" group-title="Canada",CA: CTV 2 Barrie
+http://mhav1.com:2095/live/ht2990/742579548/301133.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CRAVE 4 HD" tvg-logo="" group-title="Canada",[CA] CRAVE 4 HD
-http://mhav1.com:2095/live/ht2990/742579548/57681.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV 2 London" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/514e7eb73d98fe8cde00505defe96972.png" group-title="Canada",CA: CTV 2 London
+http://mhav1.com:2095/live/ht2990/742579548/301132.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CRIME & INVESTIGATION HD" tvg-logo="" group-title="Canada",[CA] CRIME & INVESTIGATION HD
-http://mhav1.com:2095/live/ht2990/742579548/57680.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV 2 Ottawa" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: CTV 2 Ottawa
+http://mhav1.com:2095/live/ht2990/742579548/300999.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV 2" tvg-logo="" group-title="Canada",[CA] CTV 2
-http://mhav1.com:2095/live/ht2990/742579548/57678.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Calgary" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-01/6a23585c77d577bed549a5ec5fe325f1.png" group-title="Canada",CA: CTV Calgary
+http://mhav1.com:2095/live/ht2990/742579548/300998.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV 2 VANCOUVER HD" tvg-logo="" group-title="Canada",[CA] CTV 2 VANCOUVER HD
-http://mhav1.com:2095/live/ht2990/742579548/57677.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Comedy Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/b7a6d51c17e5ea3245e89ba0573e6076.png" group-title="Canada",CA: CTV Comedy Channel
+http://mhav1.com:2095/live/ht2990/742579548/301101.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV Comedy Channel" tvg-logo="" group-title="Canada",[CA] CTV Comedy Channel
-http://mhav1.com:2095/live/ht2990/742579548/57694.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Drama Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/427f8f5d125aaafe6c07f378fec9a1b9.png" group-title="Canada",CA: CTV Drama Channel
+http://mhav1.com:2095/live/ht2990/742579548/301100.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV DRAMA Channel" tvg-logo="" group-title="Canada",[CA] CTV DRAMA Channel
-http://mhav1.com:2095/live/ht2990/742579548/57676.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Halifax" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-09/5243aadaaf8ecce2385fe6a222b55386.png" group-title="Canada",CA: CTV Halifax
+http://mhav1.com:2095/live/ht2990/742579548/300997.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV DRAMA FHD" tvg-logo="" group-title="Canada",[CA] CTV DRAMA FHD
-http://mhav1.com:2095/live/ht2990/742579548/57675.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Kitchener" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/3bd41d59d3e4be80c3985a4fe00ea338.png" group-title="Canada",CA: CTV Kitchener
+http://mhav1.com:2095/live/ht2990/742579548/301062.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV HALIFAX" tvg-logo="" group-title="Canada",[CA] CTV HALIFAX
-http://mhav1.com:2095/live/ht2990/742579548/57674.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Life Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-10/e6405935749485e9a0a371a301bc0a3e.svg" group-title="Canada",CA: CTV Life Channel
+http://mhav1.com:2095/live/ht2990/742579548/301099.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV Montreal HD" tvg-logo="" group-title="Canada",[CA] CTV Montreal HD
-http://mhav1.com:2095/live/ht2990/742579548/57672.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Montreal" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/349a86779758014d3487a70c7a8a33a7.png" group-title="Canada",CA: CTV Montreal
+http://mhav1.com:2095/live/ht2990/742579548/300996.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV News Newtork HD" tvg-logo="" group-title="Canada",[CA] CTV News Newtork HD
-http://mhav1.com:2095/live/ht2990/742579548/57671.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV News Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/d8b981e43a3201ced02c6986fd1baea0.png" group-title="Canada",CA: CTV News Channel
+http://mhav1.com:2095/live/ht2990/742579548/301131.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV Ottawa 1 HD" tvg-logo="" group-title="Canada",[CA] CTV Ottawa 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/57670.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Ottawa" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: CTV Ottawa
+http://mhav1.com:2095/live/ht2990/742579548/300995.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] CTV sci-fi HD" tvg-logo="" group-title="Canada",[CA] CTV sci-fi HD
-http://mhav1.com:2095/live/ht2990/742579548/57668.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Toronto" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/4473c97c2f845834909b6dfbdae68958.png" group-title="Canada",CA: CTV Toronto
+http://mhav1.com:2095/live/ht2990/742579548/301130.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Cartoon Network HD" tvg-logo="" group-title="Canada",[CA] Cartoon Network HD
-http://mhav1.com:2095/live/ht2990/742579548/57728.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Vancouver" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/0cec0325ad8b069dec3a0b4c4db3eda9.png" group-title="Canada",CA: CTV Vancouver
+http://mhav1.com:2095/live/ht2990/742579548/300994.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Crime+ Investigation HD" tvg-logo="" group-title="Canada",[CA] Crime+ Investigation HD
-http://mhav1.com:2095/live/ht2990/742579548/57679.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV Wild Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-12/af0a6f0fc5f09d2e56bedf95ed53f665.png" group-title="Canada",CA: CTV Wild Channel
+http://mhav1.com:2095/live/ht2990/742579548/301029.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] DISNEY JR HD" tvg-logo="" group-title="Canada",[CA] DISNEY JR HD
-http://mhav1.com:2095/live/ht2990/742579548/57657.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CTV sci-fi" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/b0de99132f443e1a81aa2b565cd58243.png" group-title="Canada",CA: CTV sci-fi
+http://mhav1.com:2095/live/ht2990/742579548/301098.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] DOCUMENTARY Channel" tvg-logo="" group-title="Canada",[CA] DOCUMENTARY Channel
-http://mhav1.com:2095/live/ht2990/742579548/57650.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Canal D" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/e0dc4d1cfc8f6a928da4f99a1d5ff354.png" group-title="Canada",CA: Canal D
+http://mhav1.com:2095/live/ht2990/742579548/301022.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Discovery Velocity HD" tvg-logo="" group-title="Canada",[CA] Discovery Velocity HD
-http://mhav1.com:2095/live/ht2990/742579548/57659.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Canal Vie (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/f31e84e7ebc934992b591ab161250d8b.jpg" group-title="Canada",CA: Canal Vie (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301073.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] E! FHD" tvg-logo="" group-title="Canada",[CA] E! FHD
-http://mhav1.com:2095/live/ht2990/742579548/57647.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Carlsbad City TV Channel (Carlsbad CA)" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Carlsbad City TV Channel (Carlsbad CA)
+http://mhav1.com:2095/live/ht2990/742579548/301072.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] EVASION HD" tvg-logo="" group-title="Canada",[CA] EVASION HD
-http://mhav1.com:2095/live/ht2990/742579548/57645.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cartoon Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/99c3edcb269c216e26bc148281cce876.png" group-title="Canada",CA: Cartoon Network
+http://mhav1.com:2095/live/ht2990/742579548/301197.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] EWTN Canada" tvg-logo="" group-title="Canada",[CA] EWTN Canada
-http://mhav1.com:2095/live/ht2990/742579548/57644.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Casa (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/7d766ce664312ef4c23150ebb5f34c7e.png" group-title="Canada",CA: Casa (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301071.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] EWTN TV" tvg-logo="" group-title="Canada",[CA] EWTN TV
-http://mhav1.com:2095/live/ht2990/742579548/57643.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cinevault 80s" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Cinevault 80s
+http://mhav1.com:2095/live/ht2990/742579548/301004.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Family Jr HD" tvg-logo="" group-title="Canada",[CA] Family Jr HD
-http://mhav1.com:2095/live/ht2990/742579548/57640.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cinevault Classics" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Cinevault Classics
+http://mhav1.com:2095/live/ht2990/742579548/301003.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Fight Network" tvg-logo="" group-title="Canada",[CA] Fight Network
-http://mhav1.com:2095/live/ht2990/742579548/57472.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cinevault Murder and Mayhem" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Cinevault Murder and Mayhem
+http://mhav1.com:2095/live/ht2990/742579548/301002.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Fr: LCN" tvg-logo="" group-title="Canada",[CA] Fr: LCN
-http://mhav1.com:2095/live/ht2990/742579548/3638.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cinevault Westerns" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Cinevault Westerns
+http://mhav1.com:2095/live/ht2990/742579548/301001.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Game TV" tvg-logo="" group-title="Canada",[CA] Game TV
-http://mhav1.com:2095/live/ht2990/742579548/88652.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: City TV" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: City TV
+http://mhav1.com:2095/live/ht2990/742579548/301070.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] HGTV HD" tvg-logo="" group-title="Canada",[CA] HGTV HD
-http://mhav1.com:2095/live/ht2990/742579548/57614.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CityNews" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/a9d568e014df30f63844cfa974f83306.png" group-title="Canada",CA: CityNews
+http://mhav1.com:2095/live/ht2990/742579548/301139.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] HLN HD" tvg-logo="" group-title="Canada",[CA] HLN HD
-http://mhav1.com:2095/live/ht2990/742579548/57608.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: CityNews Toronto" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/2bc7a5ae342739230d452248505d37e2.svg" group-title="Canada",CA: CityNews Toronto
+http://mhav1.com:2095/live/ht2990/742579548/301138.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] History Channel HD" tvg-logo="" group-title="Canada",[CA] History Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/57609.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Citytv Montreal" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/e975e1490c1060f0a850eb03b17e49a6.png" group-title="Canada",CA: Citytv Montreal
+http://mhav1.com:2095/live/ht2990/742579548/301069.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] ICI RDI" tvg-logo="" group-title="Canada",[CA] ICI RDI
-http://mhav1.com:2095/live/ht2990/742579548/3637.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Citytv Toronto" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-11/f70ec1717d774e2802169567b5bebaeb.png" group-title="Canada",CA: Citytv Toronto
+http://mhav1.com:2095/live/ht2990/742579548/301068.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] ICI VANCOUVER HD" tvg-logo="" group-title="Canada",[CA] ICI VANCOUVER HD
-http://mhav1.com:2095/live/ht2990/742579548/57470.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cooking Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-08/aef23b9772229ef5d5fc459621cb7b8f.png" group-title="Canada",CA: Cooking Channel
+http://mhav1.com:2095/live/ht2990/742579548/301066.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] LIFETIME MOVIE NETWORK HD" tvg-logo="" group-title="Canada",[CA] LIFETIME MOVIE NETWORK HD
-http://mhav1.com:2095/live/ht2990/742579548/57588.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cottage Life TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5890bc3d04644de5d9f25db5e70ef6ca.png" group-title="Canada",CA: Cottage Life TV
+http://mhav1.com:2095/live/ht2990/742579548/301065.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] LOVE NATURE HD" tvg-logo="" group-title="Canada",[CA] LOVE NATURE HD
-http://mhav1.com:2095/live/ht2990/742579548/57585.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Crave 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/1a903915785d960fc87d74ddfe8ae64d.png" group-title="Canada",CA: Crave 1
+http://mhav1.com:2095/live/ht2990/742579548/301105.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] MSNBC HD" tvg-logo="" group-title="Canada",[CA] MSNBC HD
-http://mhav1.com:2095/live/ht2990/742579548/57473.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Crave 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/3afd1ea1bddb07b12b272ada37f7a39b.png" group-title="Canada",CA: Crave 2
+http://mhav1.com:2095/live/ht2990/742579548/301104.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] MTV 2 HD" tvg-logo="" group-title="Canada",[CA] MTV 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/57577.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Crave 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/a2805980b00534b6930ef68ff2620465.png" group-title="Canada",CA: Crave 3
+http://mhav1.com:2095/live/ht2990/742579548/301103.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] MTV Live" tvg-logo="" group-title="Canada",[CA] MTV Live
-http://mhav1.com:2095/live/ht2990/742579548/57576.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Crave 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/fad5d7643894ac39f7d5849c768a8adb.jpg" group-title="Canada",CA: Crave 4
+http://mhav1.com:2095/live/ht2990/742579548/301102.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] MaX" tvg-logo="" group-title="Canada",[CA] MaX
-http://mhav1.com:2095/live/ht2990/742579548/57583.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Crime+ Investigation" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/8c9b3be2b2a9adbc0d2cb66a8be494b6.png" group-title="Canada",CA: Crime+ Investigation
+http://mhav1.com:2095/live/ht2990/742579548/301021.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] NFL Network HD" tvg-logo="" group-title="Canada",[CA] NFL Network HD
-http://mhav1.com:2095/live/ht2990/742579548/57477.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: DAZN 4" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: DAZN 4
+http://mhav1.com:2095/live/ht2990/742579548/300992.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] QVTV" tvg-logo="" group-title="Canada",[CA] QVTV
-http://mhav1.com:2095/live/ht2990/742579548/57558.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Daystar TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-04/fceeadceec8492bdbad7929f49f0d94a.png" group-title="Canada",CA: Daystar TV
+http://mhav1.com:2095/live/ht2990/742579548/300993.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] RDS 2 (FR)" tvg-logo="" group-title="Canada",[CA] RDS 2 (FR)
-http://mhav1.com:2095/live/ht2990/742579548/57480.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: DejaView" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/f4cb78dffe82ba8298c5e22b7d403b19.png" group-title="Canada",CA: DejaView
+http://mhav1.com:2095/live/ht2990/742579548/301061.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] RDS HD" tvg-logo="" group-title="Canada",[CA] RDS HD
-http://mhav1.com:2095/live/ht2990/742579548/57469.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Discovery Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-12/3fc6435bcba845e5eb3459393b2b3e14.png" group-title="Canada",CA: Discovery Channel
+http://mhav1.com:2095/live/ht2990/742579548/301020.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] RDS INFO" tvg-logo="" group-title="Canada",[CA] RDS INFO
-http://mhav1.com:2095/live/ht2990/742579548/57475.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Discovery Science" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/8b518ca76ae985c61a9723de69ac1132.jpg" group-title="Canada",CA: Discovery Science
+http://mhav1.com:2095/live/ht2990/742579548/301019.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SPORTSNET ONTARIO HD" tvg-logo="" group-title="Canada",[CA] SPORTSNET ONTARIO HD
-http://mhav1.com:2095/live/ht2990/742579548/57541.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Discovery Velocity" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/897f255af4614ec1b651200fcce5bb5d.png" group-title="Canada",CA: Discovery Velocity
+http://mhav1.com:2095/live/ht2990/742579548/301018.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] STARZ 2  HD" tvg-logo="" group-title="Canada",[CA] STARZ 2  HD
-http://mhav1.com:2095/live/ht2990/742579548/57529.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5cd2618cbbf8039811d0e52a037bcfba.png" group-title="Canada",CA: Disney Channel
+http://mhav1.com:2095/live/ht2990/742579548/301196.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SUPER CHANNEL 1" tvg-logo="" group-title="Canada",[CA] SUPER CHANNEL 1
-http://mhav1.com:2095/live/ht2990/742579548/57528.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney Junior (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9f57e3bc438fc8a83d70ffb611831921.png" group-title="Canada",CA: Disney Junior (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301195.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SUPER SPORTS CH 436" tvg-logo="" group-title="Canada",[CA] SUPER SPORTS CH 436
-http://mhav1.com:2095/live/ht2990/742579548/57518.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney XD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9e9bef84f3c14025b4d62cc92a3641c0.png" group-title="Canada",CA: Disney XD
+http://mhav1.com:2095/live/ht2990/742579548/301194.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Spike ( Paramount ) HD" tvg-logo="" group-title="Canada",[CA] Spike ( Paramount ) HD
-http://mhav1.com:2095/live/ht2990/742579548/57548.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Dtour" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/de03e1ea5fabaedb85c44c4d2545ba1b.png" group-title="Canada",CA: Dtour
+http://mhav1.com:2095/live/ht2990/742579548/301060.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SportsNet 360 HD" tvg-logo="" group-title="Canada",[CA] SportsNet 360 HD
-http://mhav1.com:2095/live/ht2990/742579548/57545.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: E!" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5b9e58eefcc7e4b9ee69cc4596a86e6c.png" group-title="Canada",CA: E!
+http://mhav1.com:2095/live/ht2990/742579548/301059.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SportsNet East HD" tvg-logo="" group-title="Canada",[CA] SportsNet East HD
-http://mhav1.com:2095/live/ht2990/742579548/57544.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Elle Fictions" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/f6cecbe1fd5b48458815b21eccaf7afd.jpg" group-title="Canada",CA: Elle Fictions
+http://mhav1.com:2095/live/ht2990/742579548/301058.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SportsNet One HD" tvg-logo="" group-title="Canada",[CA] SportsNet One HD
-http://mhav1.com:2095/live/ht2990/742579548/57542.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Evasion" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/89396379f2695555149936d962bfa698.png" group-title="Canada",CA: Evasion
+http://mhav1.com:2095/live/ht2990/742579548/301017.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] SportsNet Pacific FHD" tvg-logo="" group-title="Canada",[CA] SportsNet Pacific FHD
-http://mhav1.com:2095/live/ht2990/742579548/57540.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: FXX" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/88ebcce98c124546e1f730a659a9d30f.png" group-title="Canada",CA: FXX
+http://mhav1.com:2095/live/ht2990/742579548/301055.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Super Ecran 1" tvg-logo="" group-title="Canada",[CA] Super Ecran 1
-http://mhav1.com:2095/live/ht2990/742579548/57527.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Fight Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2020-07/0acf73a8d84e27437ea2ec13b3576666.png" group-title="Canada",CA: Fight Network
+http://mhav1.com:2095/live/ht2990/742579548/301186.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Super Ecran 2" tvg-logo="" group-title="Canada",[CA] Super Ecran 2
-http://mhav1.com:2095/live/ht2990/742579548/57526.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/1843b3b1749bb1936f483a6f985873d9.png" group-title="Canada",CA: Food Network
+http://mhav1.com:2095/live/ht2990/742579548/301057.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Super Ecran 3" tvg-logo="" group-title="Canada",[CA] Super Ecran 3
-http://mhav1.com:2095/live/ht2990/742579548/57525.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Fox 6" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Fox 6
+http://mhav1.com:2095/live/ht2990/742579548/300991.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Super Ecran 4" tvg-logo="" group-title="Canada",[CA] Super Ecran 4
-http://mhav1.com:2095/live/ht2990/742579548/57524.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Fox News Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/36f6d165abaa55129f68334fe3fc14a9.png" group-title="Canada",CA: Fox News Channel
+http://mhav1.com:2095/live/ht2990/742579548/301129.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Super Sports CH 432" tvg-logo="" group-title="Canada",[CA] Super Sports CH 432
-http://mhav1.com:2095/live/ht2990/742579548/57520.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Frissons TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/92f77e3fdb19b9074538246275bdf10d.png" group-title="Canada",CA: Frissons TV
+http://mhav1.com:2095/live/ht2990/742579548/301056.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TCM HD" tvg-logo="" group-title="Canada",[CA] TCM HD
-http://mhav1.com:2095/live/ht2990/742579548/57514.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: GLOBAL TV VANCOUVER" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: GLOBAL TV VANCOUVER
+http://mhav1.com:2095/live/ht2990/742579548/301115.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TELE QUEBEC" tvg-logo="" group-title="Canada",[CA] TELE QUEBEC
-http://mhav1.com:2095/live/ht2990/742579548/57471.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Game Show Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/94d89e035d884893edf6b49133251f70.png" group-title="Canada",CA: Game Show Network
+http://mhav1.com:2095/live/ht2990/742579548/301054.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TLC HD" tvg-logo="" group-title="Canada",[CA] TLC HD
-http://mhav1.com:2095/live/ht2990/742579548/57508.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Game TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/c8bc78cc10fa1f11435424432b75fc2f.png" group-title="Canada",CA: Game TV
+http://mhav1.com:2095/live/ht2990/742579548/301053.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TREEHOUSE HD" tvg-logo="" group-title="Canada",[CA] TREEHOUSE HD
-http://mhav1.com:2095/live/ht2990/742579548/57504.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV BC" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/82e7b190ca4d91ce9eac4c5720609ac0.png" group-title="Canada",CA: Global TV BC
+http://mhav1.com:2095/live/ht2990/742579548/301128.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TSN 1 HD" tvg-logo="" group-title="Canada",[CA] TSN 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/57502.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Calgary" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/0d91c3ac4fce0ec98c14f7f516c84a27.png" group-title="Canada",CA: Global TV Calgary
+http://mhav1.com:2095/live/ht2990/742579548/301127.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TSN 2 HD" tvg-logo="" group-title="Canada",[CA] TSN 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/57501.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Edmonton" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/d4303c19035fbf81ba7ee3fd91f168eb.jpg" group-title="Canada",CA: Global TV Edmonton
+http://mhav1.com:2095/live/ht2990/742579548/301126.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TSN 3 HD" tvg-logo="" group-title="Canada",[CA] TSN 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/57500.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Halifax" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2172e683ee47d8bb3668c1b5260b2592.png" group-title="Canada",CA: Global TV Halifax
+http://mhav1.com:2095/live/ht2990/742579548/301125.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TSN 5 HD" tvg-logo="" group-title="Canada",[CA] TSN 5 HD
-http://mhav1.com:2095/live/ht2990/742579548/57498.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Kingston" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/d3ab3e03cbd5dbcc5747379079e240bb.jpg" group-title="Canada",CA: Global TV Kingston
+http://mhav1.com:2095/live/ht2990/742579548/301124.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TV5 Quebec" tvg-logo="" group-title="Canada",[CA] TV5 Quebec
-http://mhav1.com:2095/live/ht2990/742579548/57496.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Lethbridge" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-06/0d3e94fd0aac031fef4d0908a87c942b.png" group-title="Canada",CA: Global TV Lethbridge
+http://mhav1.com:2095/live/ht2990/742579548/301123.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TVA Montreal" tvg-logo="" group-title="Canada",[CA] TVA Montreal
-http://mhav1.com:2095/live/ht2990/742579548/57494.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Montreal" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/5953523b52d8ca318fbf133a3df82ada.jpg" group-title="Canada",CA: Global TV Montreal
+http://mhav1.com:2095/live/ht2990/742579548/301122.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TVA Montreal HD (FR)" tvg-logo="" group-title="Canada",[CA] TVA Montreal HD (FR)
-http://mhav1.com:2095/live/ht2990/742579548/57739.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV News" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/631bebd74ae8d8522b95d6e9923f4502.png" group-title="Canada",CA: Global TV News
+http://mhav1.com:2095/live/ht2990/742579548/301121.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] TVA Sports" tvg-logo="" group-title="Canada",[CA] TVA Sports
-http://mhav1.com:2095/live/ht2990/742579548/57493.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Okanagan" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/959b4a68a48e70d48c1fc382d46dfe05.png" group-title="Canada",CA: Global TV Okanagan
+http://mhav1.com:2095/live/ht2990/742579548/301120.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] The Shopping Channel" tvg-logo="" group-title="Canada",[CA] The Shopping Channel
-http://mhav1.com:2095/live/ht2990/742579548/57509.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Peterborough" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/265cf96668fcfb0f0827cb8c290927c6.jpg" group-title="Canada",CA: Global TV Peterborough
+http://mhav1.com:2095/live/ht2990/742579548/301119.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Tva Sports 2" tvg-logo="" group-title="Canada",[CA] Tva Sports 2
-http://mhav1.com:2095/live/ht2990/742579548/4441.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Regina" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-09/24f594a3b8cea5b1cc809524b9e0f8fb.png" group-title="Canada",CA: Global TV Regina
+http://mhav1.com:2095/live/ht2990/742579548/301118.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] VIE" tvg-logo="" group-title="Canada",[CA] VIE
-http://mhav1.com:2095/live/ht2990/742579548/57488.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Saskatoon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/dede01ee36bf3a524886dbffcf76cf6f.png" group-title="Canada",CA: Global TV Saskatoon
+http://mhav1.com:2095/live/ht2990/742579548/301117.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] W Network HD" tvg-logo="" group-title="Canada",[CA] W Network HD
-http://mhav1.com:2095/live/ht2990/742579548/57484.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Toronto" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2c84507bc5d845992d38cecfe553c8f8.png" group-title="Canada",CA: Global TV Toronto
+http://mhav1.com:2095/live/ht2990/742579548/301116.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] World Fishing Network" tvg-logo="" group-title="Canada",[CA] World Fishing Network
-http://mhav1.com:2095/live/ht2990/742579548/57485.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Winnipeg" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/1b07f4860b7868d3aa2aab21395a1ab4.png" group-title="Canada",CA: Global TV Winnipeg
+http://mhav1.com:2095/live/ht2990/742579548/301114.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] YES TV" tvg-logo="" group-title="Canada",[CA] YES TV
-http://mhav1.com:2095/live/ht2990/742579548/57483.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Golf Channel" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Golf Channel
+http://mhav1.com:2095/live/ht2990/742579548/301185.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Zeste" tvg-logo="" group-title="Canada",[CA] Zeste
-http://mhav1.com:2095/live/ht2990/742579548/57481.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Gusto TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-09/4b31da20299db656e6b78df824a12c69.jpg" group-title="Canada",CA: Gusto TV
+http://mhav1.com:2095/live/ht2990/742579548/301079.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] beIN Sports HD" tvg-logo="" group-title="Canada",[CA] beIN Sports HD
-http://mhav1.com:2095/live/ht2990/742579548/57744.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: HBO 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/30fc09641e10bdd1f244879dfa93aca5.png" group-title="Canada",CA: HBO 1
+http://mhav1.com:2095/live/ht2990/742579548/301097.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA]Tele Quebec FR" tvg-logo="" group-title="Canada",[CA]Tele Quebec FR
-http://mhav1.com:2095/live/ht2990/742579548/57479.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: HBO 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/895239a428204ad423302e2cefa3234e.png" group-title="Canada",CA: HBO 2
+http://mhav1.com:2095/live/ht2990/742579548/301096.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: HBO Signature" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/732417b0d68b539bb533d0fb18d67281.png" group-title="Canada",CA: HBO Signature
+http://mhav1.com:2095/live/ht2990/742579548/301095.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: HGTV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/4e73c113ad6bd9e93ca7666806fd2c74.png" group-title="Canada",CA: HGTV
+http://mhav1.com:2095/live/ht2990/742579548/301052.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: HLN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-10/fb949f7862d5d8166c984a1c660ab59e.png" group-title="Canada",CA: HLN
+http://mhav1.com:2095/live/ht2990/742579548/301113.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Hard Knocks" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-07/568411330b2f20cbd4db69f1f079f6f5.png" group-title="Canada",CA: Hard Knocks
+http://mhav1.com:2095/live/ht2990/742579548/301184.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: History" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2b3f7b83b3365022f4bc98fe09d96b72.png" group-title="Canada",CA: History
+http://mhav1.com:2095/live/ht2990/742579548/301016.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: ICi Vancouver (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/f92cbb1f709ad087e502159b2e6d65a6.png" group-title="Canada",CA: ICi Vancouver (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301111.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: IIPC TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-12/cb40e1175dff3a57b4407c6f84149b60.png" group-title="Canada",CA: IIPC TV
+http://mhav1.com:2095/live/ht2990/742579548/300989.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Ici Montreal" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Ici Montreal
+http://mhav1.com:2095/live/ht2990/742579548/300990.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Ici RDI (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/7087fd62e7178e4ea76b368412ef3842.png" group-title="Canada",CA: Ici RDI (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301112.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Ici TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2d8249f642c31e68f0266e1c20b17c42.png" group-title="Canada",CA: Ici TV
+http://mhav1.com:2095/live/ht2990/742579548/301050.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Ici arTV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-07/df553fd56cfb7579a15798f8fb811a52.svg" group-title="Canada",CA: Ici arTV
+http://mhav1.com:2095/live/ht2990/742579548/301051.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Investigation Discovery" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/28c2810061fc5e3736261de0ba41cfc5.jpg" group-title="Canada",CA: Investigation Discovery
+http://mhav1.com:2095/live/ht2990/742579548/301015.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: LCN (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5b898be60d107905eb95ec871659c922.png" group-title="Canada",CA: LCN (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301110.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Lifetime" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/41f60d9f84f6ee472a453c48ca128269.png" group-title="Canada",CA: Lifetime
+http://mhav1.com:2095/live/ht2990/742579548/301048.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Lifetime Movies" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-06/a181c4b4b1955aa66c43b5b4c7cf3d3b.png" group-title="Canada",CA: Lifetime Movies
+http://mhav1.com:2095/live/ht2990/742579548/301094.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Love Nature" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2ae9dc5bdadecdbfbb20948cbc268cda.png" group-title="Canada",CA: Love Nature
+http://mhav1.com:2095/live/ht2990/742579548/301028.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Love Nature 4K Ultra" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-03/b99059ece165584782855471082e36d3.png" group-title="Canada",CA: Love Nature 4K Ultra
+http://mhav1.com:2095/live/ht2990/742579548/301027.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: MTV 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-11/66acd659cadbac0a7dbc2a81474fde26.png" group-title="Canada",CA: MTV 2
+http://mhav1.com:2095/live/ht2990/742579548/301092.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Magnolia Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-04/065b54960fd316fd32d0968482d2a62d.png" group-title="Canada",CA: Magnolia Network
+http://mhav1.com:2095/live/ht2990/742579548/301047.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Makeful TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/0102805bce4315f5446b0c419831dba6.png" group-title="Canada",CA: Makeful TV
+http://mhav1.com:2095/live/ht2990/742579548/301046.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Million Dollar Listing Vault" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Million Dollar Listing Vault
+http://mhav1.com:2095/live/ht2990/742579548/300988.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Miracle Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/bebc4f0ea0594cdf54f6adac7192efde.png" group-title="Canada",CA: Miracle Channel
+http://mhav1.com:2095/live/ht2990/742579548/301045.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: MovieTime" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/4cb890ab668036ca5e027f99e1c9c304.png" group-title="Canada",CA: MovieTime
+http://mhav1.com:2095/live/ht2990/742579548/301093.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Much Canada" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/4b94dddf5d49c89669bcba641aa5e341.png" group-title="Canada",CA: Much Canada
+http://mhav1.com:2095/live/ht2990/742579548/301044.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NAT GEO Wild" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/177fc2d876f98de1cd0ceccc0f3b6057.png" group-title="Canada",CA: NAT GEO Wild
+http://mhav1.com:2095/live/ht2990/742579548/301026.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NBA TV Canada" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9f57dc2eec9e89af60bcfaa489e81c6f.png" group-title="Canada",CA: NBA TV Canada
+http://mhav1.com:2095/live/ht2990/742579548/301183.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NBC Comedy Vault" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: NBC Comedy Vault
+http://mhav1.com:2095/live/ht2990/742579548/300987.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NFL Network" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: NFL Network
+http://mhav1.com:2095/live/ht2990/742579548/301182.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: NTV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-09/05455b04958edb41dac22ae70ea76f7a.jpeg" group-title="Canada",CA: NTV
+http://mhav1.com:2095/live/ht2990/742579548/301043.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Newfoundland TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/214ac2dc3716b456d7f1f25ef258bdde.png" group-title="Canada",CA: Newfoundland TV
+http://mhav1.com:2095/live/ht2990/742579548/300986.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Noovo" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-09/d9f7a3f890c287315fcd00472f4c087e.png" group-title="Canada",CA: Noovo
+http://mhav1.com:2095/live/ht2990/742579548/300985.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: OLN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/07677e9aa64ece27e6c0c2937b4076f3.png" group-title="Canada",CA: OLN
+http://mhav1.com:2095/live/ht2990/742579548/301042.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: OMNI 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/32cbdc3103bea85a4efa6d5a2c6d5b6a.png" group-title="Canada",CA: OMNI 1
+http://mhav1.com:2095/live/ht2990/742579548/300984.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: OMNI 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/dda4fc11cf49c3579f91b44e6e0d4f42.png" group-title="Canada",CA: OMNI 2
+http://mhav1.com:2095/live/ht2990/742579548/300983.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Oprah Winfrey Network (OWN)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/36ef22b5cbe2608eaf3b94ec0d37af00.png" group-title="Canada",CA: Oprah Winfrey Network (OWN)
+http://mhav1.com:2095/live/ht2990/742579548/301041.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Out TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/fc0692e7e14019823b9034b2394c18c3.png" group-title="Canada",CA: Out TV
+http://mhav1.com:2095/live/ht2990/742579548/301040.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Paramount Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/8c30374a72898355cff878c43cd42906.png" group-title="Canada",CA: Paramount Network
+http://mhav1.com:2095/live/ht2990/742579548/301091.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Prise 2 (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/5bf7c90b4e932ee3936f18a7b93492b6.jpg" group-title="Canada",CA: Prise 2 (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301039.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: RDS" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/176e47ebfc4e431e697de50781950fac.png" group-title="Canada",CA: RDS
+http://mhav1.com:2095/live/ht2990/742579548/301181.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: RDS 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/af260f2a3c38b476b3c56ed3544e8034.png" group-title="Canada",CA: RDS 2
+http://mhav1.com:2095/live/ht2990/742579548/301180.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: RDS Info" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/1c552a7170175a7c79f12b60cfed89dc.png" group-title="Canada",CA: RDS Info
+http://mhav1.com:2095/live/ht2990/742579548/301179.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Real Housewives Vault" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Real Housewives Vault
+http://mhav1.com:2095/live/ht2990/742579548/300982.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SNL Vault" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: SNL Vault
+http://mhav1.com:2095/live/ht2990/742579548/300981.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SUPER CHANNEL 1" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: SUPER CHANNEL 1
+http://mhav1.com:2095/live/ht2990/742579548/300979.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SUPER CHANNEL 2" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: SUPER CHANNEL 2
+http://mhav1.com:2095/live/ht2990/742579548/300978.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SUPER CHANNEL 4" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: SUPER CHANNEL 4
+http://mhav1.com:2095/live/ht2990/742579548/300977.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Savoir M?dia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-11/ccd33e4138c92ee83449644b152bde0c.png" group-title="Canada",CA: Savoir M?dia
+http://mhav1.com:2095/live/ht2990/742579548/301014.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Series Plus" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/85a858999b4fab92f74cf316581dfeaa.png" group-title="Canada",CA: Series Plus
+http://mhav1.com:2095/live/ht2990/742579548/301090.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Showcase" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5b89cd9b905aed7b59c8f6dfc858b9a9.png" group-title="Canada",CA: Showcase
+http://mhav1.com:2095/live/ht2990/742579548/301089.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Silver Screen Classics" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/0497f0af46dfdb09bda4bdc509b29836.png" group-title="Canada",CA: Silver Screen Classics
+http://mhav1.com:2095/live/ht2990/742579548/301088.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Slice" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/869e96fd5e8a8ef07298b11a7d4f9548.png" group-title="Canada",CA: Slice
+http://mhav1.com:2095/live/ht2990/742579548/301038.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Smithsonian Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/6d681f6fe45416657379864fef191ac0.png" group-title="Canada",CA: Smithsonian Channel
+http://mhav1.com:2095/live/ht2990/742579548/301013.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet 360" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/beb0a4cdd5804ef138370bf719125239.png" group-title="Canada",CA: SportsNet 360
+http://mhav1.com:2095/live/ht2990/742579548/301177.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet East" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/aeac71628001dc07258d9d9c1aef7be6.png" group-title="Canada",CA: SportsNet East
+http://mhav1.com:2095/live/ht2990/742579548/301176.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet New York" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/5dc076ddf2c73e4a3fcf4a39421cc03c.png" group-title="Canada",CA: SportsNet New York
+http://mhav1.com:2095/live/ht2990/742579548/301175.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet One" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/a53f84431bcf29de008a0011c8ff5c64.png" group-title="Canada",CA: SportsNet One
+http://mhav1.com:2095/live/ht2990/742579548/301174.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet Ontario" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/d5d179c85d81ff4368e207b20b156949.png" group-title="Canada",CA: SportsNet Ontario
+http://mhav1.com:2095/live/ht2990/742579548/301173.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet PPV" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" group-title="Canada",CA: SportsNet PPV
+http://mhav1.com:2095/live/ht2990/742579548/300980.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet Pacific" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/aeee15d2afc2bba13a84567ba9f03425.png" group-title="Canada",CA: SportsNet Pacific
+http://mhav1.com:2095/live/ht2990/742579548/301172.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet West" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-08/15ad4601d4cc0b4b218defbfce4ee505.png" group-title="Canada",CA: SportsNet West
+http://mhav1.com:2095/live/ht2990/742579548/301171.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: SportsNet World" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/dfe331d195b301431fef3cd4c927ae87.png" group-title="Canada",CA: SportsNet World
+http://mhav1.com:2095/live/ht2990/742579548/301170.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Sportsman Channel" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Sportsman Channel
+http://mhav1.com:2095/live/ht2990/742579548/301178.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Stingray Classica" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-06/e21a32500f89bfd12f74678754e89662.png" group-title="Canada",CA: Stingray Classica
+http://mhav1.com:2095/live/ht2990/742579548/301160.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Stingray IConcerts" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/4b727694952c7b6e2e33637731c86e75.png" group-title="Canada",CA: Stingray IConcerts
+http://mhav1.com:2095/live/ht2990/742579548/301159.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Channel Fuse" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/22aabdc94a2aa91da842be0ce868b1b8.jpg" group-title="Canada",CA: Super Channel Fuse
+http://mhav1.com:2095/live/ht2990/742579548/301087.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Channel Heart & Home" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/3cfa6e3b30c26b5fd19aed2cab73f78e.jpg" group-title="Canada",CA: Super Channel Heart & Home
+http://mhav1.com:2095/live/ht2990/742579548/301086.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Channel Vault" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-12/fce6113382e6254f0b1dd6edd0057690.jpg" group-title="Canada",CA: Super Channel Vault
+http://mhav1.com:2095/live/ht2990/742579548/301085.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Ecran 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9f6bb82b4cd87744c22be621138b754a.png" group-title="Canada",CA: Super Ecran 1
+http://mhav1.com:2095/live/ht2990/742579548/301084.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Ecran 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/12755b853632233279f634a801c45f4d.png" group-title="Canada",CA: Super Ecran 2
+http://mhav1.com:2095/live/ht2990/742579548/301083.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Ecran 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/ebe38d2bc668b7152d5dac0b8de55dee.png" group-title="Canada",CA: Super Ecran 3
+http://mhav1.com:2095/live/ht2990/742579548/301082.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Super Ecran 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/52950cae585a7b0f79546135c3cd8394.png" group-title="Canada",CA: Super Ecran 4
+http://mhav1.com:2095/live/ht2990/742579548/301081.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TCM Canada" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/a35e18087332b83114ce8f12d8d119ab.png" group-title="Canada",CA: TCM Canada
+http://mhav1.com:2095/live/ht2990/742579548/301080.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TLC" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/6807857fdab7f27ca507657e3f6b85c3.png" group-title="Canada",CA: TLC
+http://mhav1.com:2095/live/ht2990/742579548/301037.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/1fba41bf57803049ca52a3131bf7b749.png" group-title="Canada",CA: TSN 1
+http://mhav1.com:2095/live/ht2990/742579548/301169.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/4b4253c607eecccc31f0ada0140f70c8.png" group-title="Canada",CA: TSN 2
+http://mhav1.com:2095/live/ht2990/742579548/301168.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/524a82ac877c54d21ea7d3132de37ed7.png" group-title="Canada",CA: TSN 3
+http://mhav1.com:2095/live/ht2990/742579548/301167.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/d8a2cfab425dd04c3cf3d811ed48b338.png" group-title="Canada",CA: TSN 4
+http://mhav1.com:2095/live/ht2990/742579548/301166.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 5" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/e1e3ffe429c6873b30cf62cdf0f0b4ae.png" group-title="Canada",CA: TSN 5
+http://mhav1.com:2095/live/ht2990/742579548/301165.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TV One Crime & Justice" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: TV One Crime & Justice
+http://mhav1.com:2095/live/ht2990/742579548/300974.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVA Montreal" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/ce9f81ada8cb21bef24a7d258152ae63.png" group-title="Canada",CA: TVA Montreal
+http://mhav1.com:2095/live/ht2990/742579548/301035.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVA Sports" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/26dd4e61185371551abaf69e3f1ae0a2.png" group-title="Canada",CA: TVA Sports
+http://mhav1.com:2095/live/ht2990/742579548/301164.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVA Sports 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/405561f4506324361217be30de2da595.jpg" group-title="Canada",CA: TVA Sports 2
+http://mhav1.com:2095/live/ht2990/742579548/301163.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVM 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-04/329485c7caf082af409282273c1037b4.png" group-title="Canada",CA: TVM 3
+http://mhav1.com:2095/live/ht2990/742579548/301158.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVO" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-07/8319318d08e7496ba5e4ecad0a1ffa07.png" group-title="Canada",CA: TVO
+http://mhav1.com:2095/live/ht2990/742579548/300973.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVO Kids" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-07/612502585947a629e11da4024d10cbaf.png" group-title="Canada",CA: TVO Kids
+http://mhav1.com:2095/live/ht2990/742579548/301189.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TeleToon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/937244d005d01c4149622ec8d46e6fca.png" group-title="Canada",CA: TeleToon
+http://mhav1.com:2095/live/ht2990/742579548/301191.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: The Shopping Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/859823eed78b8416736052c272523896.png" group-title="Canada",CA: The Shopping Channel
+http://mhav1.com:2095/live/ht2990/742579548/300976.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: The Weather Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/d6000b1dd6b75985fb2e62b502fa1c82.png" group-title="Canada",CA: The Weather Network
+http://mhav1.com:2095/live/ht2990/742579548/301109.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Top Chef Vault" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Top Chef Vault
+http://mhav1.com:2095/live/ht2990/742579548/300975.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Travel Escape" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/b750037c8dc7610844c154ea07287b8d.jpg" group-title="Canada",CA: Travel Escape
+http://mhav1.com:2095/live/ht2990/742579548/301036.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Treehouse TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/959ce1ae57950d695d6e1d65bc5c90f5.png" group-title="Canada",CA: Treehouse TV
+http://mhav1.com:2095/live/ht2990/742579548/301190.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Unis TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9cc041b8690e5afcd491dbef177907d1.png" group-title="Canada",CA: Unis TV
+http://mhav1.com:2095/live/ht2990/742579548/301034.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: V MONTREAL" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: V MONTREAL
+http://mhav1.com:2095/live/ht2990/742579548/300972.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Vision TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-06/2a8ebe603040d3f75309d8b84232bf7a.png" group-title="Canada",CA: Vision TV
+http://mhav1.com:2095/live/ht2990/742579548/301033.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: W Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/0fa0e59950894b9c6b04d3ae19e695dc.jpg" group-title="Canada",CA: W Network
+http://mhav1.com:2095/live/ht2990/742579548/301032.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: WCG TV" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: WCG TV
+http://mhav1.com:2095/live/ht2990/742579548/300969.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: WWE Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/88ef6c26191d64bb5a99d97ea112b275.png" group-title="Canada",CA: WWE Network
+http://mhav1.com:2095/live/ht2990/742579548/301161.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Waterbear" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Waterbear
+http://mhav1.com:2095/live/ht2990/742579548/300971.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Waypoint TV" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: Waypoint TV
+http://mhav1.com:2095/live/ht2990/742579548/300970.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: WeatherSpy" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Canada",CA: WeatherSpy
+http://mhav1.com:2095/live/ht2990/742579548/300968.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Wild TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/aab4b967c174361ac4dd6d7afe44c85c.png" group-title="Canada",CA: Wild TV
+http://mhav1.com:2095/live/ht2990/742579548/301025.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Willow" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-10/08b796dc20670d0e6a5d6288ef34327b.png" group-title="Canada",CA: Willow
+http://mhav1.com:2095/live/ht2990/742579548/301162.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: World Fishing Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/f87f3fb06ed321e373b32e47f92ee185.png" group-title="Canada",CA: World Fishing Network
+http://mhav1.com:2095/live/ht2990/742579548/301024.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: YTV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/77a5ad78c77123574f4a27ffe4cfd5b6.png" group-title="Canada",CA: YTV
+http://mhav1.com:2095/live/ht2990/742579548/301188.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Yes TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-03/b0c39a28132d0ea3df294bfe0d780e00.png" group-title="Canada",CA: Yes TV
+http://mhav1.com:2095/live/ht2990/742579548/300967.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Z Tele" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/7dd21c6d218235e896f33a58e5e05714.png" group-title="Canada",CA: Z Tele
+http://mhav1.com:2095/live/ht2990/742579548/301012.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Zeste" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/2136bbb0854489b2acd004b03b2b118a.png" group-title="Canada",CA: Zeste
+http://mhav1.com:2095/live/ht2990/742579548/301031.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: beIN Sports" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/7c07efb5599972e022017294d3666dbc.png" group-title="Canada",CA: beIN Sports
+http://mhav1.com:2095/live/ht2990/742579548/301187.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: knowledge kids" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/7be49370eaf20a3e8be431d2ae9d3df8.png" group-title="Canada",CA: knowledge kids
+http://mhav1.com:2095/live/ht2990/742579548/301193.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: nickelodeon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/6d91245e05f5d744aa3b063a8225409b.png" group-title="Canada",CA: nickelodeon
+http://mhav1.com:2095/live/ht2990/742579548/301192.ts
 
 #EXTINF:-1 tvg-chno="112" tvg-id="CA14000121V" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000121V_20261013T224411SQUARE.png" tvg-country="CA" group-title="Canada",[Ambiance] 112. Fall Vibes
 https://jmp2.uk/stvp-CA14000121V

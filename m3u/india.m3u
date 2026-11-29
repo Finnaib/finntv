@@ -2475,6 +2475,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/in
 # CRICKET
 ################################################################################
 
+#EXTINF:-1 tvg-id="" tvg-name="CA: Willow" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-10/08b796dc20670d0e6a5d6288ef34327b.png" group-title="CRICKET",CA: Willow
+http://mhav1.com:2095/live/ht2990/742579548/301162.ts
+
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sports Cricket [UK]" tvg-logo="" group-title="CRICKET",Sky Sports Cricket [UK]
 http://mhav1.com:2095/live/ht2990/742579548/4718.ts
 
@@ -3246,11 +3249,32 @@ http://mhav1.com:2095/live/ht2990/742579548/206495.ts
 #EXTINF:-1 tvg-id="" tvg-name="BR: nickelodeon" tvg-logo="" group-title="KIDS",BR: nickelodeon
 http://mhav1.com:2095/live/ht2990/742579548/206405.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] Cartoon Network HD" tvg-logo="" group-title="KIDS",[CA] Cartoon Network HD
-http://mhav1.com:2095/live/ht2990/742579548/57728.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Cartoon Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/99c3edcb269c216e26bc148281cce876.png" group-title="KIDS",CA: Cartoon Network
+http://mhav1.com:2095/live/ht2990/742579548/301197.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[CA] DISNEY JR HD" tvg-logo="" group-title="KIDS",[CA] DISNEY JR HD
-http://mhav1.com:2095/live/ht2990/742579548/57657.ts
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/5cd2618cbbf8039811d0e52a037bcfba.png" group-title="KIDS",CA: Disney Channel
+http://mhav1.com:2095/live/ht2990/742579548/301196.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney Junior (FR)" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9f57e3bc438fc8a83d70ffb611831921.png" group-title="KIDS",CA: Disney Junior (FR)
+http://mhav1.com:2095/live/ht2990/742579548/301195.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Disney XD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/9e9bef84f3c14025b4d62cc92a3641c0.png" group-title="KIDS",CA: Disney XD
+http://mhav1.com:2095/live/ht2990/742579548/301194.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: Global TV Saskatoon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/dede01ee36bf3a524886dbffcf76cf6f.png" group-title="KIDS",CA: Global TV Saskatoon
+http://mhav1.com:2095/live/ht2990/742579548/301117.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVO Kids" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-07/612502585947a629e11da4024d10cbaf.png" group-title="KIDS",CA: TVO Kids
+http://mhav1.com:2095/live/ht2990/742579548/301189.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TeleToon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/937244d005d01c4149622ec8d46e6fca.png" group-title="KIDS",CA: TeleToon
+http://mhav1.com:2095/live/ht2990/742579548/301191.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: knowledge kids" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-05/7be49370eaf20a3e8be431d2ae9d3df8.png" group-title="KIDS",CA: knowledge kids
+http://mhav1.com:2095/live/ht2990/742579548/301193.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: nickelodeon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/6d91245e05f5d744aa3b063a8225409b.png" group-title="KIDS",CA: nickelodeon
+http://mhav1.com:2095/live/ht2990/742579548/301192.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="Sat7 Kids [CH]" tvg-logo="" group-title="KIDS",Sat7 Kids [CH]
 http://mhav1.com:2095/live/ht2990/742579548/3977.ts
