@@ -138,10 +138,10 @@ https://tv.cry33.com/ys4k.php?id=8k
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV17
-https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV17
-https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV3
 http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -156,10 +156,10 @@ https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f
 https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV第一剧场
-https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV第一剧场
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CGTN
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
@@ -819,9 +819,6 @@ https://jmp2.uk/stvp-KRBD3100006X4
 #EXTINF:-1 tvg-chno="1341" tvg-id="KRBC4000003J2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC4000003J2_20260422T013738SQUARE.png" tvg-country="KR" group-title="South Korea",[뉴스] 1341. MBN 뉴스
 https://jmp2.uk/stvp-KRBC4000003J2
 
-#EXTINF:-1 tvg-chno="2528" tvg-id="KR5100001TH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR5100001TH_20260901T053911SQUARE.png" tvg-country="KR" group-title="South Korea",[뉴스] 2528. KBS 뉴스24
-https://jmp2.uk/stvp-KR5100001TH
-
 #EXTINF:-1 tvg-chno="2529" tvg-id="KR4500008DI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4500008DI_20260901T053931SQUARE.png" tvg-country="KR" group-title="South Korea",[뉴스] 2529. SBS No.1 뉴스라이브
 https://jmp2.uk/stvp-KR4500008DI
 
@@ -966,7 +963,7 @@ https://jmp2.uk/stvp-KRBC3500017PO
 #EXTINF:-1 tvg-chno="1367" tvg-id="KRBC3500018J9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3500018J9_20260422T013743SQUARE.png" tvg-country="KR" group-title="South Korea",[시사/교양] 1367. MBN 휴먼다큐 사노라면
 https://jmp2.uk/stvp-KRBC3500018J9
 
-#EXTINF:-1 tvg-chno="1368" tvg-id="KRBB420000769" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB420000769_20260422T013756SQUARE.png" tvg-country="KR" group-title="South Korea",[시사/교양] 1368. SBS TV 동물농장
+#EXTINF:-1 tvg-chno="1368" tvg-id="KRBB420000769" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB420000769_20261130T011428SQUARE.png" tvg-country="KR" group-title="South Korea",[시사/교양] 1368. SBS TV 동물농장
 https://jmp2.uk/stvp-KRBB420000769
 
 #EXTINF:-1 tvg-chno="1372" tvg-id="KRBC40000010R" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC40000010R_20261006T042815SQUARE.png" tvg-country="KR" group-title="South Korea",[시사/교양] 1372. EBS 극한 직업
@@ -1128,7 +1125,7 @@ https://jmp2.uk/stvp-KRBC4100001LY
 #EXTINF:-1 tvg-chno="1419" tvg-id="KRBC20000347" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC20000347_20260422T013721SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1419. MBC 안싸우면 다행이야
 https://jmp2.uk/stvp-KRBC20000347
 
-#EXTINF:-1 tvg-chno="1420" tvg-id="KRBB4200002MM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB4200002MM_20260422T013232SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1420. SBS 런닝맨
+#EXTINF:-1 tvg-chno="1420" tvg-id="KRBB4200002MM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB4200002MM_20261130T011414SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1420. SBS 런닝맨
 https://jmp2.uk/stvp-KRBB4200002MM
 
 #EXTINF:-1 tvg-chno="1422" tvg-id="KRBB50000721W" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB50000721W_20260422T013724SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1422. MBC 오은영리포트 결혼지옥
