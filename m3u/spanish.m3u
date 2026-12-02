@@ -41,8 +41,8 @@ https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
 #EXTINF:-1 tvg-id="La1Catalunya.es@SD" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="Spain",La 1 Catalunya (720p) [Geo-blocked]
 https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
 
-#EXTINF:-1 tvg-id="La2.es@SD" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Spain",La 2 (1080p)
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8
+#EXTINF:-1 tvg-id="La2.es@SD" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Spain",La 2 (720p)
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
 
 #EXTINF:-1 tvg-id="La2Canarias.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png" group-title="Spain",La 2 Canarias (720p)
 https://ztnr.rtve.es/ztnr/5468585.m3u8
@@ -407,6 +407,9 @@ http://oha.to/play/1826839470/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Spain",Movistar Golf ᴱˢ(In VPNSuperUnlimitedProxy use server: "Switzerland17")
 http://oha.to/play/2703480816/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Spain",La 2 (1080p)
+https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8
+
 #EXTINF:-1 tvg-chno="581" tvg-id="ES700004C8" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20261124T074029SQUARE.png" tvg-country="ES" group-title="Spain",[Cine] 581. Runtime Christmas
 https://jmp2.uk/stvp-ES700004C8
 
@@ -560,7 +563,7 @@ https://jmp2.uk/stvp-ES80000246
 #EXTINF:-1 tvg-chno="616" tvg-id="ESBC2700009B4" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700009B4_20251028T011349SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 616. FIFA+
 https://jmp2.uk/stvp-ESBC2700009B4
 
-#EXTINF:-1 tvg-chno="617" tvg-id="ESBD2600001ME" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20250923T011606SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 617. Tennis Channel
+#EXTINF:-1 tvg-chno="617" tvg-id="ESBD2600001ME" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20261201T052810SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 617. Tennis Channel
 https://jmp2.uk/stvp-ESBD2600001ME
 
 #EXTINF:-1 tvg-chno="618" tvg-id="ES30000091V" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES30000091V_20241022T050555SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 618. MyPadel TV
@@ -692,7 +695,7 @@ https://jmp2.uk/stvp-ES3300004P0
 #EXTINF:-1 tvg-chno="1975" tvg-id="ES7000056Z" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000056Z_20250408T021823SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 1975. Yu-Gi-Oh!
 https://jmp2.uk/stvp-ES7000056Z
 
-#EXTINF:-1 tvg-chno="2191" tvg-id="ES1700003C6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20260915T035734SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2191. CJ ENM K-Novela en Español
+#EXTINF:-1 tvg-chno="2191" tvg-id="ES1700003C6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2191. CJ ENM K-Novela en Español
 https://jmp2.uk/stvp-ES1700003C6
 
 #EXTINF:-1 tvg-chno="2362" tvg-id="ES3800002V5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800002V5_20251111T011933SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2362. Dhar Mann TV
@@ -776,7 +779,7 @@ https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-chno="2727" tvg-id="ES1800006ZS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2727. Rainy Day Vibes
 https://jmp2.uk/stvp-ES1800006ZS
 
-#EXTINF:-1 tvg-chno="2728" tvg-id="ES1800009VX" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261006T033907SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2728. Fall Vibes
+#EXTINF:-1 tvg-chno="2728" tvg-id="ES1800009VX" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2728. Fall Vibes
 https://jmp2.uk/stvp-ES1800009VX
 
 #EXTINF:-1 tvg-chno="2729" tvg-id="ES1800007GH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2729. Island Vibes
@@ -917,7 +920,7 @@ https://jmp2.uk/stvp-ES440000327
 #EXTINF:-1 tvg-chno="2535" tvg-id="ES200040YF" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" tvg-country="ES" group-title="Spain",[Serie] 2535. Series K DRAMA
 https://jmp2.uk/stvp-ES200040YF
 
-#EXTINF:-1 tvg-chno="2536" tvg-id="ES200041FT" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png" tvg-country="ES" group-title="Spain",[Serie] 2536. Series K COMEDIA ROMÁNTICA
+#EXTINF:-1 tvg-chno="2536" tvg-id="ES200041FT" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20261201T052759SQUARE.png" tvg-country="ES" group-title="Spain",[Serie] 2536. Series K COMEDIA ROMÁNTICA
 https://jmp2.uk/stvp-ES200041FT
 
 #EXTINF:-1 tvg-chno="703" tvg-id="ESBC43000013T" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC43000013T_20241106T142336SQUARE.png" tvg-country="ES" group-title="Spain",[Telenovela] 703. Todo Novelas
@@ -949,8 +952,8 @@ https://jmp2.uk/stvp-ES1800003JN
 # Spain - Kids
 ################################################################################
 
-#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain - Kids",Boing (Spain) (1080p)
-http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
+#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain - Kids",Boing (Spain)
+http://digisat.ddns.net:4022/udp/239.0.5.177:8208
 
 #EXTINF:-1 tvg-id="Clan.es@SD" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="Spain - Kids",Clan (1080p)
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
@@ -966,6 +969,9 @@ https://rtvelivestream.akamaized.net/rtvesec/int/clan_int_main.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X5VcCXI.png" group-title="Spain - Kids",Megavision Canal 19
 https://mgv-channel19.akamaized.net/hls/live/2093190/MGV_CHANNEL19/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain - Kids",Boing (Spain) (1080p)
+http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Boing_2020.svg/1200px-Boing_2020.svg.png" group-title="Spain - Kids",Boing ᴱˢ (In VPNSuperUnlimitedProxy use server: "Switzerland17")
 https://oha.to/play/3971769720/index.m3u8
