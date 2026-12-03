@@ -98,9 +98,6 @@ https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CGTN (720p)
 https://0472.org/hls/cgtn.m3u8
 
-#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CGTN (720p)
-https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8
-
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CGTN Documentary (1080p)
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 
@@ -993,7 +990,7 @@ https://jmp2.uk/stvp-KR12000017G
 #EXTINF:-1 tvg-chno="1383" tvg-id="KRBC3200004D1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200004D1_20261026T044606SQUARE.png" tvg-country="KR" group-title="South Korea",[영화] 1383. MDSSPHERE MOVIES
 https://jmp2.uk/stvp-KRBC3200004D1
 
-#EXTINF:-1 tvg-chno="2171" tvg-id="KR2000012AI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR2000012AI_20261020T053321SQUARE.png" tvg-country="KR" group-title="South Korea",[영화] 2171. Genie 어워드 특집
+#EXTINF:-1 tvg-chno="2171" tvg-id="KR2000012AI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR2000012AI_20261202T031528SQUARE.png" tvg-country="KR" group-title="South Korea",[영화] 2171. Genie 크리스마스 특집
 https://jmp2.uk/stvp-KR2000012AI
 
 #EXTINF:-1 tvg-chno="1334" tvg-id="KRBC3200029C4" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200029C4_20260728T033454SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1334. tvN 스트리트푸드파이터 1~2 이어보기
@@ -1041,7 +1038,7 @@ https://jmp2.uk/stvp-KRBC3200028P2
 #EXTINF:-1 tvg-chno="1395" tvg-id="KRBC20000418" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC20000418_20260422T013728SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1395. MBC 전지적 참견 시점
 https://jmp2.uk/stvp-KRBC20000418
 
-#EXTINF:-1 tvg-chno="1396" tvg-id="KRBC200002I0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC200002I0_20261006T042849SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1396. MBC 나혼자산다
+#EXTINF:-1 tvg-chno="1396" tvg-id="KRBC200002I0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC200002I0_20261203T011722SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1396. MBC 나혼자산다
 https://jmp2.uk/stvp-KRBC200002I0
 
 #EXTINF:-1 tvg-chno="1397" tvg-id="KRBD27000069Q" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD27000069Q_20260812T044724SQUARE.png" tvg-country="KR" group-title="South Korea",[예능] 1397. TV조선 사랑의 콜센타

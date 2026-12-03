@@ -407,9 +407,6 @@ http://oha.to/play/1826839470/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Spain",Movistar Golf ᴱˢ(In VPNSuperUnlimitedProxy use server: "Switzerland17")
 http://oha.to/play/2703480816/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Spain",La 2 (1080p)
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8
-
 #EXTINF:-1 tvg-chno="581" tvg-id="ES700004C8" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700004C8_20261124T074029SQUARE.png" tvg-country="ES" group-title="Spain",[Cine] 581. Runtime Christmas
 https://jmp2.uk/stvp-ES700004C8
 
@@ -695,7 +692,7 @@ https://jmp2.uk/stvp-ES3300004P0
 #EXTINF:-1 tvg-chno="1975" tvg-id="ES7000056Z" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES7000056Z_20250408T021823SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 1975. Yu-Gi-Oh!
 https://jmp2.uk/stvp-ES7000056Z
 
-#EXTINF:-1 tvg-chno="2191" tvg-id="ES1700003C6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2191. CJ ENM K-Novela en Español
+#EXTINF:-1 tvg-chno="2191" tvg-id="ES1700003C6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2191. CJ ENM K-Novelas en Español
 https://jmp2.uk/stvp-ES1700003C6
 
 #EXTINF:-1 tvg-chno="2362" tvg-id="ES3800002V5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3800002V5_20251111T011933SQUARE.png" tvg-country="ES" group-title="Spain",[Entretenimiento] 2362. Dhar Mann TV
@@ -779,7 +776,7 @@ https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-chno="2727" tvg-id="ES1800006ZS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2727. Rainy Day Vibes
 https://jmp2.uk/stvp-ES1800006ZS
 
-#EXTINF:-1 tvg-chno="2728" tvg-id="ES1800009VX" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2728. Fall Vibes
+#EXTINF:-1 tvg-chno="2728" tvg-id="ES1800009VX" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2728. Winter Vibes
 https://jmp2.uk/stvp-ES1800009VX
 
 #EXTINF:-1 tvg-chno="2729" tvg-id="ES1800007GH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2729. Island Vibes
@@ -793,6 +790,12 @@ https://jmp2.uk/stvp-ES4400004OX
 
 #EXTINF:-1 tvg-chno="2974" tvg-id="ES3600002W5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3600002W5_20261124T072723SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 2974. Vevo Navidad
 https://jmp2.uk/stvp-ES3600002W5
+
+#EXTINF:-1 tvg-chno="3001" tvg-id="ES4100006L1" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100006L1_20261201T052824SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 3001. Holiday Fireplace Vibes
+https://jmp2.uk/stvp-ES4100006L1
+
+#EXTINF:-1 tvg-chno="3002" tvg-id="ES41000054B" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES41000054B_20261201T052816SQUARE.png" tvg-country="ES" group-title="Spain",[Música & ambiente] 3002. Christmas Vibes
+https://jmp2.uk/stvp-ES41000054B
 
 #EXTINF:-1 tvg-chno="663" tvg-id="ESBD130000205" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png" tvg-country="ES" group-title="Spain",[Niños] 663. Pitufo TV
 https://jmp2.uk/stvp-ESBD130000205
@@ -884,7 +887,7 @@ https://jmp2.uk/stvp-ES300034BT
 #EXTINF:-1 tvg-chno="2077" tvg-id="ES3400004SS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400004SS_20250624T020505SQUARE.png" tvg-country="ES" group-title="Spain",[Noticias] 2077. Sky News International
 https://jmp2.uk/stvp-ES3400004SS
 
-#EXTINF:-1 tvg-chno="2364" tvg-id="ES2300004XW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20251118T015346SQUARE.png" tvg-country="ES" group-title="Spain",[Noticias] 2364. Al Jazeera
+#EXTINF:-1 tvg-chno="2364" tvg-id="ES2300004XW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20261202T005450SQUARE.png" tvg-country="ES" group-title="Spain",[Noticias] 2364. Al Jazeera
 https://jmp2.uk/stvp-ES2300004XW
 
 #EXTINF:-1 tvg-chno="669" tvg-id="ES900001SH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900001SH_20250923T011557SQUARE.png" tvg-country="ES" group-title="Spain",[Serie] 669. Mr Bean Animated
@@ -969,9 +972,6 @@ https://rtvelivestream.akamaized.net/rtvesec/int/clan_int_main.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X5VcCXI.png" group-title="Spain - Kids",Megavision Canal 19
 https://mgv-channel19.akamaized.net/hls/live/2093190/MGV_CHANNEL19/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Spain - Kids",Boing (Spain) (1080p)
-http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Boing_2020.svg/1200px-Boing_2020.svg.png" group-title="Spain - Kids",Boing ᴱˢ (In VPNSuperUnlimitedProxy use server: "Switzerland17")
 https://oha.to/play/3971769720/index.m3u8
