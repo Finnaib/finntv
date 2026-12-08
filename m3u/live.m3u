@@ -16355,6 +16355,9 @@ http://mhav1.com:2095/live/ht2990/742579548/2876.ts
 #EXTINF:-1 tvg-id="" tvg-name="MLB Network [US]" tvg-logo="" group-title="USA",MLB Network [US]
 http://mhav1.com:2095/live/ht2990/742579548/6653.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="MSG [US]" tvg-logo="" group-title="USA",MSG [US]
+http://mhav1.com:2095/live/ht2990/742579548/302977.ts
+
 #EXTINF:-1 tvg-id="" tvg-name="MSNBC [US]" tvg-logo="" group-title="USA",MSNBC [US]
 http://mhav1.com:2095/live/ht2990/742579548/14116.ts
 
