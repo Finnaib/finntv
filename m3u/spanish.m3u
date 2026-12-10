@@ -251,12 +251,6 @@ http://oha.to/play/1344073831/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Spain",Movistar Drama ᴱˢ(In VPNSuperUnlimitedProxy use server: "Switzerland17")
 http://oha.to/play/2748019555/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="Spain",Mega (Spain) (1080p)
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="Spain",Mega (Spain) HD (1080p)
-https://ignac16.github.io/voxel-tv-streams/mega.mpd
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/otnIdEu.png" group-title="Spain",KurdMax Music
 https://6476e46b58f91.streamlock.net/music/livestream/playlist.m3u8
 
@@ -271,12 +265,6 @@ https://5ff3d9babae13.streamlock.net/gtryhpwpwe/gtryhpwpwe/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="Spain",Nova
 http://185.189.225.150:85/nova/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="Spain",Nova (Spain) (1080p)
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Vx1F4o5.png" group-title="Spain",Nova (Spain) HD (1080p)
-https://ignac16.github.io/voxel-tv-streams/nova.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zsCZHMh.png" group-title="Spain",TVE Star HD
 https://rtvelivestream.akamaized.net/rtvesec/int/star_main.m3u8
