@@ -3193,6 +3193,9 @@ https://jmp2.uk/stvp-FR1300004LY
 #EXTINF:-1 tvg-chno="2878" tvg-id="FR2000005YM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2000005YM_20260901T054500SQUARE.png" tvg-country="FR" group-title="France",[Sports] 2878. Journal du Golf TV
 https://jmp2.uk/stvp-FR2000005YM
 
+#EXTINF:-1 tvg-chno="3025" tvg-id="FR17000038V" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR17000038V_20261208T061442SQUARE.png" tvg-country="FR" group-title="France",[Sports] 3025. Manchester City
+https://jmp2.uk/stvp-FR17000038V
+
 #EXTINF:-1 tvg-id="" tvg-name="[FR]TF1 Series Films" tvg-logo="" group-title="France",[FR]TF1 Series Films
 http://mhav1.com:2095/live/ht2990/742579548/172732.ts
 
@@ -7097,6 +7100,9 @@ https://jmp2.uk/stvp-ES31000013F
 #EXTINF:-1 tvg-chno="2937" tvg-id="ES3500003JZ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3500003JZ_20261124T072712SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 2937. Real Madrid TV
 https://jmp2.uk/stvp-ES3500003JZ
 
+#EXTINF:-1 tvg-chno="3020" tvg-id="ES1700007B1" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" tvg-country="ES" group-title="Spain",[Deporte] 3020. Manchester City
+https://jmp2.uk/stvp-ES1700007B1
+
 #EXTINF:-1 tvg-id="" tvg-name="Disney Junior [ES]" tvg-logo="" group-title="Spain",Disney Junior [ES]
 http://mhav1.com:2095/live/ht2990/742579548/122513.ts
 
@@ -7700,6 +7706,9 @@ https://jmp2.uk/stvp-GB4000015BP
 
 #EXTINF:-1 tvg-chno="2978" tvg-id="GB3700013W3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3700013W3_20261117T041800SQUARE.png" tvg-country="GB" group-title="United Kingdom",[Sport] 2978. Jamie Vardy's Having a Party
 https://jmp2.uk/stvp-GB3700013W3
+
+#EXTINF:-1 tvg-chno="3027" tvg-id="GB17000096A" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB17000096A_20261207T104405SQUARE.png" tvg-country="GB" group-title="United Kingdom",[Sport] 3027. Manchester City
+https://jmp2.uk/stvp-GB17000096A
 
 
 ################################################################################
