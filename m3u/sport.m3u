@@ -4942,25 +4942,19 @@ http://mhav1.com:2095/live/ht2990/742579548/32217.ts
 
 
 ################################################################################
-# MH Music Radio  راديو ام اتش
+# Music Radio  راديو
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="On Sport FM" tvg-logo="" group-title="MH Music Radio  راديو ام اتش",On Sport FM
-http://mhav1.com:2095/live/ht2990/742579548/82270.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="On Sport FM" tvg-logo="" group-title="MH Music Radio  راديو ام اتش",On Sport FM
+#EXTINF:-1 tvg-id="" tvg-name="On Sport FM" tvg-logo="" group-title="Music Radio  راديو",On Sport FM
 http://mhav1.com:2095/live/ht2990/742579548/82270.ts
 
 
 ################################################################################
-# MH Stars ام اتش ستارز
+# Music Radio  راديو 
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="MH_Hassan_Hosny" tvg-logo="" group-title="MH Stars ام اتش ستارز",MH_Hassan_Hosny
-http://mhav1.com:2095/live/ht2990/742579548/20075.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="MH_Hassan_Hosny" tvg-logo="" group-title="MH Stars ام اتش ستارز",MH_Hassan_Hosny
-http://mhav1.com:2095/live/ht2990/742579548/20075.ts
+#EXTINF:-1 tvg-id="" tvg-name="On Sport FM" tvg-logo="" group-title="Music Radio  راديو ",On Sport FM
+http://mhav1.com:2095/live/ht2990/742579548/82270.ts
 
 
 ################################################################################
@@ -7134,6 +7128,100 @@ http://mhav1.com:2095/live/ht2990/742579548/54784.ts
 
 
 ################################################################################
+# Sports VIP الدوري الالماني
+################################################################################
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 1 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/242209.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 10 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 10 HD
+http://mhav1.com:2095/live/ht2990/742579548/242218.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 11 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 11 HD
+http://mhav1.com:2095/live/ht2990/742579548/242219.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 12 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 12 HD
+http://mhav1.com:2095/live/ht2990/742579548/242220.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 2 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/242210.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 3 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 3 HD
+http://mhav1.com:2095/live/ht2990/742579548/242211.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 4 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 4 HD
+http://mhav1.com:2095/live/ht2990/742579548/242212.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 5 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 5 HD
+http://mhav1.com:2095/live/ht2990/742579548/242213.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 6 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 6 HD
+http://mhav1.com:2095/live/ht2990/742579548/242214.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 7 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 7 HD
+http://mhav1.com:2095/live/ht2990/742579548/242215.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 8 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 8 HD
+http://mhav1.com:2095/live/ht2990/742579548/242216.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 9 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 9 HD
+http://mhav1.com:2095/live/ht2990/742579548/242217.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="LIVE EVENT" tvg-logo="" group-title="Sports VIP الدوري الالماني",LIVE EVENT
+http://mhav1.com:2095/live/ht2990/742579548/242207.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="LIVE EVENT" tvg-logo="" group-title="Sports VIP الدوري الالماني",LIVE EVENT
+http://mhav1.com:2095/live/ht2990/742579548/242207.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 1 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/242209.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 2 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/242210.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 3 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 3 HD
+http://mhav1.com:2095/live/ht2990/742579548/242211.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 4 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 4 HD
+http://mhav1.com:2095/live/ht2990/742579548/242212.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 5 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 5 HD
+http://mhav1.com:2095/live/ht2990/742579548/242213.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 6 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 6 HD
+http://mhav1.com:2095/live/ht2990/742579548/242214.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 7 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 7 HD
+http://mhav1.com:2095/live/ht2990/742579548/242215.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 8 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 8 HD
+http://mhav1.com:2095/live/ht2990/742579548/242216.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 9 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 9 HD
+http://mhav1.com:2095/live/ht2990/742579548/242217.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 10 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 10 HD
+http://mhav1.com:2095/live/ht2990/742579548/242218.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 11 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 11 HD
+http://mhav1.com:2095/live/ht2990/742579548/242219.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="BUNDESLIGA 12 HD" tvg-logo="" group-title="Sports VIP الدوري الالماني",BUNDESLIGA 12 HD
+http://mhav1.com:2095/live/ht2990/742579548/242220.ts
+
+
+################################################################################
+# Stars  ستارز
+################################################################################
+
+#EXTINF:-1 tvg-id="" tvg-name="MH_Hassan_Hosny" tvg-logo="" group-title="Stars  ستارز",MH_Hassan_Hosny
+http://mhav1.com:2095/live/ht2990/742579548/20075.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="MH_Hassan_Hosny" tvg-logo="" group-title="Stars  ستارز",MH_Hassan_Hosny
+http://mhav1.com:2095/live/ht2990/742579548/20075.ts
+
+
+################################################################################
 # Starz Play الدوري الايطالي
 ################################################################################
 
@@ -7718,7 +7806,7 @@ https://jmp2.uk/stvp-GB17000096A
 #EXTINF:-1 tvg-chno="1657" tvg-id="USBC2400027NG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400027NG_20261106T175046SQUARE.png" tvg-country="US" group-title="United States",[Motor Sports] 1657. Top Gear
 https://jmp2.uk/stvp-USBC2400027NG
 
-#EXTINF:-1 tvg-chno="1658" tvg-id="USBB5200027Z5" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200027Z5_20261210T171107SQUARE.png" tvg-country="US" group-title="United States",[Motor Sports] 1658. Torque
+#EXTINF:-1 tvg-chno="1658" tvg-id="USBB5200027Z5" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200027Z5_20261211T202405SQUARE.png" tvg-country="US" group-title="United States",[Motor Sports] 1658. Torque
 https://jmp2.uk/stvp-USBB5200027Z5
 
 #EXTINF:-1 tvg-chno="1659" tvg-id="USBC3600005U9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600005U9_20260505T062506SQUARE.png" tvg-country="US" group-title="United States",[Motor Sports] 1659. Discovery Turbo TV
