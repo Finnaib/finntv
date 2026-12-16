@@ -3555,6 +3555,9 @@ https://jmp2.uk/stvp-FR600002ZR
 #EXTINF:-1 tvg-chno="2547" tvg-id="FR3600007GW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600007GW_20261117T042228SQUARE.png" tvg-country="FR" group-title="France",[Crime] 2547. Alerte Cobra
 https://jmp2.uk/stvp-FR3600007GW
 
+#EXTINF:-1 tvg-chno="3036" tvg-id="FR3000018HC" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3000018HC_20261215T041147SQUARE.png" tvg-country="FR" group-title="France",[Crime] 3036. Rex
+https://jmp2.uk/stvp-FR3000018HC
+
 #EXTINF:-1 tvg-chno="748" tvg-id="FR300001M1" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300001M1_20261201T053257SQUARE.png" tvg-country="FR" group-title="France",[Divertissement] 748. RMC Wow
 https://jmp2.uk/stvp-FR300001M1
 
@@ -5466,6 +5469,9 @@ https://jmp2.uk/stvp-IT2600005ZN
 #EXTINF:-1 tvg-chno="1253" tvg-id="IT2600003FM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600003FM_20260707T052556SQUARE.png" tvg-country="IT" group-title="Italy",[Film] 1253. Film d'azione - Rakuten TV
 https://jmp2.uk/stvp-IT2600003FM
 
+#EXTINF:-1 tvg-chno="1306" tvg-id="IT4600001JQ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4600001JQ_20261215T041535SQUARE.png" tvg-country="IT" group-title="Italy",[Film] 1306. Storie
+https://jmp2.uk/stvp-IT4600001JQ
+
 #EXTINF:-1 tvg-chno="1878" tvg-id="IT2600006JG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600006JG_20250121T012630SQUARE.png" tvg-country="IT" group-title="Italy",[Film] 1878. Film Asiatici - Rakuten TV
 https://jmp2.uk/stvp-IT2600006JG
 
@@ -5690,9 +5696,6 @@ https://jmp2.uk/stvp-ITBD3200004KN
 
 #EXTINF:-1 tvg-chno="1305" tvg-id="ITBD1900001R7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1900001R7_20241022T051652SQUARE.png" tvg-country="IT" group-title="Italy",[Serie TV] 1305. Martial Universe - La Serie Completa
 https://jmp2.uk/stvp-ITBD1900001R7
-
-#EXTINF:-1 tvg-chno="1306" tvg-id="IT4600001JQ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4600001JQ_20261215T041535SQUARE.png" tvg-country="IT" group-title="Italy",[Serie TV] 1306. Storie
-https://jmp2.uk/stvp-IT4600001JQ
 
 #EXTINF:-1 tvg-chno="1307" tvg-id="IT3600007QQ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3600007QQ_20261201T165540SQUARE.png" tvg-country="IT" group-title="Italy",[Serie TV] 1307. Soap Turco
 https://jmp2.uk/stvp-IT3600007QQ
