@@ -6533,9 +6533,6 @@ http://mhav1.com:2095/series/ht2990/742579548/111.ts
 #EXTINF:-1 tvg-id="" tvg-name="The Woman in the Wall" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRfuoRr56npYlDx7M0m3OgMhUs9.jpg" group-title="English Series [حديثه]",The Woman in the Wall
 http://mhav1.com:2095/series/ht2990/742579548/3323.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="This City Is Ours" tvg-logo="http://images.hyper-33.shop:80/images/53XOoTGPTVG5EmciGx8e2wpDOk0_big.jpg" group-title="English Series [حديثه]",This City Is Ours
-http://mhav1.com:2095/series/ht2990/742579548/5553.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="This Town" tvg-logo="http://images.hyper-33.shop:80/images/l48hfg9xsJfTYHsJs0qS5ovaD6Z_big.jpg" group-title="English Series [حديثه]",This Town
 http://mhav1.com:2095/series/ht2990/742579548/4210.ts
 
@@ -13570,6 +13567,9 @@ http://mhav1.com:2095/series/ht2990/742579548/5778.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="The Lord of the Rings" tvg-logo="http://images.hyper-33.shop:80/images/65DUg8EWQclOnDfNWWdL5Xp6H8F_big.jpg" group-title="مسلسلات أجنبى تعرض الان",The Lord of the Rings
 http://mhav1.com:2095/series/ht2990/742579548/1733.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="This City Is Ours" tvg-logo="http://images.hyper-33.shop:80/images/53XOoTGPTVG5EmciGx8e2wpDOk0_big.jpg" group-title="مسلسلات أجنبى تعرض الان",This City Is Ours
+http://mhav1.com:2095/series/ht2990/742579548/5553.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="Tracker" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ivhqGQa4ndqDatKiASIfSMJIJuh.jpg" group-title="مسلسلات أجنبى تعرض الان",Tracker
 http://mhav1.com:2095/series/ht2990/742579548/3428.ts
