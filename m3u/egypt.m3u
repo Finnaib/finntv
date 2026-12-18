@@ -891,6 +891,9 @@ http://mhav1.com:2095/live/ht2990/742579548/64412.ts
 #EXTINF:-1 tvg-id="" tvg-name="MBC Masr 2 SD" tvg-logo="" group-title="MBC",MBC Masr 2 SD
 http://mhav1.com:2095/live/ht2990/742579548/232127.ts
 
+#EXTINF:-1 tvg-id="" tvg-name="MBC Masr Comedy HD" tvg-logo="" group-title="MBC",MBC Masr Comedy HD
+http://mhav1.com:2095/live/ht2990/742579548/303884.ts
+
 #EXTINF:-1 tvg-id="" tvg-name="MBC Masr Drama" tvg-logo="" group-title="MBC",MBC Masr Drama
 http://mhav1.com:2095/live/ht2990/742579548/168136.ts
 
@@ -909,29 +912,17 @@ http://mhav1.com:2095/live/ht2990/742579548/32403.ts
 #EXTINF:-1 tvg-id="" tvg-name="MBC PANORAMA HD" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/191.jpg?ver=80969" group-title="MBC",MBC PANORAMA HD
 http://mhav1.com:2095/live/ht2990/742579548/4610.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="MBC PLUS" tvg-logo="" group-title="MBC",MBC PLUS
-http://mhav1.com:2095/live/ht2990/742579548/261597.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="MBC POWER" tvg-logo="" group-title="MBC",MBC POWER
 http://mhav1.com:2095/live/ht2990/742579548/261600.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="MBC POWER +" tvg-logo="" group-title="MBC",MBC POWER +
-http://mhav1.com:2095/live/ht2990/742579548/261607.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="MBC PREMIUM" tvg-logo="" group-title="MBC",MBC PREMIUM
 http://mhav1.com:2095/live/ht2990/742579548/261598.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="MBC SEVEN HD" tvg-logo="" group-title="MBC",MBC SEVEN HD
-http://mhav1.com:2095/live/ht2990/742579548/261602.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC TOONS" tvg-logo="" group-title="MBC",MBC TOONS
 http://mhav1.com:2095/live/ht2990/742579548/261596.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC VARIETY FHD" tvg-logo="" group-title="MBC",MBC VARIETY FHD
 http://mhav1.com:2095/live/ht2990/742579548/32402.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="MBC WANASH FHD " tvg-logo="" group-title="MBC",MBC WANASH FHD 
-http://mhav1.com:2095/live/ht2990/742579548/32405.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC ZOOM" tvg-logo="" group-title="MBC",MBC ZOOM
 http://mhav1.com:2095/live/ht2990/742579548/261604.ts
