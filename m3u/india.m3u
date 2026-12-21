@@ -651,7 +651,7 @@ https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOi
 https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="INDIA",ETV Music (1080p)
-https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wPzPUrK.png" group-title="INDIA",Hope Channel India (576p)
 https://cdn.pishow.tv/ott/live/1385/master.m3u8
@@ -1687,7 +1687,7 @@ https://ay-obiram.emonsa4.workers.dev/channel-i.m3u8
 https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png" group-title="Bangladesh",Colors Bangla HD
-https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/desh_tv.png" group-title="Bangladesh",Desh TV
 https://ay-obiram.emonsa4.workers.dev/desh-tv.m3u8
@@ -1768,7 +1768,7 @@ https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c
 http://premimum.online:80/live/jen12345/jen54321/98854.ts
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_plus_hd.png" group-title="Bangladesh",Star Plus HD
-http://38.96.178.205/STARPLUS/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_hd.png" group-title="Bangladesh",Colors HD
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
@@ -1843,7 +1843,7 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zee24ghantaa-xiaomi/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hum_tv.png" group-title="Bangladesh",Hum TV
-https://ay-obiram.emonsa4.workers.dev/hum-tv.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_digital.png" group-title="Bangladesh",ARY Digital
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
@@ -1858,7 +1858,7 @@ https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies.png" group-title="Bangladesh",Star Movies
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
+http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="Bangladesh",Star Movies Select
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
@@ -1867,7 +1867,7 @@ https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_movies.png" group-title="Bangladesh",Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_channel_latin_america.svg" group-title="Bangladesh",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
@@ -2485,7 +2485,7 @@ http://27.124.71.27/Willow_Extra/index.m3u8
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_cricket.png" group-title="CRICKET",Sky Sports Cricket
-http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8
+http://dtfcw0dz.vexiumis.top/iptv/QL63XCPSAXD83XW54XEES2PB/9258/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ten_cricket.png" group-title="CRICKET",Ten Cricket
 https://toffee-obiramtv.emonsa4.workers.dev/sony-ten-cricket.m3u8
@@ -2601,6 +2601,14 @@ https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg008
 
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAFARI_TV/images/LOGO_HD/image.png" group-title="Documentary",like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Documentary",Safari TV (576p)
 https://fta.ektv.in/live/410/master.m3u8
+
+
+################################################################################
+# Documentary;News
+################################################################################
+
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA" group-title="Documentary;News",India TV Aap Ki Adalat (1080p) [Geo-blocked]
+https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
 
 
 ################################################################################
@@ -4148,7 +4156,7 @@ http://38.224.231.176:8000/play/a01j/index.m3u8
 http://190.60.32.178:8178/play/a0j0/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nick_jr.png" group-title="KIDS",Nick Jr. CEE
-http://88.212.7.14/live/nick_junior_hun/index.m3u8
+http://88.212.15.50/live/test_nick_jr/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_xd.png" group-title="KIDS",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
@@ -4226,7 +4234,7 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=36
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tooncast_southamerica.png" group-title="KIDS",Tooncast
-http://45.228.234.30:16000/play/a019/index.m3u8
+http://190.61.42.218:9000/play/a06i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv2_kids.png" group-title="KIDS",TV2 Kids
 http://88.212.7.14/live/tv2_kids/index.m3u8
@@ -4390,7 +4398,7 @@ http://103.175.73.12:8080/live/257/257_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="Movies",B4U Bhojpuri (1080p)
 https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="Movies",B4U Bhojpuri Plus (576p) [Geo-blocked]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="Movies",B4U Bhojpuri + (576p) [Geo-blocked]
 https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" group-title="Movies",B4U Kadak (576p)
