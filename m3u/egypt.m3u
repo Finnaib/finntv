@@ -840,9 +840,6 @@ http://mhav1.com:2095/live/ht2990/742579548/4991.ts
 #EXTINF:-1 tvg-id="" tvg-name="MBC Drama+ HEVC" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/25.jpg" group-title="MBC",MBC Drama+ HEVC
 http://mhav1.com:2095/live/ht2990/742579548/64409.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="MBC EIGHT" tvg-logo="" group-title="MBC",MBC EIGHT
-http://mhav1.com:2095/live/ht2990/742579548/261606.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="MBC FAMILY" tvg-logo="" group-title="MBC",MBC FAMILY
 http://mhav1.com:2095/live/ht2990/742579548/261595.ts
 
@@ -869,9 +866,6 @@ http://mhav1.com:2095/live/ht2990/742579548/2742.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC MAX FHD" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/17.jpg" group-title="MBC",MBC MAX FHD
 http://mhav1.com:2095/live/ht2990/742579548/32401.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="MBC MOVIES" tvg-logo="" group-title="MBC",MBC MOVIES
-http://mhav1.com:2095/live/ht2990/742579548/261601.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC Masr" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/1176.jpg" group-title="MBC",MBC Masr
 http://mhav1.com:2095/live/ht2990/742579548/2003.ts
@@ -923,9 +917,6 @@ http://mhav1.com:2095/live/ht2990/742579548/261596.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC VARIETY FHD" tvg-logo="" group-title="MBC",MBC VARIETY FHD
 http://mhav1.com:2095/live/ht2990/742579548/32402.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="MBC ZOOM" tvg-logo="" group-title="MBC",MBC ZOOM
-http://mhav1.com:2095/live/ht2990/742579548/261604.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC_DERAMA_FHD" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/25.jpg" group-title="MBC",MBC_DERAMA_FHD
 http://mhav1.com:2095/live/ht2990/742579548/32399.ts
@@ -1352,9 +1343,6 @@ http://mhav1.com:2095/live/ht2990/742579548/4941.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[Vip]Osn_Fann" tvg-logo="" group-title="OSN",[Vip]Osn_Fann
 http://mhav1.com:2095/live/ht2990/742579548/542.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[Vip]Osn_Kids_Zone" tvg-logo="" group-title="OSN",[Vip]Osn_Kids_Zone
-http://mhav1.com:2095/live/ht2990/742579548/4940.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[Vip]Osn_Movies_Hollywood_HD" tvg-logo="" group-title="OSN",[Vip]Osn_Movies_Hollywood_HD
 http://mhav1.com:2095/live/ht2990/742579548/2208.ts
