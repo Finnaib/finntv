@@ -3061,9 +3061,6 @@ http://mhav1.com:2095/live/ht2990/742579548/72424.ts
 # France
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="[FR] BFm Sport" tvg-logo="" group-title="France",[FR] BFm Sport
-http://mhav1.com:2095/live/ht2990/742579548/2957.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="[FR] CANAL SPORT" tvg-logo="" group-title="France",[FR] CANAL SPORT
 http://mhav1.com:2095/live/ht2990/742579548/2950.ts
 
@@ -3132,9 +3129,6 @@ http://mhav1.com:2095/live/ht2990/742579548/2937.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[FR]_Disney_Channel" tvg-logo="" group-title="France",[FR]_Disney_Channel
 http://mhav1.com:2095/live/ht2990/742579548/2938.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[FR]_Disney_Cinema_HD" tvg-logo="" group-title="France",[FR]_Disney_Cinema_HD
-http://mhav1.com:2095/live/ht2990/742579548/3903.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[FR]_Disney_XD" tvg-logo="" group-title="France",[FR]_Disney_XD
 http://mhav1.com:2095/live/ht2990/742579548/3904.ts
@@ -3249,12 +3243,6 @@ http://mhav1.com:2095/live/ht2990/742579548/4689.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[FR]_Disney_XD" tvg-logo="" group-title="France",[FR]_Disney_XD
 http://mhav1.com:2095/live/ht2990/742579548/3904.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[FR]_Disney_Cinema_HD" tvg-logo="" group-title="France",[FR]_Disney_Cinema_HD
-http://mhav1.com:2095/live/ht2990/742579548/3903.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[FR] BFm Sport" tvg-logo="" group-title="France",[FR] BFm Sport
-http://mhav1.com:2095/live/ht2990/742579548/2957.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="[FR] CANAL SPORT" tvg-logo="" group-title="France",[FR] CANAL SPORT
 http://mhav1.com:2095/live/ht2990/742579548/2950.ts
