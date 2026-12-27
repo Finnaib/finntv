@@ -4943,143 +4943,95 @@ http://mhav1.com:2095/live/ht2990/742579548/82270.ts
 # Netherland
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 [NL]" tvg-logo="" group-title="Netherland",EUROSPORT 1 [NL]
-http://mhav1.com:2095/live/ht2990/742579548/4247.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/9c99903730dcdd4202c8e2e14d9dfe3f.png" group-title="Netherland",NL: Disney Channel
+http://mhav1.com:2095/live/ht2990/742579548/305261.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 [NL]" tvg-logo="" group-title="Netherland",EUROSPORT 2 [NL]
-http://mhav1.com:2095/live/ht2990/742579548/4246.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Junior" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/8a91f712ecb8d6dbf56807d350172b04.png" group-title="Netherland",NL: Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305260.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="UFC Network HD [NL]" tvg-logo="" group-title="Netherland",UFC Network HD [NL]
-http://mhav1.com:2095/live/ht2990/742579548/71448.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/fba7aa6abb3a938d6d2da99a29f57a8c.png" group-title="Netherland",NL: ESPN
+http://mhav1.com:2095/live/ht2990/742579548/305252.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Veronica/DisneyXD HD [NL]" tvg-logo="" group-title="Netherland",Veronica/DisneyXD HD [NL]
-http://mhav1.com:2095/live/ht2990/742579548/15128.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/f8d4dbda121c0cfc982516038b068e70.png" group-title="Netherland",NL: ESPN 2
+http://mhav1.com:2095/live/ht2990/742579548/305251.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO_SPORT_Racing [NL]" tvg-logo="" group-title="Netherland",ZIGGO_SPORT_Racing [NL]
-http://mhav1.com:2095/live/ht2990/742579548/3044.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/60f126e910a86dc97e8c75e0e799fad0.png" group-title="Netherland",NL: ESPN 3
+http://mhav1.com:2095/live/ht2990/742579548/305250.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Docu HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Docu HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121491.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/25459a2e8dd1ae1419024458ee7d4418.png" group-title="Netherland",NL: ESPN 4
+http://mhav1.com:2095/live/ht2990/742579548/305249.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Golf HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Golf HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121489.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Eurosport 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/d5e361ea894402e5f0a3d02825e0c1c6.png" group-title="Netherland",NL: Eurosport 1
+http://mhav1.com:2095/live/ht2990/742579548/305248.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121486.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Eurosport 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/7bea1ec666c4776b520707139174f0c6.png" group-title="Netherland",NL: Eurosport 2
+http://mhav1.com:2095/live/ht2990/742579548/305247.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Racing HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Racing HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121490.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Viaplay F1 Olav Mol" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Netherland",NL: Viaplay F1 Olav Mol
+http://mhav1.com:2095/live/ht2990/742579548/305107.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Select HD" tvg-logo="" group-title="Netherland",Ziggo Sport Select HD
-http://mhav1.com:2095/live/ht2990/742579548/77961.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/7c08e1e727fdc5b559cc8195f8249ad9.svg" group-title="Netherland",NL: Ziggo Sport 1
+http://mhav1.com:2095/live/ht2990/742579548/305246.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Select HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Select HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121487.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/f1300af9cda7a9add012d8a346596286.svg" group-title="Netherland",NL: Ziggo Sport 2
+http://mhav1.com:2095/live/ht2990/742579548/305245.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Voetbal HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Voetbal HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121488.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/adeb441b40ba81370f8bbf839a6027ae.webp" group-title="Netherland",NL: Ziggo Sport 3
+http://mhav1.com:2095/live/ht2990/742579548/305244.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo_Sport_Voetbal [NL]" tvg-logo="" group-title="Netherland",Ziggo_Sport_Voetbal [NL]
-http://mhav1.com:2095/live/ht2990/742579548/3045.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/e934f6d4b908c3417f4979c515351b5d.webp" group-title="Netherland",NL: Ziggo Sport 4
+http://mhav1.com:2095/live/ht2990/742579548/305243.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]Disney_Channel" tvg-logo="" group-title="Netherland",[NL]Disney_Channel
-http://mhav1.com:2095/live/ht2990/742579548/12761.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 5" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/05f9a4d8b6de738e1e3911f12ace9461.webp" group-title="Netherland",NL: Ziggo Sport 5
+http://mhav1.com:2095/live/ht2990/742579548/305242.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 1 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/3038.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 6" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/10411ea4af545cf1f2c1cf8cc60fc6b5.svg" group-title="Netherland",NL: Ziggo Sport 6
+http://mhav1.com:2095/live/ht2990/742579548/305241.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 2 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/3039.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/9c99903730dcdd4202c8e2e14d9dfe3f.png" group-title="Netherland",NL: Disney Channel
+http://mhav1.com:2095/live/ht2990/742579548/305261.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 3 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/3040.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Junior" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/8a91f712ecb8d6dbf56807d350172b04.png" group-title="Netherland",NL: Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305260.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 4 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 4 HD
-http://mhav1.com:2095/live/ht2990/742579548/3041.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/fba7aa6abb3a938d6d2da99a29f57a8c.png" group-title="Netherland",NL: ESPN
+http://mhav1.com:2095/live/ht2990/742579548/305252.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]FOX Channel" tvg-logo="" group-title="Netherland",[NL]FOX Channel
-http://mhav1.com:2095/live/ht2990/742579548/3037.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/f8d4dbda121c0cfc982516038b068e70.png" group-title="Netherland",NL: ESPN 2
+http://mhav1.com:2095/live/ht2990/742579548/305251.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]SPORT1_GOLF" tvg-logo="" group-title="Netherland",[NL]SPORT1_GOLF
-http://mhav1.com:2095/live/ht2990/742579548/3046.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/60f126e910a86dc97e8c75e0e799fad0.png" group-title="Netherland",NL: ESPN 3
+http://mhav1.com:2095/live/ht2990/742579548/305250.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]SPORT_1_VOETBAL" tvg-logo="" group-title="Netherland",[NL]SPORT_1_VOETBAL
-http://mhav1.com:2095/live/ht2990/742579548/3047.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/25459a2e8dd1ae1419024458ee7d4418.png" group-title="Netherland",NL: ESPN 4
+http://mhav1.com:2095/live/ht2990/742579548/305249.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Disney Channel HD" tvg-logo="" group-title="Netherland",|NL| Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/121561.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Eurosport 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/d5e361ea894402e5f0a3d02825e0c1c6.png" group-title="Netherland",NL: Eurosport 1
+http://mhav1.com:2095/live/ht2990/742579548/305248.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Viaplay F1" tvg-logo="" group-title="Netherland",|NL| Viaplay F1
-http://mhav1.com:2095/live/ht2990/742579548/156153.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Eurosport 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/7bea1ec666c4776b520707139174f0c6.png" group-title="Netherland",NL: Eurosport 2
+http://mhav1.com:2095/live/ht2990/742579548/305247.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Viaplay F1" tvg-logo="" group-title="Netherland",|NL| Viaplay F1
-http://mhav1.com:2095/live/ht2990/742579548/156153.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/7c08e1e727fdc5b559cc8195f8249ad9.svg" group-title="Netherland",NL: Ziggo Sport 1
+http://mhav1.com:2095/live/ht2990/742579548/305246.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Disney Channel HD" tvg-logo="" group-title="Netherland",|NL| Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/121561.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/f1300af9cda7a9add012d8a346596286.svg" group-title="Netherland",NL: Ziggo Sport 2
+http://mhav1.com:2095/live/ht2990/742579548/305245.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Docu HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Docu HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121491.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 3" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/adeb441b40ba81370f8bbf839a6027ae.webp" group-title="Netherland",NL: Ziggo Sport 3
+http://mhav1.com:2095/live/ht2990/742579548/305244.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Racing HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Racing HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121490.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 4" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/e934f6d4b908c3417f4979c515351b5d.webp" group-title="Netherland",NL: Ziggo Sport 4
+http://mhav1.com:2095/live/ht2990/742579548/305243.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Golf HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Golf HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121489.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 5" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/05f9a4d8b6de738e1e3911f12ace9461.webp" group-title="Netherland",NL: Ziggo Sport 5
+http://mhav1.com:2095/live/ht2990/742579548/305242.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Voetbal HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Voetbal HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121488.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 6" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-12/10411ea4af545cf1f2c1cf8cc60fc6b5.svg" group-title="Netherland",NL: Ziggo Sport 6
+http://mhav1.com:2095/live/ht2990/742579548/305241.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Select HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport Select HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121487.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport HD |NL|" tvg-logo="" group-title="Netherland",Ziggo Sport HD |NL|
-http://mhav1.com:2095/live/ht2990/742579548/121486.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo Sport Select HD" tvg-logo="" group-title="Netherland",Ziggo Sport Select HD
-http://mhav1.com:2095/live/ht2990/742579548/77961.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="UFC Network HD [NL]" tvg-logo="" group-title="Netherland",UFC Network HD [NL]
-http://mhav1.com:2095/live/ht2990/742579548/71448.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="Veronica/DisneyXD HD [NL]" tvg-logo="" group-title="Netherland",Veronica/DisneyXD HD [NL]
-http://mhav1.com:2095/live/ht2990/742579548/15128.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]Disney_Channel" tvg-logo="" group-title="Netherland",[NL]Disney_Channel
-http://mhav1.com:2095/live/ht2990/742579548/12761.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 [NL]" tvg-logo="" group-title="Netherland",EUROSPORT 1 [NL]
-http://mhav1.com:2095/live/ht2990/742579548/4247.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 [NL]" tvg-logo="" group-title="Netherland",EUROSPORT 2 [NL]
-http://mhav1.com:2095/live/ht2990/742579548/4246.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]SPORT_1_VOETBAL" tvg-logo="" group-title="Netherland",[NL]SPORT_1_VOETBAL
-http://mhav1.com:2095/live/ht2990/742579548/3047.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]SPORT1_GOLF" tvg-logo="" group-title="Netherland",[NL]SPORT1_GOLF
-http://mhav1.com:2095/live/ht2990/742579548/3046.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="Ziggo_Sport_Voetbal [NL]" tvg-logo="" group-title="Netherland",Ziggo_Sport_Voetbal [NL]
-http://mhav1.com:2095/live/ht2990/742579548/3045.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO_SPORT_Racing [NL]" tvg-logo="" group-title="Netherland",ZIGGO_SPORT_Racing [NL]
-http://mhav1.com:2095/live/ht2990/742579548/3044.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 4 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 4 HD
-http://mhav1.com:2095/live/ht2990/742579548/3041.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 3 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/3040.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 2 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/3039.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]ESPN 1 HD" tvg-logo="" group-title="Netherland",[NL]ESPN 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/3038.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="[NL]FOX Channel" tvg-logo="" group-title="Netherland",[NL]FOX Channel
-http://mhav1.com:2095/live/ht2990/742579548/3037.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Viaplay F1 Olav Mol" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" group-title="Netherland",NL: Viaplay F1 Olav Mol
+http://mhav1.com:2095/live/ht2990/742579548/305107.ts
 
 
 ################################################################################
@@ -8504,140 +8456,152 @@ http://mhav1.com:2095/live/ht2990/742579548/123270.ts
 # YES
 ################################################################################
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes 5SPORT HD" tvg-logo="" group-title="YES",Yes 5SPORT HD
-http://mhav1.com:2095/live/ht2990/742579548/229763.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes 5SPORT HD" tvg-logo="" group-title="YES",IS: Yes 5SPORT HD
+http://mhav1.com:2095/live/ht2990/742579548/304996.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Channel HD" tvg-logo="" group-title="YES",Yes Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/229753.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Channel HD" tvg-logo="" group-title="YES",IS: Yes Disney Channel HD
+http://mhav1.com:2095/live/ht2990/742579548/304987.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Junior" tvg-logo="" group-title="YES",Yes Disney Junior
-http://mhav1.com:2095/live/ht2990/742579548/229834.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Junior" tvg-logo="" group-title="YES",IS: Yes Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305052.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes DisneyJunior" tvg-logo="" group-title="YES",Yes DisneyJunior
-http://mhav1.com:2095/live/ht2990/742579548/229752.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes DisneyJunior" tvg-logo="" group-title="YES",IS: Yes DisneyJunior
+http://mhav1.com:2095/live/ht2990/742579548/304986.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes EuroSport 1 HD" tvg-logo="" group-title="YES",Yes EuroSport 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/229748.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes EuroSport 1 HD" tvg-logo="" group-title="YES",IS: Yes EuroSport 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/304982.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes EuroSport 2 HD" tvg-logo="" group-title="YES",Yes EuroSport 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/229747.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes EuroSport 2 HD" tvg-logo="" group-title="YES",IS: Yes EuroSport 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/304981.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Eurosport HD" tvg-logo="" group-title="YES",Yes Eurosport HD
-http://mhav1.com:2095/live/ht2990/742579548/229783.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Extreme Sports" tvg-logo="" group-title="YES",IS: Yes Extreme Sports
+http://mhav1.com:2095/live/ht2990/742579548/305053.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Extreme Sports" tvg-logo="" group-title="YES",Yes Extreme Sports
-http://mhav1.com:2095/live/ht2990/742579548/229835.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sky News" tvg-logo="" group-title="YES",IS: Yes Sky News
+http://mhav1.com:2095/live/ht2990/742579548/305003.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes One 1 Sport HD" tvg-logo="" group-title="YES",Yes One 1 Sport HD
-http://mhav1.com:2095/live/ht2990/742579548/229816.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 1 HD" tvg-logo="" group-title="YES",IS: Yes Sport 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/304962.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sky News" tvg-logo="" group-title="YES",Yes Sky News
-http://mhav1.com:2095/live/ht2990/742579548/229778.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 2 FHD" tvg-logo="" group-title="YES",IS: Yes Sport 2 FHD
+http://mhav1.com:2095/live/ht2990/742579548/304961.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 1 FHD" tvg-logo="" group-title="YES",Yes Sport 1 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229825.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 3 HD" tvg-logo="" group-title="YES",IS: Yes Sport 3 HD
+http://mhav1.com:2095/live/ht2990/742579548/304960.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 1 HD" tvg-logo="" group-title="YES",Yes Sport 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/229714.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 4 HD" tvg-logo="" group-title="YES",IS: Yes Sport 4 HD
+http://mhav1.com:2095/live/ht2990/742579548/304959.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 2 FHD" tvg-logo="" group-title="YES",Yes Sport 2 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229713.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Sport 5 4K" tvg-logo="" group-title="YES",Is: Sport 5 4K
+http://mhav1.com:2095/live/ht2990/742579548/305092.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 2 HD" tvg-logo="" group-title="YES",Yes Sport 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/229824.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Eurosport HD" tvg-logo="" group-title="YES",Is: Yes Eurosport HD
+http://mhav1.com:2095/live/ht2990/742579548/305006.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 3 FHD" tvg-logo="" group-title="YES",Yes Sport 3 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229823.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes One 1 Sport HD" tvg-logo="" group-title="YES",Is: Yes One 1 Sport HD
+http://mhav1.com:2095/live/ht2990/742579548/305034.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 3 HD" tvg-logo="" group-title="YES",Yes Sport 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/229712.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 1 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 1 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305043.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 4 FHD" tvg-logo="" group-title="YES",Yes Sport 4 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229822.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 2 HD" tvg-logo="" group-title="YES",Is: Yes Sport 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/305042.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 4 HD" tvg-logo="" group-title="YES",Yes Sport 4 HD
-http://mhav1.com:2095/live/ht2990/742579548/229711.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 3 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 3 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305041.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Gold" tvg-logo="" group-title="YES",Yes Sport 5 Gold
-http://mhav1.com:2095/live/ht2990/742579548/229817.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 4 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 4 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305040.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 HD" tvg-logo="" group-title="YES",Yes Sport 5 HD
-http://mhav1.com:2095/live/ht2990/742579548/229821.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 4k" tvg-logo="" group-title="YES",Is: Yes Sport 5 4k
+http://mhav1.com:2095/live/ht2990/742579548/305070.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Live HD [ Live Match ]" tvg-logo="" group-title="YES",Yes Sport 5 Live HD [ Live Match ]
-http://mhav1.com:2095/live/ht2990/742579548/229820.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Gold" tvg-logo="" group-title="YES",Is: Yes Sport 5 Gold
+http://mhav1.com:2095/live/ht2990/742579548/305035.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Plus" tvg-logo="" group-title="YES",Yes Sport 5 Plus
-http://mhav1.com:2095/live/ht2990/742579548/229819.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 HD" tvg-logo="" group-title="YES",Is: Yes Sport 5 HD
+http://mhav1.com:2095/live/ht2990/742579548/305039.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Stars HD" tvg-logo="" group-title="YES",Yes Sport 5 Stars HD
-http://mhav1.com:2095/live/ht2990/742579548/229818.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Live HD [ Live Match ]" tvg-logo="" group-title="YES",Is: Yes Sport 5 Live HD [ Live Match ]
+http://mhav1.com:2095/live/ht2990/742579548/305038.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Extreme Sports" tvg-logo="" group-title="YES",Yes Extreme Sports
-http://mhav1.com:2095/live/ht2990/742579548/229835.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Plus" tvg-logo="" group-title="YES",Is: Yes Sport 5 Plus
+http://mhav1.com:2095/live/ht2990/742579548/305037.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Junior" tvg-logo="" group-title="YES",Yes Disney Junior
-http://mhav1.com:2095/live/ht2990/742579548/229834.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Stars HD" tvg-logo="" group-title="YES",Is: Yes Sport 5 Stars HD
+http://mhav1.com:2095/live/ht2990/742579548/305036.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 1 FHD" tvg-logo="" group-title="YES",Yes Sport 1 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229825.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Sport 5 4K" tvg-logo="" group-title="YES",Is: Sport 5 4K
+http://mhav1.com:2095/live/ht2990/742579548/305092.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 2 HD" tvg-logo="" group-title="YES",Yes Sport 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/229824.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 4k" tvg-logo="" group-title="YES",Is: Yes Sport 5 4k
+http://mhav1.com:2095/live/ht2990/742579548/305070.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 3 FHD" tvg-logo="" group-title="YES",Yes Sport 3 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229823.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Extreme Sports" tvg-logo="" group-title="YES",IS: Yes Extreme Sports
+http://mhav1.com:2095/live/ht2990/742579548/305053.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 4 FHD" tvg-logo="" group-title="YES",Yes Sport 4 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229822.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Junior" tvg-logo="" group-title="YES",IS: Yes Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305052.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 HD" tvg-logo="" group-title="YES",Yes Sport 5 HD
-http://mhav1.com:2095/live/ht2990/742579548/229821.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 1 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 1 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305043.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Live HD [ Live Match ]" tvg-logo="" group-title="YES",Yes Sport 5 Live HD [ Live Match ]
-http://mhav1.com:2095/live/ht2990/742579548/229820.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 2 HD" tvg-logo="" group-title="YES",Is: Yes Sport 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/305042.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Plus" tvg-logo="" group-title="YES",Yes Sport 5 Plus
-http://mhav1.com:2095/live/ht2990/742579548/229819.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 3 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 3 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305041.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Stars HD" tvg-logo="" group-title="YES",Yes Sport 5 Stars HD
-http://mhav1.com:2095/live/ht2990/742579548/229818.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 4 FHD" tvg-logo="" group-title="YES",Is: Yes Sport 4 FHD
+http://mhav1.com:2095/live/ht2990/742579548/305040.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Gold" tvg-logo="" group-title="YES",Yes Sport 5 Gold
-http://mhav1.com:2095/live/ht2990/742579548/229817.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 HD" tvg-logo="" group-title="YES",Is: Yes Sport 5 HD
+http://mhav1.com:2095/live/ht2990/742579548/305039.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes One 1 Sport HD" tvg-logo="" group-title="YES",Yes One 1 Sport HD
-http://mhav1.com:2095/live/ht2990/742579548/229816.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Live HD [ Live Match ]" tvg-logo="" group-title="YES",Is: Yes Sport 5 Live HD [ Live Match ]
+http://mhav1.com:2095/live/ht2990/742579548/305038.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Eurosport HD" tvg-logo="" group-title="YES",Yes Eurosport HD
-http://mhav1.com:2095/live/ht2990/742579548/229783.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Plus" tvg-logo="" group-title="YES",Is: Yes Sport 5 Plus
+http://mhav1.com:2095/live/ht2990/742579548/305037.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sky News" tvg-logo="" group-title="YES",Yes Sky News
-http://mhav1.com:2095/live/ht2990/742579548/229778.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Stars HD" tvg-logo="" group-title="YES",Is: Yes Sport 5 Stars HD
+http://mhav1.com:2095/live/ht2990/742579548/305036.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes 5SPORT HD" tvg-logo="" group-title="YES",Yes 5SPORT HD
-http://mhav1.com:2095/live/ht2990/742579548/229763.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Gold" tvg-logo="" group-title="YES",Is: Yes Sport 5 Gold
+http://mhav1.com:2095/live/ht2990/742579548/305035.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Channel HD" tvg-logo="" group-title="YES",Yes Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/229753.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes One 1 Sport HD" tvg-logo="" group-title="YES",Is: Yes One 1 Sport HD
+http://mhav1.com:2095/live/ht2990/742579548/305034.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes DisneyJunior" tvg-logo="" group-title="YES",Yes DisneyJunior
-http://mhav1.com:2095/live/ht2990/742579548/229752.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Eurosport HD" tvg-logo="" group-title="YES",Is: Yes Eurosport HD
+http://mhav1.com:2095/live/ht2990/742579548/305006.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes EuroSport 1 HD" tvg-logo="" group-title="YES",Yes EuroSport 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/229748.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sky News" tvg-logo="" group-title="YES",IS: Yes Sky News
+http://mhav1.com:2095/live/ht2990/742579548/305003.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes EuroSport 2 HD" tvg-logo="" group-title="YES",Yes EuroSport 2 HD
-http://mhav1.com:2095/live/ht2990/742579548/229747.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes 5SPORT HD" tvg-logo="" group-title="YES",IS: Yes 5SPORT HD
+http://mhav1.com:2095/live/ht2990/742579548/304996.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 1 HD" tvg-logo="" group-title="YES",Yes Sport 1 HD
-http://mhav1.com:2095/live/ht2990/742579548/229714.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Channel HD" tvg-logo="" group-title="YES",IS: Yes Disney Channel HD
+http://mhav1.com:2095/live/ht2990/742579548/304987.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 2 FHD" tvg-logo="" group-title="YES",Yes Sport 2 FHD
-http://mhav1.com:2095/live/ht2990/742579548/229713.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes DisneyJunior" tvg-logo="" group-title="YES",IS: Yes DisneyJunior
+http://mhav1.com:2095/live/ht2990/742579548/304986.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 3 HD" tvg-logo="" group-title="YES",Yes Sport 3 HD
-http://mhav1.com:2095/live/ht2990/742579548/229712.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes EuroSport 1 HD" tvg-logo="" group-title="YES",IS: Yes EuroSport 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/304982.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 4 HD" tvg-logo="" group-title="YES",Yes Sport 4 HD
-http://mhav1.com:2095/live/ht2990/742579548/229711.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes EuroSport 2 HD" tvg-logo="" group-title="YES",IS: Yes EuroSport 2 HD
+http://mhav1.com:2095/live/ht2990/742579548/304981.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 1 HD" tvg-logo="" group-title="YES",IS: Yes Sport 1 HD
+http://mhav1.com:2095/live/ht2990/742579548/304962.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 2 FHD" tvg-logo="" group-title="YES",IS: Yes Sport 2 FHD
+http://mhav1.com:2095/live/ht2990/742579548/304961.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 3 HD" tvg-logo="" group-title="YES",IS: Yes Sport 3 HD
+http://mhav1.com:2095/live/ht2990/742579548/304960.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Sport 4 HD" tvg-logo="" group-title="YES",IS: Yes Sport 4 HD
+http://mhav1.com:2095/live/ht2990/742579548/304959.ts

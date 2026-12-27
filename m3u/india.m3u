@@ -3585,38 +3585,35 @@ http://mhav1.com:2095/live/ht2990/742579548/261596.ts
 #EXTINF:-1 tvg-id="" tvg-name="NETFLIX junior" tvg-logo="" group-title="KIDS",NETFLIX junior
 http://mhav1.com:2095/live/ht2990/742579548/113514.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network [NL]" tvg-logo="" group-title="KIDS",Cartoon Network [NL]
-http://mhav1.com:2095/live/ht2990/742579548/15132.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Baby TV" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/9d2ae2b0dd6e5b3545ab6d448e88f6bf.png" group-title="KIDS",NL: Baby TV
+http://mhav1.com:2095/live/ht2990/742579548/305263.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon [NL]" tvg-logo="" group-title="KIDS",Nickelodeon [NL]
-http://mhav1.com:2095/live/ht2990/742579548/3029.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Cartoon Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/7adf096442e7c93d2660b9edf0681524.png" group-title="KIDS",NL: Cartoon Network
+http://mhav1.com:2095/live/ht2990/742579548/305214.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]Disney_Channel" tvg-logo="" group-title="KIDS",[NL]Disney_Channel
-http://mhav1.com:2095/live/ht2990/742579548/12761.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Cartoonito" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-10/e5c5d73b6cdf974715cfb94d34b2bed7.svg" group-title="KIDS",NL: Cartoonito
+http://mhav1.com:2095/live/ht2990/742579548/305262.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="[NL]RTL Telekids HD" tvg-logo="" group-title="KIDS",[NL]RTL Telekids HD
-http://mhav1.com:2095/live/ht2990/742579548/3042.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Channel" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/9c99903730dcdd4202c8e2e14d9dfe3f.png" group-title="KIDS",NL: Disney Channel
+http://mhav1.com:2095/live/ht2990/742579548/305261.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Baby TV" tvg-logo="" group-title="KIDS",|NL| Baby TV
-http://mhav1.com:2095/live/ht2990/742579548/121555.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Disney Junior" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/8a91f712ecb8d6dbf56807d350172b04.png" group-title="KIDS",NL: Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305260.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Cartoon Network HD" tvg-logo="" group-title="KIDS",|NL| Cartoon Network HD
-http://mhav1.com:2095/live/ht2990/742579548/121556.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Nick Junior" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/e3993a8c6820eebd356320b3bb31949b.png" group-title="KIDS",NL: Nick Junior
+http://mhav1.com:2095/live/ht2990/742579548/305256.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Disney Channel HD" tvg-logo="" group-title="KIDS",|NL| Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/121561.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: NickMusic" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/e2ddbfcd63a23f3e5184537fc9b6eb2b.png" group-title="KIDS",NL: NickMusic
+http://mhav1.com:2095/live/ht2990/742579548/305236.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Nick Jr." tvg-logo="" group-title="KIDS",|NL| Nick Jr.
-http://mhav1.com:2095/live/ht2990/742579548/121558.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: Nicktoons" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/0c6810f05d683ea65466c31bfd5d8e8d.png" group-title="KIDS",NL: Nicktoons
+http://mhav1.com:2095/live/ht2990/742579548/305254.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Nick Music" tvg-logo="" group-title="KIDS",|NL| Nick Music
-http://mhav1.com:2095/live/ht2990/742579548/121557.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: RTL Telekids" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/89b27a29046e9c6c52f785033cdc0e1e.jpg" group-title="KIDS",NL: RTL Telekids
+http://mhav1.com:2095/live/ht2990/742579548/305253.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Nickelodeon HD" tvg-logo="" group-title="KIDS",|NL| Nickelodeon HD
-http://mhav1.com:2095/live/ht2990/742579548/121560.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="|NL| Nicktoons" tvg-logo="" group-title="KIDS",|NL| Nicktoons
-http://mhav1.com:2095/live/ht2990/742579548/121559.ts
+#EXTINF:-1 tvg-id="" tvg-name="NL: nickelodeon" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/f743eb5388e637bb20cbffb86681f3a7.png" group-title="KIDS",NL: nickelodeon
+http://mhav1.com:2095/live/ht2990/742579548/305255.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="Cartoon Network [NO]" tvg-logo="" group-title="KIDS",Cartoon Network [NO]
 http://mhav1.com:2095/live/ht2990/742579548/123135.ts
@@ -3933,38 +3930,38 @@ http://mhav1.com:2095/live/ht2990/742579548/4951.ts
 #EXTINF:-1 tvg-id="" tvg-name="Watch it Kids" tvg-logo="" group-title="KIDS",Watch it Kids
 http://mhav1.com:2095/live/ht2990/742579548/41034.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Baby TV" tvg-logo="" group-title="KIDS",Yes Baby TV
-http://mhav1.com:2095/live/ht2990/742579548/229815.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Channel HD" tvg-logo="" group-title="KIDS",IS: Yes Disney Channel HD
+http://mhav1.com:2095/live/ht2990/742579548/304987.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Channel HD" tvg-logo="" group-title="KIDS",Yes Disney Channel HD
-http://mhav1.com:2095/live/ht2990/742579548/229753.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Disney Junior" tvg-logo="" group-title="KIDS",IS: Yes Disney Junior
+http://mhav1.com:2095/live/ht2990/742579548/305052.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Disney Junior" tvg-logo="" group-title="KIDS",Yes Disney Junior
-http://mhav1.com:2095/live/ht2990/742579548/229834.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes DisneyJunior" tvg-logo="" group-title="KIDS",IS: Yes DisneyJunior
+http://mhav1.com:2095/live/ht2990/742579548/304986.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes DisneyJunior" tvg-logo="" group-title="KIDS",Yes DisneyJunior
-http://mhav1.com:2095/live/ht2990/742579548/229752.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes HOT Kids" tvg-logo="" group-title="KIDS",IS: Yes HOT Kids
+http://mhav1.com:2095/live/ht2990/742579548/305056.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes HOT Kids" tvg-logo="" group-title="KIDS",Yes HOT Kids
-http://mhav1.com:2095/live/ht2990/742579548/229838.ts
+#EXTINF:-1 tvg-id="" tvg-name="IS: Yes Nickelodeon" tvg-logo="" group-title="KIDS",IS: Yes Nickelodeon
+http://mhav1.com:2095/live/ht2990/742579548/304965.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Junior HD" tvg-logo="" group-title="KIDS",Yes Junior HD
-http://mhav1.com:2095/live/ht2990/742579548/229785.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Baby TV" tvg-logo="" group-title="KIDS",Is: Yes Baby TV
+http://mhav1.com:2095/live/ht2990/742579548/305033.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Movies Kids HD" tvg-logo="" group-title="KIDS",Yes Movies Kids HD
-http://mhav1.com:2095/live/ht2990/742579548/229809.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Junior HD" tvg-logo="" group-title="KIDS",Is: Yes Junior HD
+http://mhav1.com:2095/live/ht2990/742579548/305008.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Nickelodeon" tvg-logo="" group-title="KIDS",Yes Nickelodeon
-http://mhav1.com:2095/live/ht2990/742579548/229722.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Kids channel" tvg-logo="" group-title="KIDS",Is: Yes Kids channel
+http://mhav1.com:2095/live/ht2990/742579548/305064.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Sport 5 Stars HD" tvg-logo="" group-title="KIDS",Yes Sport 5 Stars HD
-http://mhav1.com:2095/live/ht2990/742579548/229818.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Movies Kids HD" tvg-logo="" group-title="KIDS",Is: Yes Movies Kids HD
+http://mhav1.com:2095/live/ht2990/742579548/305030.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes Stars Channel" tvg-logo="" group-title="KIDS",Yes Stars Channel
-http://mhav1.com:2095/live/ht2990/742579548/229766.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes Sport 5 Stars HD" tvg-logo="" group-title="KIDS",Is: Yes Sport 5 Stars HD
+http://mhav1.com:2095/live/ht2990/742579548/305036.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Yes TeenNick HD" tvg-logo="" group-title="KIDS",Yes TeenNick HD
-http://mhav1.com:2095/live/ht2990/742579548/229784.ts
+#EXTINF:-1 tvg-id="" tvg-name="Is: Yes TeenNick HD" tvg-logo="" group-title="KIDS",Is: Yes TeenNick HD
+http://mhav1.com:2095/live/ht2990/742579548/305007.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="beIN_Cartoonito" tvg-logo="" group-title="KIDS",beIN_Cartoonito
 http://mhav1.com:2095/live/ht2990/742579548/12202.ts
