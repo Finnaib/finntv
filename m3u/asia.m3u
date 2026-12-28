@@ -116,8 +116,8 @@ http://45.186.106.147:8880/play/a06f/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 
-#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV16
-http://gmxw.7766.org:808/hls/169/index.m3u8
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CCTV5+
+http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="China",CGTN
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
@@ -1244,6 +1244,92 @@ https://jmp2.uk/stvp-KR4600013AW
 
 
 ################################################################################
+# Thailand
+################################################################################
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/1.png" group-title="Thailand",VTV1
+https://freem3u.xyz/api/live/play.m3u8?vid=2
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/2.png" group-title="Thailand",VTV2
+https://vmttv.dpdns.org/tv360/?id=vtv2
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/3.png" group-title="Thailand",VTV3
+https://vmttv.dpdns.org/tv360/?id=vtv3
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/4.png" group-title="Thailand",VTV4
+https://vmttv.dpdns.org/tv360/?id=vtv4
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/5.png" group-title="Thailand",VTV5
+https://freem3u.xyz/api/live/play.m3u8?vid=110
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/6.png" group-title="Thailand",VTV5 Tây Nam Bộ
+https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/7.png" group-title="Thailand",VTV5 Tây Nguyên
+https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/8.png" group-title="Thailand",VTV6
+https://vmttv.dpdns.org/tv360/?id=vtv6
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/9.png" group-title="Thailand",VTV7
+https://vmttv.dpdns.org/tv360/?id=vtv7
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/10.png" group-title="Thailand",VTV8
+https://vmttv.dpdns.org/tv360/?id=vtv8
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/11.png" group-title="Thailand",VTV9
+https://vmttv.dpdns.org/tv360/?id=vtv9
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/12.png" group-title="Thailand",VTV10
+https://vmttv.dpdns.org/tv360/?id=vtv10
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/32.png" group-title="Thailand",HTV1
+https://freem3u.xyz/api/live/play.m3u8?vid=190
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/33.png" group-title="Thailand",HTV2
+https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/34.png" group-title="Thailand",HTV3
+https://freem3u.xyz/api/live/play.m3u8?vid=192
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/35.png" group-title="Thailand",HTV Key
+https://freem3u.xyz/api/live/play.m3u8?vid=9
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/85.png" group-title="Thailand",HTV5 Bchannel
+https://freem3u.xyz/api/live/play.m3u8?vid=151
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/36.png" group-title="Thailand",HTV7
+https://freem3u.xyz/api/live/play.m3u8?vid=193
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/37.png" group-title="Thailand",HTV9
+https://freem3u.xyz/api/live/play.m3u8?vid=194
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/38.png" group-title="Thailand",HTV Thể Thao
+https://vmttv.dpdns.org/tv360/?id=htv-the-thao
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pTVybK6.png" group-title="Thailand",THVL1
+https://live-a.fptplay53.net/live/media/vinhlong1/live247-hls-avc/vinhlong1-avc1_5600000=10000-mp4a_131600=20000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MsHdGNZ.png" group-title="Thailand",THVL2
+https://live.fptplay53.net/live/media/vinhlong2/live247-hls-avc/vinhlong2-avc1_3800000=10000-mp4a_131600=20000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/44c1Yoz.png" group-title="Thailand",THVL3
+https://live-a.fptplay53.net/live/media/vinhlong3/live247-hls-avc/vinhlong3-avc1_5600000=10000-mp4a_131600=20000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JWDsJxB.png" group-title="Thailand",THVL4
+https://live.fptplay53.net/epzhd2/vinhlong4-hd_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-logo="https://r2.epg.io.vn/2026-09-17/175.png" group-title="Thailand",THVL5
+https://freem3u.xyz/api/live/play.m3u8?vid=91
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Et3vExm.png" group-title="Thailand",NHK WORLD JAPAN
+https://live.fptplay53.net/fnxhd2/nhkworld_vhls.smil/chunklist_b5000000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vylHBC8.png" group-title="Thailand",KBS World
+https://live.fptplay53.net/epzhd2/kbs_hls.smil/chunklist.m3u8
+
+
+################################################################################
 # Vietnam
 ################################################################################
 
@@ -1286,12 +1372,6 @@ https://HaNoiIPTV.short.gy/HaNoiIPTV-THVL1_HD
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%202%20HD.png" group-title="Vietnam",THVL2 HD
 https://HaNoiIPTV.short.gy/HaNoiIPTV-THVL2_HD
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" group-title="Vietnam",HTV1 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=190
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp" group-title="Vietnam",HTV7 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=193
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png" group-title="Vietnam",VTV1 HD (720p)
 https://dethich.pw/vtv1/index.m3u8
 
@@ -1328,20 +1408,8 @@ https://dethich.pw/vtv9/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/VTV10_logo_2026.png/960px-VTV10_logo_2026.png" group-title="Vietnam",VTV10 (720p)
 https://dethich.pw/vtv10/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png" group-title="Vietnam",HTV4 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=9
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp" group-title="Vietnam",HTV9 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=194
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png" group-title="Vietnam",HTV2 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=191
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png" group-title="Vietnam",HTV3 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=192
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png" group-title="Vietnam",HTV5 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=151
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png" group-title="Vietnam",HTV Sports (1080p)
 https://dethich.pw/htvthethao/index.m3u8
