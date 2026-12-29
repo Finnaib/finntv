@@ -14342,6 +14342,9 @@ http://mhav1.com:2095/live/ht2990/742579548/288306.ts
 
 ##### [Somali] #####
 
+#EXTINF:-1 tvg-id="" tvg-name=" Dayax TV" tvg-logo="" group-title="Somali", Dayax TV
+http://mhav1.com:2095/live/ht2990/742579548/125521.ts
+
 #EXTINF:-1 tvg-id="" tvg-name="Bulsho TV" tvg-logo="" group-title="Somali",Bulsho TV
 http://mhav1.com:2095/live/ht2990/742579548/125527.ts
 
@@ -14354,11 +14357,8 @@ http://mhav1.com:2095/live/ht2990/742579548/125525.ts
 #EXTINF:-1 tvg-id="" tvg-name="Jubbaland TV" tvg-logo="" group-title="Somali",Jubbaland TV
 http://mhav1.com:2095/live/ht2990/742579548/125540.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="Kalsan TV Somali" tvg-logo="" group-title="Somali",Kalsan TV Somali
-http://mhav1.com:2095/live/ht2990/742579548/125521.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="Puntland TV" tvg-logo="" group-title="Somali",Puntland TV
-http://mhav1.com:2095/live/ht2990/742579548/125541.ts
+#EXTINF:-1 tvg-id="" tvg-name="National" tvg-logo="" group-title="Somali",National
+http://mhav1.com:2095/live/ht2990/742579548/125546.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="RTD Djbouti" tvg-logo="" group-title="Somali",RTD Djbouti
 http://mhav1.com:2095/live/ht2990/742579548/125542.ts
@@ -14369,11 +14369,11 @@ http://mhav1.com:2095/live/ht2990/742579548/125517.ts
 #EXTINF:-1 tvg-id="" tvg-name="SNTV HB" tvg-logo="" group-title="Somali",SNTV HB
 http://mhav1.com:2095/live/ht2990/742579548/125516.ts
 
-#EXTINF:-1 tvg-id="" tvg-name="SRTV" tvg-logo="" group-title="Somali",SRTV
-http://mhav1.com:2095/live/ht2990/742579548/125546.ts
-
 #EXTINF:-1 tvg-id="" tvg-name="Saab TV" tvg-logo="" group-title="Somali",Saab TV
 http://mhav1.com:2095/live/ht2990/742579548/125532.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Tchad" tvg-logo="" group-title="Somali",Tchad
+http://mhav1.com:2095/live/ht2990/742579548/125541.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="Universal TV HD" tvg-logo="" group-title="Somali",Universal TV HD
 http://mhav1.com:2095/live/ht2990/742579548/125518.ts

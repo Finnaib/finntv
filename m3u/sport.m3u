@@ -854,11 +854,11 @@ http://mhav1.com:2095/live/ht2990/742579548/5348.ts
 # Australia
 ################################################################################
 
+#EXTINF:-1 tvg-chno="3212" tvg-id="AU2300010V1" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2300010V1_20260812T041040SQUARE.png&h=250" tvg-country="AU" group-title="Australia",[Sports] 3212. PGA Tour
+https://jmp2.uk/stvp-AU2300010V1
+
 #EXTINF:-1 tvg-chno="3274" tvg-id="AU2100025UJ" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2100025UJ_20260818T054656SQUARE.png&h=250" tvg-country="AU" group-title="Australia",[Sports] 3274. Fifth Gear
 https://jmp2.uk/stvp-AU2100025UJ
-
-#EXTINF:-1 tvg-chno="3275" tvg-id="AUBA35000069G" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA35000069G_20260812T043020SQUARE.png&h=250" tvg-country="AU" group-title="Australia",[Sports] 3275. INTROUBLE
-https://jmp2.uk/stvp-AUBA35000069G
 
 #EXTINF:-1 tvg-chno="3276" tvg-id="AUBA40000076T" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA40000076T_20260812T043120SQUARE.png&h=250" tvg-country="AU" group-title="Australia",[Sports] 3276. Outdoor Channel
 https://jmp2.uk/stvp-AUBA40000076T
@@ -919,6 +919,9 @@ https://jmp2.uk/stvp-ATBA2200008XN
 #EXTINF:-1 tvg-chno="109" tvg-id="ATBD5000002B1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD5000002B1_20250107T022450SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sport] 109. World of Freesports - WoF
 https://jmp2.uk/stvp-ATBD5000002B1
 
+#EXTINF:-1 tvg-chno="111" tvg-id="ATBD290000127" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD290000127_20250107T022447SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sport] 111. World Poker Tour
+https://jmp2.uk/stvp-ATBD290000127
+
 #EXTINF:-1 tvg-chno="2465" tvg-id="AT3300002K2" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3300002K2_20260203T045921SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sport] 2465. LAOLA1 FAST
 https://jmp2.uk/stvp-AT3300002K2
 
@@ -942,6 +945,9 @@ https://jmp2.uk/stvp-ATBD1500003ES
 
 #EXTINF:-1 tvg-chno="108" tvg-id="ATBA3300010PU" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300010PU_20250107T022226SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sports] 108. Strongman Champions League
 https://jmp2.uk/stvp-ATBA3300010PU
+
+#EXTINF:-1 tvg-chno="110" tvg-id="ATAJ0500431A" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500431A_20260818T045601SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sports] 110. just.fishing
+https://jmp2.uk/stvp-ATAJ0500431A
 
 #EXTINF:-1 tvg-chno="2509" tvg-id="AT5100001HE" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT5100001HE_20260127T040728SQUARE.png&h=250" tvg-country="AT" group-title="Austria",[Sports] 2509. Rally.TV FAST+
 https://jmp2.uk/stvp-AT5100001HE
@@ -2217,14 +2223,14 @@ http://mhav1.com:2095/live/ht2990/742579548/206444.ts
 #EXTINF:-1 tvg-chno="3509" tvg-id="BRBA3800021UM" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800021UM_20260128T010205SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Esportes] 3509. Tennis TV
 https://jmp2.uk/stvp-BRBA3800021UM
 
+#EXTINF:-1 tvg-chno="3424" tvg-id="BRBD1700004PR" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBD1700004PR_20260128T010225SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Sports] 3424. Woohoo Surf
+https://jmp2.uk/stvp-BRBD1700004PR
+
 #EXTINF:-1 tvg-chno="3545" tvg-id="BR300032HJ" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300032HJ_20260708T005042SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Sports] 3545. Canal GOAT
 https://jmp2.uk/stvp-BR300032HJ
 
 #EXTINF:-1 tvg-chno="3546" tvg-id="BRBA38000392T" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA38000392T_20260429T005945SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Sports] 3546. FIFA+
 https://jmp2.uk/stvp-BRBA38000392T
-
-#EXTINF:-1 tvg-chno="3547" tvg-id="BR2300001P5" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2300001P5_20260722T004456SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Sports] 3547. XSports
-https://jmp2.uk/stvp-BR2300001P5
 
 #EXTINF:-1 tvg-chno="3548" tvg-id="BR300025F5" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300025F5_20260128T010123SQUARE.png&h=250" tvg-country="BR" group-title="Brazil",[Sports] 3548. Red Bull TV
 https://jmp2.uk/stvp-BR300025F5
@@ -2369,26 +2375,29 @@ http://mhav1.com:2095/live/ht2990/742579548/301161.ts
 #EXTINF:-1 tvg-id="" tvg-name="CA: beIN Sports" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/7c07efb5599972e022017294d3666dbc.png" group-title="Canada",CA: beIN Sports
 http://mhav1.com:2095/live/ht2990/742579548/301187.ts
 
-#EXTINF:-1 tvg-chno="300" tvg-id="CA2900012S9" tvg-country="CA" group-title="Canada",[Sports] 300. UFC
+#EXTINF:-1 tvg-chno="300" tvg-id="CA2900012S9" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900012S9_20260727T081716SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 300. UFC
 https://jmp2.uk/stvp-CA2900012S9
 
-#EXTINF:-1 tvg-chno="301" tvg-id="CA3500003OX" tvg-country="CA" group-title="Canada",[Sports] 301. PFL
+#EXTINF:-1 tvg-chno="301" tvg-id="CA3500003OX" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3500003OX_20260421T141228SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 301. PFL
 https://jmp2.uk/stvp-CA3500003OX
 
-#EXTINF:-1 tvg-chno="302" tvg-id="CABD1200008JG" tvg-country="CA" group-title="Canada",[Sports] 302. FIFA+
+#EXTINF:-1 tvg-chno="302" tvg-id="CABD1200008JG" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200008JG_20260714T041029SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 302. FIFA+
 https://jmp2.uk/stvp-CABD1200008JG
 
-#EXTINF:-1 tvg-chno="303" tvg-id="CABA8000043F" tvg-country="CA" group-title="Canada",[Sports] 303. beIN SPORTS XTRA
+#EXTINF:-1 tvg-chno="303" tvg-id="CABA8000043F" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA8000043F_20260421T140211SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 303. beIN SPORTS XTRA
 https://jmp2.uk/stvp-CABA8000043F
 
-#EXTINF:-1 tvg-chno="304" tvg-id="CA3900001GT" tvg-country="CA" group-title="Canada",[Sports] 304. RYZ Sports Network
+#EXTINF:-1 tvg-chno="304" tvg-id="CA3900001GT" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3900001GT_20260421T141234SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 304. RYZ Sports Network
 https://jmp2.uk/stvp-CA3900001GT
 
-#EXTINF:-1 tvg-chno="306" tvg-id="CA110000152" tvg-country="CA" group-title="Canada",[Sports] 306. PickleballTV
+#EXTINF:-1 tvg-chno="306" tvg-id="CA110000152" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA110000152_20260915T034628SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 306. PickleballTV
 https://jmp2.uk/stvp-CA110000152
 
-#EXTINF:-1 tvg-chno="308" tvg-id="CABA3700006IC" tvg-country="CA" group-title="Canada",[Sports] 308. TNA Wrestling
+#EXTINF:-1 tvg-chno="308" tvg-id="CABA3700006IC" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA3700006IC_20260421T140140SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 308. TNA Wrestling
 https://jmp2.uk/stvp-CABA3700006IC
+
+#EXTINF:-1 tvg-chno="312" tvg-id="CABD1200013IH" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200013IH_20250630T233009SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 312. World Poker Tour
+https://jmp2.uk/stvp-CABD1200013IH
 
 #EXTINF:-1 tvg-chno="315" tvg-id="CABD1200016E8" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200016E8_20261013T224434SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 315. POWERNATION
 https://jmp2.uk/stvp-CABD1200016E8
@@ -2396,19 +2405,22 @@ https://jmp2.uk/stvp-CABD1200016E8
 #EXTINF:-1 tvg-chno="2030" tvg-id="CA700002VS" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2030. NASCAR Channel
 https://jmp2.uk/stvp-CA700002VS
 
-#EXTINF:-1 tvg-chno="2134" tvg-id="CA210000317" tvg-country="CA" group-title="Canada",[Sports] 2134. MeatEater
+#EXTINF:-1 tvg-chno="2130" tvg-id="CA2600005VD" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2600005VD_20251013T235945SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2130. In Depth with Graham Bensinger
+https://jmp2.uk/stvp-CA2600005VD
+
+#EXTINF:-1 tvg-chno="2134" tvg-id="CA210000317" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA210000317_20250819T224301SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2134. MeatEater
 https://jmp2.uk/stvp-CA210000317
 
-#EXTINF:-1 tvg-chno="2447" tvg-id="CA36000019W" tvg-country="CA" group-title="Canada",[Sports] 2447. The NBA Channel
+#EXTINF:-1 tvg-chno="2447" tvg-id="CA36000019W" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA36000019W_20261023T223904SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2447. The NBA Channel
 https://jmp2.uk/stvp-CA36000019W
 
-#EXTINF:-1 tvg-chno="2544" tvg-id="CA4700011LV" tvg-country="CA" group-title="Canada",[Sports] 2544. SLVR
+#EXTINF:-1 tvg-chno="2544" tvg-id="CA4700011LV" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4700011LV_20260421T140840SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2544. SLVR
 https://jmp2.uk/stvp-CA4700011LV
 
 #EXTINF:-1 tvg-chno="2706" tvg-id="CA1000004ZW" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1000004ZW_20260929T044638SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2706. MotoAmerica TV
 https://jmp2.uk/stvp-CA1000004ZW
 
-#EXTINF:-1 tvg-chno="2791" tvg-id="CA1800005O1" tvg-country="CA" group-title="Canada",[Sports] 2791. Triton Poker
+#EXTINF:-1 tvg-chno="2791" tvg-id="CA1800005O1" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1800005O1_20261109T015851SQUARE.png&h=250" tvg-country="CA" group-title="Canada",[Sports] 2791. Triton Poker
 https://jmp2.uk/stvp-CA1800005O1
 
 #EXTINF:-1 tvg-chno="3032" tvg-id="CA4400006NB" tvg-country="CA" group-title="Canada",[Sports] 3032. Monster Jam
@@ -2626,6 +2638,9 @@ https://jmp2.uk/stvp-DK31000011U
 
 #EXTINF:-1 tvg-chno="3668" tvg-id="DKBD3200001I6" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD3200001I6_20250114T120229SQUARE.png&h=250" tvg-country="DK" group-title="Denmark",[Sport] 3668. MAVTV Motorsports Network
 https://jmp2.uk/stvp-DKBD3200001I6
+
+#EXTINF:-1 tvg-chno="3628" tvg-id="DK300014G1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK300014G1_20251013T053337SQUARE.png&h=250" tvg-country="DK" group-title="Denmark",[Sports] 3628. PGA Tour
+https://jmp2.uk/stvp-DK300014G1
 
 #EXTINF:-1 tvg-chno="3669" tvg-id="DK51000019G" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK51000019G_20261110T043319SQUARE.png&h=250" tvg-country="DK" group-title="Denmark",[Sports] 3669. Rally.TV FAST+
 https://jmp2.uk/stvp-DK51000019G
@@ -3163,6 +3178,9 @@ http://mhav1.com:2095/live/ht2990/742579548/72424.ts
 # Finland
 ################################################################################
 
+#EXTINF:-1 tvg-chno="3790" tvg-id="FI300013ZC" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI300013ZC_20250218T040011SQUARE.png&h=250" tvg-country="FI" group-title="Finland",[Sports] 3790. PGA Tour
+https://jmp2.uk/stvp-FI300013ZC
+
 #EXTINF:-1 tvg-chno="3811" tvg-id="FIBD2300003NE" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD2300003NE_20251125T101500SQUARE.png&h=250" tvg-country="FI" group-title="Finland",[Sports] 3811. Red Bull TV
 https://jmp2.uk/stvp-FIBD2300003NE
 
@@ -3264,6 +3282,9 @@ http://mhav1.com:2095/live/ht2990/742579548/4850.ts
 #EXTINF:-1 tvg-id="" tvg-name="[FR]_TF1" tvg-logo="" group-title="France",[FR]_TF1
 http://mhav1.com:2095/live/ht2990/742579548/2921.ts
 
+#EXTINF:-1 tvg-chno="822" tvg-id="FRBD2900001M3" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2900001M3_20241015T040416SQUARE.png&h=250" tvg-country="FR" group-title="France",[Sport] 822. World Poker Tour
+https://jmp2.uk/stvp-FRBD2900001M3
+
 #EXTINF:-1 tvg-chno="1867" tvg-id="FR5000002SW" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR5000002SW_20260915T041512SQUARE.png&h=250" tvg-country="FR" group-title="France",[Sport] 1867. Tennis Channel
 https://jmp2.uk/stvp-FR5000002SW
 
@@ -3278,9 +3299,6 @@ https://jmp2.uk/stvp-FR1300004LY
 
 #EXTINF:-1 tvg-chno="814" tvg-id="FRBA3300037Y7" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300037Y7_20251028T011417SQUARE.png&h=250" tvg-country="FR" group-title="France",[Sports] 814. FIFA+
 https://jmp2.uk/stvp-FRBA3300037Y7
-
-#EXTINF:-1 tvg-chno="2028" tvg-id="FR200016Y5" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR200016Y5_20250422T103213SQUARE.png&h=250" tvg-country="FR" group-title="France",[Sports] 2028. L'Equipe
-https://jmp2.uk/stvp-FR200016Y5
 
 #EXTINF:-1 tvg-chno="2029" tvg-id="FR1100002RF" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100002RF_20260622T063925SQUARE.png&h=250" tvg-country="FR" group-title="France",[Sports] 2029. AFTER FOOT TV
 https://jmp2.uk/stvp-FR1100002RF
@@ -4072,6 +4090,9 @@ https://jmp2.uk/stvp-DEBA2200008NL
 #EXTINF:-1 tvg-chno="578" tvg-id="DEBD5000002EW" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD5000002EW_20250107T024757SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sport] 578. World of Freesports - WoF
 https://jmp2.uk/stvp-DEBD5000002EW
 
+#EXTINF:-1 tvg-chno="580" tvg-id="DEBD29000013S" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD29000013S_20250107T024440SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sport] 580. World Poker Tour
+https://jmp2.uk/stvp-DEBD29000013S
+
 #EXTINF:-1 tvg-chno="2107" tvg-id="DE2000007B5" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2000007B5_20260127T110307SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sport] 2107. Tennis+
 https://jmp2.uk/stvp-DE2000007B5
 
@@ -4095,6 +4116,9 @@ https://jmp2.uk/stvp-DEBC2300001EU
 
 #EXTINF:-1 tvg-chno="577" tvg-id="DEBA3300016EV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300016EV_20250107T024420SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sports] 577. Strongman Champions League
 https://jmp2.uk/stvp-DEBA3300016EV
+
+#EXTINF:-1 tvg-chno="579" tvg-id="DEAJ0500428A" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ0500428A_20260818T050233SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sports] 579. just.fishing
+https://jmp2.uk/stvp-DEAJ0500428A
 
 #EXTINF:-1 tvg-chno="2515" tvg-id="DE5100001TC" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE5100001TC_20260120T031249SQUARE.png&h=250" tvg-country="DE" group-title="Germany",[Sports] 2515. Rally.TV FAST+
 https://jmp2.uk/stvp-DE5100001TC
@@ -4638,6 +4662,9 @@ http://mhav1.com:2095/live/ht2990/742579548/120488.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="|IT| SuperTennis HD" tvg-logo="" group-title="Italy",|IT| SuperTennis HD
 http://mhav1.com:2095/live/ht2990/742579548/120480.ts
+
+#EXTINF:-1 tvg-chno="1316" tvg-id="ITBD29000015E" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD29000015E_20241022T043942SQUARE.png&h=250" tvg-country="IT" group-title="Italy",[Sport] 1316. World Poker Tour
+https://jmp2.uk/stvp-ITBD29000015E
 
 #EXTINF:-1 tvg-chno="2119" tvg-id="IT20000053A" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT20000053A_20250729T045608SQUARE.png&h=250" tvg-country="IT" group-title="Italy",[Sport] 2119. Tennis+
 https://jmp2.uk/stvp-IT20000053A
@@ -5220,6 +5247,9 @@ http://mhav1.com:2095/live/ht2990/742579548/305107.ts
 # Netherlands
 ################################################################################
 
+#EXTINF:-1 tvg-chno="4238" tvg-id="NLBD2900001OO" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD2900001OO_20250114T081838SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sport] 4238. World Poker Tour
+https://jmp2.uk/stvp-NLBD2900001OO
+
 #EXTINF:-1 tvg-chno="4304" tvg-id="NLBB1600006X2" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB1600006X2_20250114T081218SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sport] 4304. Tennis Channel
 https://jmp2.uk/stvp-NLBB1600006X2
 
@@ -5240,6 +5270,9 @@ https://jmp2.uk/stvp-NL2400001GR
 
 #EXTINF:-1 tvg-chno="4310" tvg-id="NLBB600027H1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB600027H1_20250114T081508SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sport] 4310. INTROUBLE
 https://jmp2.uk/stvp-NLBB600027H1
+
+#EXTINF:-1 tvg-chno="4253" tvg-id="NL300013J8" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL300013J8_20250218T040405SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sports] 4253. PGA Tour
+https://jmp2.uk/stvp-NL300013J8
 
 #EXTINF:-1 tvg-chno="4311" tvg-id="NLBD2300003R1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD2300003R1_20250722T005437SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sports] 4311. Red Bull TV
 https://jmp2.uk/stvp-NLBD2300003R1
@@ -5262,16 +5295,19 @@ https://jmp2.uk/stvp-NLBB4900005YY
 #EXTINF:-1 tvg-chno="4317" tvg-id="NL1700005ZX" tvg-country="NL" group-title="Netherlands",[Sports] 4317. Manchester City
 https://jmp2.uk/stvp-NL1700005ZX
 
+#EXTINF:-1 tvg-chno="4320" tvg-id="NL1100001HM" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1100001HM_20250114T081818SQUARE.png&h=250" tvg-country="NL" group-title="Netherlands",[Sports] 4320. The Diary of a CEO
+https://jmp2.uk/stvp-NL1100001HM
+
 
 ################################################################################
 # New Zealand
 ################################################################################
 
+#EXTINF:-1 tvg-chno="4576" tvg-id="NZ300002IF" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ300002IF_20260812T033818SQUARE.png&h=250" tvg-country="NZ" group-title="New Zealand",[Sports] 4576. PGA Tour
+https://jmp2.uk/stvp-NZ300002IF
+
 #EXTINF:-1 tvg-chno="4634" tvg-id="NZ2100023CT" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ2100023CT_20260818T055532SQUARE.png&h=250" tvg-country="NZ" group-title="New Zealand",[Sports] 4634. Fifth Gear
 https://jmp2.uk/stvp-NZ2100023CT
-
-#EXTINF:-1 tvg-chno="4635" tvg-id="NZBC900013VW" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC900013VW_20260812T031537SQUARE.png&h=250" tvg-country="NZ" group-title="New Zealand",[Sports] 4635. INTROUBLE
-https://jmp2.uk/stvp-NZBC900013VW
 
 #EXTINF:-1 tvg-chno="4636" tvg-id="NZBC17000103M" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC17000103M_20260812T031711SQUARE.png&h=250" tvg-country="NZ" group-title="New Zealand",[Sports] 4636. Outdoor Channel
 https://jmp2.uk/stvp-NZBC17000103M
@@ -5393,6 +5429,9 @@ https://jmp2.uk/stvp-NO3100001EJ
 
 #EXTINF:-1 tvg-chno="4440" tvg-id="NOBD3200001KR" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD3200001KR_20250114T080623SQUARE.png&h=250" tvg-country="NO" group-title="Norway",[Sport] 4440. MAVTV Motorsports Network
 https://jmp2.uk/stvp-NOBD3200001KR
+
+#EXTINF:-1 tvg-chno="4401" tvg-id="NO3000172I" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO3000172I_20251013T054643SQUARE.png&h=250" tvg-country="NO" group-title="Norway",[Sports] 4401. PGA Tour
+https://jmp2.uk/stvp-NO3000172I
 
 #EXTINF:-1 tvg-chno="4441" tvg-id="NOBD2300003G9" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD2300003G9_20251111T012536SQUARE.png&h=250" tvg-country="NO" group-title="Norway",[Sports] 4441. Red Bull TV
 https://jmp2.uk/stvp-NOBD2300003G9
@@ -7385,6 +7424,9 @@ https://jmp2.uk/stvp-KRBC3200011N3
 #EXTINF:-1 tvg-chno="1353" tvg-id="KR2900002NO" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR2900002NO_20260422T013533SQUARE.png&h=250" tvg-country="KR" group-title="South Korea",[Sports] 1353. FIFA+
 https://jmp2.uk/stvp-KR2900002NO
 
+#EXTINF:-1 tvg-chno="1354" tvg-id="KRBD3100007WB" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD3100007WB_20260422T013751SQUARE.png&h=250" tvg-country="KR" group-title="South Korea",[Sports] 1354. PGA Tour
+https://jmp2.uk/stvp-KRBD3100007WB
+
 #EXTINF:-1 tvg-chno="1357" tvg-id="KRBB5000364M" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBB5000364M_20260422T014108SQUARE.png&h=250" tvg-country="KR" group-title="South Korea",[Sports] 1357. 초록뱀미디어 K-STAR 골프
 https://jmp2.uk/stvp-KRBB5000364M
 
@@ -7704,6 +7746,12 @@ https://jmp2.uk/stvp-SE11000019G
 #EXTINF:-1 tvg-chno="4983" tvg-id="SE3100001G4" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE3100001G4_20251118T015553SQUARE.png&h=250" tvg-country="SE" group-title="Sweden",[Sport] 4983. INTER 24/7
 https://jmp2.uk/stvp-SE3100001G4
 
+#EXTINF:-1 tvg-chno="5008" tvg-id="SEBD29000017Z" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD29000017Z_20250114T074221SQUARE.png&h=250" tvg-country="SE" group-title="Sweden",[Sport] 5008. World Poker Tour
+https://jmp2.uk/stvp-SEBD29000017Z
+
+#EXTINF:-1 tvg-chno="4939" tvg-id="SE300019LT" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE300019LT_20251013T054742SQUARE.png&h=250" tvg-country="SE" group-title="Sweden",[Sports] 4939. PGA Tour
+https://jmp2.uk/stvp-SE300019LT
+
 #EXTINF:-1 tvg-chno="4984" tvg-id="SEBD23000035H" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD23000035H_20260421T130121SQUARE.png&h=250" tvg-country="SE" group-title="Sweden",[Sports] 4984. Red Bull TV
 https://jmp2.uk/stvp-SEBD23000035H
 
@@ -7843,6 +7891,9 @@ https://jmp2.uk/stvp-CHBA22000080G
 
 #EXTINF:-1 tvg-chno="439" tvg-id="CHBD5000001T0" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD5000001T0_20250107T025625SQUARE.png&h=250" tvg-country="CH" group-title="Switzerland",[Sport] 439. World of Freesports - WoF
 https://jmp2.uk/stvp-CHBD5000001T0
+
+#EXTINF:-1 tvg-chno="440" tvg-id="CHBD2900001LI" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD2900001LI_20250107T025623SQUARE.png&h=250" tvg-country="CH" group-title="Switzerland",[Sport] 440. World Poker Tour
+https://jmp2.uk/stvp-CHBD2900001LI
 
 #EXTINF:-1 tvg-chno="2555" tvg-id="CH1100002FH" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH1100002FH_20261102T065829SQUARE.png&h=250" tvg-country="CH" group-title="Switzerland",[Sport] 2555. Barça 24H
 https://jmp2.uk/stvp-CH1100002FH
@@ -8143,6 +8194,9 @@ https://jmp2.uk/stvp-AE1700010HD
 # United Kingdom
 ################################################################################
 
+#EXTINF:-1 tvg-chno="901" tvg-id="GB1100001EB" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1100001EB_20250513T005734SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 901. The Diary Of A CEO
+https://jmp2.uk/stvp-GB1100001EB
+
 #EXTINF:-1 tvg-chno="1014" tvg-id="GBBA33000529G" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA33000529G_20260113T032555SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1014. Tennis Channel
 https://jmp2.uk/stvp-GBBA33000529G
 
@@ -8158,11 +8212,17 @@ https://jmp2.uk/stvp-GB2700012HS
 #EXTINF:-1 tvg-chno="1022" tvg-id="GBBA1500006H6" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA1500006H6_20250107T022613SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1022. MotorRacing
 https://jmp2.uk/stvp-GBBA1500006H6
 
+#EXTINF:-1 tvg-chno="1023" tvg-id="GBBD2900001VD" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD2900001VD_20250107T030834SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1023. World Poker Tour
+https://jmp2.uk/stvp-GBBD2900001VD
+
 #EXTINF:-1 tvg-chno="1024" tvg-id="GBBC90001089" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC90001089_20250107T153921SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1024. Strongman Champions League
 https://jmp2.uk/stvp-GBBC90001089
 
 #EXTINF:-1 tvg-chno="1903" tvg-id="GB30003577" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB30003577_20260721T035939SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1903. talkSPORT
 https://jmp2.uk/stvp-GB30003577
+
+#EXTINF:-1 tvg-chno="1929" tvg-id="GB300036IM" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB300036IM_20250218T040040SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 1929. PGA Tour
+https://jmp2.uk/stvp-GB300036IM
 
 #EXTINF:-1 tvg-chno="2079" tvg-id="GB2000010ML" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2000010ML_20250624T021705SQUARE.png&h=250" tvg-country="GB" group-title="United Kingdom",[Sports] 2079. Tennis+
 https://jmp2.uk/stvp-GB2000010ML
@@ -8214,95 +8274,104 @@ https://jmp2.uk/stvp-GB3600006ZA
 # United States
 ################################################################################
 
-#EXTINF:-1 tvg-chno="1595" tvg-id="USBD12000153A" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000153A_20260414T005645SQUARE.png&h=250" tvg-country="US" group-title="United States",[Esports] 1595. pocket.watch Game-On
-https://jmp2.uk/stvp-USBD12000153A
-
-#EXTINF:-1 tvg-chno="2178" tvg-id="US34000040T" tvg-country="US" group-title="United States",[Esports] 2178. ESPN8: The Ocho
-https://jmp2.uk/stvp-US34000040T
-
-#EXTINF:-1 tvg-chno="1606" tvg-id="US2700004DX" tvg-country="US" group-title="United States",[Sports] 1606. beIN Sports XTRA ñ
+#EXTINF:-1 tvg-chno="1606" tvg-id="US2700004DX" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700004DX_20260421T142008SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1606. beIN Sports XTRA ñ
 https://jmp2.uk/stvp-US2700004DX
 
-#EXTINF:-1 tvg-chno="1804" tvg-id="US2900017P2" tvg-country="US" group-title="United States",[Sports] 1804. UFC
+#EXTINF:-1 tvg-chno="1662" tvg-id="USBC3200019WF" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200019WF_20240528T020722SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1662. NHRA TV
+https://jmp2.uk/stvp-USBC3200019WF
+
+#EXTINF:-1 tvg-chno="1800" tvg-id="US2700001QY" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700001QY_20260421T143236SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1800. FOX Sports
+https://jmp2.uk/stvp-US2700001QY
+
+#EXTINF:-1 tvg-chno="1804" tvg-id="US2900017P2" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900017P2_20260421T143247SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1804. UFC
 https://jmp2.uk/stvp-US2900017P2
 
-#EXTINF:-1 tvg-chno="1805" tvg-id="US350000231" tvg-country="US" group-title="United States",[Sports] 1805. PFL
+#EXTINF:-1 tvg-chno="1805" tvg-id="US350000231" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US350000231_20260421T143303SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1805. PFL
 https://jmp2.uk/stvp-US350000231
 
-#EXTINF:-1 tvg-chno="1807" tvg-id="USBA300031OT" tvg-country="US" group-title="United States",[Sports] 1807. SportsGrid
+#EXTINF:-1 tvg-chno="1807" tvg-id="USBA300031OT" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20261103T171519SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1807. SportsGrid
 https://jmp2.uk/stvp-USBA300031OT
 
-#EXTINF:-1 tvg-chno="1808" tvg-id="USBD12000255B" tvg-country="US" group-title="United States",[Sports] 1808. FIFA+
+#EXTINF:-1 tvg-chno="1808" tvg-id="USBD12000255B" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000255B_20260714T040800SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1808. FIFA+
 https://jmp2.uk/stvp-USBD12000255B
 
-#EXTINF:-1 tvg-chno="1809" tvg-id="USAJ4300001Q7" tvg-country="US" group-title="United States",[Sports] 1809. beIN SPORTS XTRA
+#EXTINF:-1 tvg-chno="1809" tvg-id="USAJ4300001Q7" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ4300001Q7_20241105T024240SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1809. beIN SPORTS XTRA
 https://jmp2.uk/stvp-USAJ4300001Q7
 
-#EXTINF:-1 tvg-chno="1811" tvg-id="USAJ3504705A" tvg-country="US" group-title="United States",[Sports] 1811. Stadium
+#EXTINF:-1 tvg-chno="1811" tvg-id="USAJ3504705A" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504705A_20260421T142959SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1811. Stadium
 https://jmp2.uk/stvp-USAJ3504705A
 
-#EXTINF:-1 tvg-chno="1814" tvg-id="USBA300034DB" tvg-country="US" group-title="United States",[Sports] 1814. Pac-12 Channel
+#EXTINF:-1 tvg-chno="1814" tvg-id="USBA300034DB" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300034DB_20261102T091119SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1814. Pac-12 Channel
 https://jmp2.uk/stvp-USBA300034DB
 
-#EXTINF:-1 tvg-chno="1815" tvg-id="US3900001Z4" tvg-country="US" group-title="United States",[Sports] 1815. RYZ Sports Network
+#EXTINF:-1 tvg-chno="1815" tvg-id="US3900001Z4" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900001Z4_20260421T143421SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1815. RYZ Sports Network
 https://jmp2.uk/stvp-US3900001Z4
 
-#EXTINF:-1 tvg-chno="1818" tvg-id="USBB1000001XP" tvg-country="US" group-title="United States",[Sports] 1818. TNA Wrestling
+#EXTINF:-1 tvg-chno="1818" tvg-id="USBB1000001XP" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000001XP_20250428T223407SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1818. TNA Wrestling
 https://jmp2.uk/stvp-USBB1000001XP
 
-#EXTINF:-1 tvg-chno="1820" tvg-id="US4100001KP" tvg-country="US" group-title="United States",[Sports] 1820. Women's Sports Network
+#EXTINF:-1 tvg-chno="1820" tvg-id="US4100001KP" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100001KP_20260421T143020SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1820. Women's Sports Network
 https://jmp2.uk/stvp-US4100001KP
 
-#EXTINF:-1 tvg-chno="1823" tvg-id="USBC600001QL" tvg-country="US" group-title="United States",[Sports] 1823. T2
+#EXTINF:-1 tvg-chno="1823" tvg-id="USBC600001QL" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600001QL_20260707T035924SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1823. T2
 https://jmp2.uk/stvp-USBC600001QL
 
-#EXTINF:-1 tvg-chno="1827" tvg-id="USBB10000058A" tvg-country="US" group-title="United States",[Sports] 1827. SURFER TV
+#EXTINF:-1 tvg-chno="1827" tvg-id="USBB10000058A" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB10000058A_20250826T234505SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1827. SURFER TV
 https://jmp2.uk/stvp-USBB10000058A
 
-#EXTINF:-1 tvg-chno="1888" tvg-id="US4700001B4" tvg-country="US" group-title="United States",[Sports] 1888. SLVR
+#EXTINF:-1 tvg-chno="1888" tvg-id="US4700001B4" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700001B4_20260421T143048SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1888. SLVR
 https://jmp2.uk/stvp-US4700001B4
 
-#EXTINF:-1 tvg-chno="1933" tvg-id="US300062TG" tvg-country="US" group-title="United States",[Sports] 1933. NESN Nation
+#EXTINF:-1 tvg-chno="1933" tvg-id="US300062TG" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300062TG_20261023T223608SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 1933. NESN Nation
 https://jmp2.uk/stvp-US300062TG
+
+#EXTINF:-1 tvg-chno="2002" tvg-id="USBD3500046GS" tvg-country="US" group-title="United States",[Sports] 2002. WFAA
+https://jmp2.uk/stvp-USBD3500046GS
 
 #EXTINF:-1 tvg-chno="2031" tvg-id="US700021SM" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700021SM_20250505T232701SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2031. NASCAR Channel
 https://jmp2.uk/stvp-US700021SM
 
-#EXTINF:-1 tvg-chno="2032" tvg-id="US4500005Z1" tvg-country="US" group-title="United States",[Sports] 2032. Roku Sports Channel
+#EXTINF:-1 tvg-chno="2032" tvg-id="US4500005Z1" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500005Z1_20260811T043555SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2032. Roku Sports Channel
 https://jmp2.uk/stvp-US4500005Z1
 
-#EXTINF:-1 tvg-chno="2179" tvg-id="US21000043S" tvg-country="US" group-title="United States",[Sports] 2179. MeatEater
+#EXTINF:-1 tvg-chno="2175" tvg-id="US2600024EO" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600024EO_20251006T225030SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2175. In Depth with Graham Bensinger
+https://jmp2.uk/stvp-US2600024EO
+
+#EXTINF:-1 tvg-chno="2179" tvg-id="US21000043S" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US21000043S_20261120T235940SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2179. MeatEater
 https://jmp2.uk/stvp-US21000043S
 
 #EXTINF:-1 tvg-chno="2394" tvg-id="US3500007C4" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2394. MotoGP Channel
 https://jmp2.uk/stvp-US3500007C4
 
-#EXTINF:-1 tvg-chno="2409" tvg-id="US3900007ZW" tvg-country="US" group-title="United States",[Sports] 2409. Team USA TV
+#EXTINF:-1 tvg-chno="2409" tvg-id="US3900007ZW" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900007ZW_20260421T143018SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2409. Team USA TV
 https://jmp2.uk/stvp-US3900007ZW
 
-#EXTINF:-1 tvg-chno="2458" tvg-id="US3200012O8" tvg-country="US" group-title="United States",[Sports] 2458. Yahoo! Sports Network
-https://jmp2.uk/stvp-US3200012O8
-
-#EXTINF:-1 tvg-chno="2669" tvg-id="US1000006HT" tvg-country="US" group-title="United States",[Sports] 2669. Bellator MMA
+#EXTINF:-1 tvg-chno="2669" tvg-id="US1000006HT" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000006HT_20260421T142118SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2669. Bellator MMA
 https://jmp2.uk/stvp-US1000006HT
 
 #EXTINF:-1 tvg-chno="2765" tvg-id="US1000014I6" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000014I6_20260727T081428SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2765. MotoAmerica TV
 https://jmp2.uk/stvp-US1000014I6
 
-#EXTINF:-1 tvg-chno="2799" tvg-id="US18000206C" tvg-country="US" group-title="United States",[Sports] 2799. Triton Poker
+#EXTINF:-1 tvg-chno="2799" tvg-id="US18000206C" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000206C_20260804T045907SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 2799. Triton Poker
 https://jmp2.uk/stvp-US18000206C
 
 #EXTINF:-1 tvg-chno="3034" tvg-id="US44000290Q" tvg-country="US" group-title="United States",[Sports] 3034. Monster Jam
 https://jmp2.uk/stvp-US44000290Q
 
-#EXTINF:-1 tvg-chno="5376" tvg-id="USBB48000041V" tvg-country="US" group-title="United States",[Sports] 5376. CBS Sports HQ
+#EXTINF:-1 tvg-chno="5264" tvg-id="US17000130I" tvg-country="US" group-title="United States",[Sports] 5264. KVUE
+https://jmp2.uk/stvp-US17000130I
+
+#EXTINF:-1 tvg-chno="5301" tvg-id="USBC600003ZY" tvg-country="US" group-title="United States",[Sports] 5301. Very Baltimore by WBAL-TV
+https://jmp2.uk/stvp-USBC600003ZY
+
+#EXTINF:-1 tvg-chno="5366" tvg-id="USBD4200013QY" tvg-country="US" group-title="United States",[Sports] 5366. 5 On Your Side
+https://jmp2.uk/stvp-USBD4200013QY
+
+#EXTINF:-1 tvg-chno="5376" tvg-id="USBB48000041V" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB48000041V_20260922T055655SQUARE.png&h=250" tvg-country="US" group-title="United States",[Sports] 5376. CBS Sports HQ
 https://jmp2.uk/stvp-USBB48000041V
 
 #EXTINF:-1 tvg-chno="5377" tvg-id="US3300014MB" tvg-country="US" group-title="United States",[Sports] 5377. SLVR SoCal
 https://jmp2.uk/stvp-US3300014MB
-
-#EXTINF:-1 tvg-chno="1799" tvg-id="USBB4800005VO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4800005VO_20261202T223034SQUARE.png" tvg-country="US" group-title="United States",[Sports & Outdoors] 1799. CBS Sports HQ
-https://jmp2.uk/stvp-USBB4800005VO
 
 
 ################################################################################
