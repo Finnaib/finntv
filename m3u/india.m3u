@@ -989,9 +989,6 @@ https://jmp2.uk/stvp-IN2100008VF
 #EXTINF:-1 tvg-chno="2380" tvg-id="IN4000002JA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000002JA_20260623T015122SQUARE.png" tvg-country="IN" group-title="India",[Hindi News] 2380. India TV Speed News
 https://jmp2.uk/stvp-IN4000002JA
 
-#EXTINF:-1 tvg-chno="2424" tvg-id="IN4000007M9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000007M9_20260623T015101SQUARE.png" tvg-country="IN" group-title="India",[Hindi News] 2424. India Daily 24x7
-https://jmp2.uk/stvp-IN4000007M9
-
 #EXTINF:-1 tvg-chno="2430" tvg-id="IN4000001LP" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000001LP_20260805T004004SQUARE.png" tvg-country="IN" group-title="India",[Hindi News] 2430. India TV News
 https://jmp2.uk/stvp-IN4000001LP
 
@@ -1166,20 +1163,11 @@ https://jmp2.uk/stvp-IN1600011DE
 #EXTINF:-1 tvg-chno="1120" tvg-id="IN1700002C8" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1700002C8_20260623T015537SQUARE.png" tvg-country="IN" group-title="India",[Movies] 1120. Pitaara
 https://jmp2.uk/stvp-IN1700002C8
 
-#EXTINF:-1 tvg-chno="1875" tvg-id="IN3800008CX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260805T004021SQUARE.png" tvg-country="IN" group-title="India",[Movies] 1875. South Station
-https://jmp2.uk/stvp-IN3800008CX
-
 #EXTINF:-1 tvg-chno="1876" tvg-id="IN3800010SH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800010SH_20260623T015040SQUARE.png" tvg-country="IN" group-title="India",[Movies] 1876. Hollywood Desi
 https://jmp2.uk/stvp-IN3800010SH
 
 #EXTINF:-1 tvg-chno="2007" tvg-id="IN46000140Q" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000140Q_20260623T015335SQUARE.png" tvg-country="IN" group-title="India",[Movies] 2007. NH BollyFlix
 https://jmp2.uk/stvp-IN46000140Q
-
-#EXTINF:-1 tvg-chno="2056" tvg-id="IN3900016WI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900016WI_20260818T082624SQUARE.png" tvg-country="IN" group-title="India",[Movies] 2056. B4U Movies
-https://jmp2.uk/stvp-IN3900016WI
-
-#EXTINF:-1 tvg-chno="2057" tvg-id="IN39000187Z" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN39000187Z_20260812T010929SQUARE.png" tvg-country="IN" group-title="India",[Movies] 2057. B4U Kadak
-https://jmp2.uk/stvp-IN39000187Z
 
 #EXTINF:-1 tvg-chno="2400" tvg-id="IN40000100Y" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260812T011014SQUARE.png" tvg-country="IN" group-title="India",[Movies] 2400. The Movie Club+2
 https://jmp2.uk/stvp-IN40000100Y
@@ -1246,9 +1234,6 @@ https://jmp2.uk/stvp-INBA4900001DL
 
 #EXTINF:-1 tvg-chno="2008" tvg-id="IN460001373" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN460001373_20260623T015342SQUARE.png" tvg-country="IN" group-title="India",[Music] 2008. NH BollyRaga
 https://jmp2.uk/stvp-IN460001373
-
-#EXTINF:-1 tvg-chno="2058" tvg-id="IN3900017KM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900017KM_20260623T013703SQUARE.png" tvg-country="IN" group-title="India",[Music] 2058. B4U Music
-https://jmp2.uk/stvp-IN3900017KM
 
 #EXTINF:-1 tvg-chno="2156" tvg-id="IN4900002RV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900002RV_20260901T055325SQUARE.png" tvg-country="IN" group-title="India",[Music] 2156. ETV Beats
 https://jmp2.uk/stvp-IN4900002RV
@@ -1348,6 +1333,9 @@ https://jmp2.uk/stvp-IN4000005BW
 
 #EXTINF:-1 tvg-chno="2432" tvg-id="IN4000006CF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000006CF_20261013T051733SQUARE.png" tvg-country="IN" group-title="India",[Regional News] 2432. ABP Ananda
 https://jmp2.uk/stvp-IN4000006CF
+
+#EXTINF:-1 tvg-chno="2450" tvg-id="IN3900003LA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3900003LA_20260623T015237SQUARE.png" tvg-country="IN" group-title="India",[Regional News] 2450. Malai Murasu Seithikal
+https://jmp2.uk/stvp-IN3900003LA
 
 #EXTINF:-1 tvg-chno="2525" tvg-id="IN800013RB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800013RB_20260623T015322SQUARE.png" tvg-country="IN" group-title="India",[Regional News] 2525. NDTV Marathi
 https://jmp2.uk/stvp-IN800013RB
@@ -1687,7 +1675,7 @@ https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8?e=1784102570&u=ee5437
 https://ay-obiram.emonsa4.workers.dev/channel-i.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png" group-title="Bangladesh",Colors Bangla HD
-https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/desh_tv.png" group-title="Bangladesh",Desh TV
 https://ay-obiram.emonsa4.workers.dev/desh-tv.m3u8
@@ -4061,6 +4049,9 @@ https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel.png" group-title="KIDS",Disney Channel
 http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6965/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_east.png" group-title="KIDS",Disney Channel East
+http://45.228.234.30:16000/play/a01u/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png" group-title="KIDS",Nickelodeon
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
@@ -4093,6 +4084,9 @@ https://amg01076-lightningintern-kartoonchannel-samsungnz-t8blu.amagi.tv/ts-eu-w
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_classics.png" group-title="KIDS",Cartoon Classics
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?ads.channel=6591&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=CartoonTVClassics&ads.language=ENG&ads.user=0
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png" group-title="KIDS",Cartoon Network Latin
+http://45.228.234.30:16000/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://daeol6gzwg16.cloudfront.net/lg/cartoon-tv/logo/Cartoon classics-tv-400x200.png" group-title="KIDS",CARTOON-TV
 https://streams2.sofast.tv/ptnr-lg/title-CARTOON_TV_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d560fb51-529a-4ccc-94bf-01cfb10a1996/manifest.m3u8?
@@ -4142,8 +4136,11 @@ http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" group-title="KIDS",Cartoonito Italy
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png" group-title="KIDS",Cartoonito Latin America
+http://45.228.234.30:16000/play/a00h/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png" group-title="KIDS",Discovery Kids Latin America
-http://181.224.200.5:2277/play/a00o/index.m3u8
+http://38.224.231.176:8000/play/a01j/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_junior.png" group-title="KIDS",Disney Junior Latin America
 http://190.60.32.178:8178/play/a0j0/index.m3u8
@@ -4227,7 +4224,7 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tooncast_southamerica.png" group-title="KIDS",Tooncast
-http://190.61.42.218:9000/play/a06i/index.m3u8
+http://45.228.234.30:16000/play/a019/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv2_kids.png" group-title="KIDS",TV2 Kids
 http://88.212.7.14/live/tv2_kids/index.m3u8

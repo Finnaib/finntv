@@ -278,9 +278,6 @@ https://jmp2.uk/stvp-AU1700010CS
 #EXTINF:-1 tvg-chno="3217" tvg-id="AUBD800008AW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD800008AW_20260812T043816SQUARE.png" tvg-country="AU" group-title="Australia",[Kids] 3217. PBS Kids
 https://jmp2.uk/stvp-AUBD800008AW
 
-#EXTINF:-1 tvg-chno="3218" tvg-id="AU1800003XQ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1800003XQ_20260812T040625SQUARE.png" tvg-country="AU" group-title="Australia",[Kids] 3218. Car City Adventures
-https://jmp2.uk/stvp-AU1800003XQ
-
 #EXTINF:-1 tvg-chno="3219" tvg-id="AUBD41000072G" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD41000072G_20260812T044212SQUARE.png" tvg-country="AU" group-title="Australia",[Kids] 3219. Sonic the Hedgehog
 https://jmp2.uk/stvp-AUBD41000072G
 
@@ -703,6 +700,9 @@ https://jmp2.uk/stvp-AT1000001DC
 #EXTINF:-1 tvg-chno="2702" tvg-id="AT1100010IZ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1100010IZ_20260528T052635SQUARE.png" tvg-country="AT" group-title="Austria",[Dokus & Wissen] 2702. ARD Plus Zoo
 https://jmp2.uk/stvp-AT1100010IZ
 
+#EXTINF:-1 tvg-chno="3014" tvg-id="AT16000037C" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT16000037C_20261208T055833.png" tvg-country="AT" group-title="Austria",[Educational] 3014. Talk?Now!
+https://jmp2.uk/stvp-AT16000037C
+
 #EXTINF:-1 tvg-chno="24" tvg-id="ATBD3700001EH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD3700001EH_20261110T042655SQUARE.png" tvg-country="AT" group-title="Austria",[Entertainment] 24. X-MAS Mix
 https://jmp2.uk/stvp-ATBD3700001EH
 
@@ -904,9 +904,6 @@ https://jmp2.uk/stvp-AT3600001W4
 #EXTINF:-1 tvg-chno="72" tvg-id="AT400001GG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT400001GG_20250107T022142SQUARE.png" tvg-country="AT" group-title="Austria",[Kids] 72. LooLoo Kids
 https://jmp2.uk/stvp-AT400001GG
 
-#EXTINF:-1 tvg-chno="73" tvg-id="AT1900003VW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1900003VW_20250107T022043SQUARE.png" tvg-country="AT" group-title="Austria",[Kids] 73. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-AT1900003VW
-
 #EXTINF:-1 tvg-chno="75" tvg-id="ATAJ700005T3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ700005T3_20250107T021905SQUARE.png" tvg-country="AT" group-title="Austria",[Kids] 75. SpongeBob Schwammkopf
 https://jmp2.uk/stvp-ATAJ700005T3
 
@@ -1053,9 +1050,6 @@ https://jmp2.uk/stvp-AT49000019H
 
 #EXTINF:-1 tvg-chno="2949" tvg-id="AT11000093N" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT11000093N_20261026T041539SQUARE.png" tvg-country="AT" group-title="Austria",[Serien] 2949. ARD Plus Sturm der Liebe
 https://jmp2.uk/stvp-AT11000093N
-
-#EXTINF:-1 tvg-chno="3014" tvg-id="AT16000037C" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AT16000037C_20261208T055833.png" tvg-country="AT" group-title="Austria",[Talk] 3014. Talk?Now!
-https://jmp2.uk/stvp-AT16000037C
 
 
 ################################################################################
@@ -1256,9 +1250,6 @@ https://jmp2.uk/stvp-BEBD900001AH
 
 #EXTINF:-1 tvg-chno="3365" tvg-id="BEBD410000296" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD410000296_20250114T115629SQUARE.png" tvg-country="BE" group-title="Belgium",[Jeunesse] 3365. Moji TV
 https://jmp2.uk/stvp-BEBD410000296
-
-#EXTINF:-1 tvg-chno="3366" tvg-id="BE2000003AV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000003AV_20250114T115609SQUARE.png" tvg-country="BE" group-title="Belgium",[Jeunesse] 3366. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-BE2000003AV
 
 #EXTINF:-1 tvg-chno="3317" tvg-id="BEBB7000096R" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBB7000096R_20250114T115511SQUARE.png" tvg-country="BE" group-title="Belgium",[Musique et ambiance] 3317. Qwest TV
 https://jmp2.uk/stvp-BEBB7000096R
@@ -2000,9 +1991,6 @@ https://jmp2.uk/stvp-BRBD1100008DC
 #EXTINF:-1 tvg-chno="3465" tvg-id="BR30000438" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30000438_20260128T010319SQUARE.png" tvg-country="BR" group-title="Brazil",[Cultura Pop] 3465. DiaTV
 https://jmp2.uk/stvp-BR30000438
 
-#EXTINF:-1 tvg-chno="3466" tvg-id="BR49000016S" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR49000016S_20260422T010008SQUARE.png" tvg-country="BR" group-title="Brazil",[Cultura Pop] 3466. Link TV
-https://jmp2.uk/stvp-BR49000016S
-
 #EXTINF:-1 tvg-chno="3467" tvg-id="BR300023AN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300023AN_20260610T005137SQUARE.png" tvg-country="BR" group-title="Brazil",[Cultura Pop] 3467. Caras+
 https://jmp2.uk/stvp-BR300023AN
 
@@ -2011,6 +1999,9 @@ https://jmp2.uk/stvp-BR1200032SW
 
 #EXTINF:-1 tvg-chno="3469" tvg-id="BR1400001GC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR1400001GC_20260128T010203SQUARE.png" tvg-country="BR" group-title="Brazil",[Cultura Pop] 3469. TV Flow
 https://jmp2.uk/stvp-BR1400001GC
+
+#EXTINF:-1 tvg-chno="3426" tvg-id="BR4400003J1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4400003J1_20261201T052408.png" tvg-country="BR" group-title="Brazil",[Documentary] 3426. Space Live
+https://jmp2.uk/stvp-BR4400003J1
 
 #EXTINF:-1 tvg-chno="3430" tvg-id="BR30005210" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30005210_20260610T005144SQUARE.png" tvg-country="BR" group-title="Brazil",[Documentários] 3430. Assombrações
 https://jmp2.uk/stvp-BR30005210
@@ -2029,9 +2020,6 @@ https://jmp2.uk/stvp-BR300015NQ
 
 #EXTINF:-1 tvg-chno="3441" tvg-id="BR260000251" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR260000251_20261208T044736.png" tvg-country="BR" group-title="Brazil",[Drama] 3441. Sony One Emoções
 https://jmp2.uk/stvp-BR260000251
-
-#EXTINF:-1 tvg-chno="3426" tvg-id="BR4400003J1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4400003J1_20261201T052408.png" tvg-country="BR" group-title="Brazil",[Entertainment] 3426. Space Live
-https://jmp2.uk/stvp-BR4400003J1
 
 #EXTINF:-1 tvg-chno="3420" tvg-id="BRBC2200008YG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC2200008YG_20260422T005844SQUARE.png" tvg-country="BR" group-title="Brazil",[Estilo de Vida] 3420. Receitas Fast
 https://jmp2.uk/stvp-BRBC2200008YG
@@ -2185,9 +2173,6 @@ https://jmp2.uk/stvp-BRBD1700017GB
 
 #EXTINF:-1 tvg-chno="3519" tvg-id="BRBD11000070N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBD11000070N_20260915T034027SQUARE.png" tvg-country="BR" group-title="Brazil",[Infantil] 3519. BABY SHARK TV
 https://jmp2.uk/stvp-BRBD11000070N
-
-#EXTINF:-1 tvg-chno="3520" tvg-id="BR300002RF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300002RF_20260128T005717SQUARE.png" tvg-country="BR" group-title="Brazil",[Infantil] 3520. Car City Adventures
-https://jmp2.uk/stvp-BR300002RF
 
 #EXTINF:-1 tvg-chno="3521" tvg-id="BR3000294T" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3000294T_20260128T005738SQUARE.png" tvg-country="BR" group-title="Brazil",[Infantil] 3521. Moranguinho
 https://jmp2.uk/stvp-BR3000294T
@@ -2359,9 +2344,6 @@ https://jmp2.uk/stvp-BR2900004RB
 
 #EXTINF:-1 tvg-chno="3491" tvg-id="BR2900001B7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2900001B7_20260128T010354SQUARE.png" tvg-country="BR" group-title="Brazil",[Séries] 3491. O Homem que Veio do Céu
 https://jmp2.uk/stvp-BR2900001B7
-
-#EXTINF:-1 tvg-chno="3502" tvg-id="BR4700001PS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4700001PS_20261201T052336.png" tvg-country="BR" group-title="Brazil",[Travel] 3502. Christmas Vibes
-https://jmp2.uk/stvp-BR4700001PS
 
 
 ################################################################################
@@ -4293,9 +4275,6 @@ https://jmp2.uk/stvp-DK3600001FE
 #EXTINF:-1 tvg-chno="3680" tvg-id="DK1600001G2" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1600001G2_20250805T005117SQUARE.png" tvg-country="DK" group-title="Denmark",[Reality] 3680. World of Love Island
 https://jmp2.uk/stvp-DK1600001G2
 
-#EXTINF:-1 tvg-chno="3681" tvg-id="DK500003C6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK500003C6_20260505T035600SQUARE.png" tvg-country="DK" group-title="Denmark",[Reality] 3681. Project Runway
-https://jmp2.uk/stvp-DK500003C6
-
 #EXTINF:-1 tvg-chno="3682" tvg-id="DK500002VH" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK500002VH_20260804T050952SQUARE.png" tvg-country="DK" group-title="Denmark",[Reality] 3682. Escape to the Country
 https://jmp2.uk/stvp-DK500002VH
 
@@ -5315,9 +5294,6 @@ https://jmp2.uk/stvp-FIBD1400003AR
 
 #EXTINF:-1 tvg-chno="3827" tvg-id="FI1600001ZD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1600001ZD_20251125T101502SQUARE.png" tvg-country="FI" group-title="Finland",[Reality] 3827. World of Love Island
 https://jmp2.uk/stvp-FI1600001ZD
-
-#EXTINF:-1 tvg-chno="3828" tvg-id="FI500003FI" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI500003FI_20250513T005511SQUARE.png" tvg-country="FI" group-title="Finland",[Reality] 3828. Project Runway
-https://jmp2.uk/stvp-FI500003FI
 
 #EXTINF:-1 tvg-chno="3759" tvg-id="FIBD31000038F" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD31000038F_20250304T015518SQUARE.png" tvg-country="FI" group-title="Finland",[TV Series] 3759. Zee One
 https://jmp2.uk/stvp-FIBD31000038F
@@ -6550,6 +6526,9 @@ https://jmp2.uk/stvp-DE1000003CQ
 #EXTINF:-1 tvg-chno="2713" tvg-id="DE1200008U3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200008U3_20261102T065953SQUARE.png" tvg-country="DE" group-title="Germany",[Dokus & Wissen] 2713. ARD Plus Zoo
 https://jmp2.uk/stvp-DE1200008U3
 
+#EXTINF:-1 tvg-chno="3018" tvg-id="DE16000089X" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE16000089X_20261208T060541.png" tvg-country="DE" group-title="Germany",[Educational] 3018. Talk?Now!
+https://jmp2.uk/stvp-DE16000089X
+
 #EXTINF:-1 tvg-chno="468" tvg-id="DEBD3700001YD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD3700001YD_20261110T043047SQUARE.png" tvg-country="DE" group-title="Germany",[Entertainment] 468. X-MAS Mix
 https://jmp2.uk/stvp-DEBD3700001YD
 
@@ -6766,9 +6745,6 @@ https://jmp2.uk/stvp-DE35000030P
 #EXTINF:-1 tvg-chno="525" tvg-id="DEBD4700001UN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD4700001UN_20250107T024337SQUARE.png" tvg-country="DE" group-title="Germany",[Kids] 525. LooLoo Kids
 https://jmp2.uk/stvp-DEBD4700001UN
 
-#EXTINF:-1 tvg-chno="526" tvg-id="DE2000004BG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2000004BG_20250107T024816SQUARE.png" tvg-country="DE" group-title="Germany",[Kids] 526. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-DE2000004BG
-
 #EXTINF:-1 tvg-chno="528" tvg-id="DE700001BN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE700001BN_20250805T005043SQUARE.png" tvg-country="DE" group-title="Germany",[Kids] 528. Pocoyo
 https://jmp2.uk/stvp-DE700001BN
 
@@ -6981,9 +6957,6 @@ https://jmp2.uk/stvp-DE49000017W
 
 #EXTINF:-1 tvg-chno="2954" tvg-id="DE1200007CE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200007CE_20261026T041926SQUARE.png" tvg-country="DE" group-title="Germany",[Serien] 2954. ARD Plus Sturm der Liebe
 https://jmp2.uk/stvp-DE1200007CE
-
-#EXTINF:-1 tvg-chno="3018" tvg-id="DE16000089X" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE16000089X_20261208T060541.png" tvg-country="DE" group-title="Germany",[Talk] 3018. Talk?Now!
-https://jmp2.uk/stvp-DE16000089X
 
 
 ################################################################################
@@ -7298,9 +7271,6 @@ https://jmp2.uk/stvp-IE2900001AO
 #EXTINF:-1 tvg-chno="3842" tvg-id="IE3100005R9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3100005R9_20250826T004925SQUARE.png" tvg-country="IE" group-title="Ireland",[Entertainment] 3842. Conan O'Brien TV
 https://jmp2.uk/stvp-IE3100005R9
 
-#EXTINF:-1 tvg-chno="3857" tvg-id="IE28000021O" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE28000021O_20261026T042558SQUARE.png" tvg-country="IE" group-title="Ireland",[Entertainment] 3857. Project Runway
-https://jmp2.uk/stvp-IE28000021O
-
 #EXTINF:-1 tvg-chno="3858" tvg-id="IE200009FU" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE200009FU_20260929T041814SQUARE.png" tvg-country="IE" group-title="Ireland",[Entertainment] 3858. America's Got Talent
 https://jmp2.uk/stvp-IE200009FU
 
@@ -7446,9 +7416,6 @@ https://jmp2.uk/stvp-IT3200005F4
 
 #EXTINF:-1 tvg-chno="1983" tvg-id="IT700007M3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT700007M3_20250408T021512SQUARE.png" tvg-country="IT" group-title="Italy",[Anime] 1983. Yu-Gi-Oh!
 https://jmp2.uk/stvp-IT700007M3
-
-#EXTINF:-1 tvg-chno="1177" tvg-id="IT2000002D1" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2000002D1_20241210T052846SQUARE.png" tvg-country="IT" group-title="Italy",[Bambini] 1177. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-IT2000002D1
 
 #EXTINF:-1 tvg-chno="1178" tvg-id="ITBC4700001E6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBC4700001E6_20241022T051716SQUARE.png" tvg-country="IT" group-title="Italy",[Bambini] 1178. duckTV
 https://jmp2.uk/stvp-ITBC4700001E6
@@ -8225,9 +8192,6 @@ https://jmp2.uk/stvp-MXBD1700010WD
 #EXTINF:-1 tvg-chno="4087" tvg-id="MX43000030G" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX43000030G_20261201T052630.png" tvg-country="MX" group-title="Mexico",[Entertainment] 4087. Jorge Ramos: Así Veo las Cosas
 https://jmp2.uk/stvp-MX43000030G
 
-#EXTINF:-1 tvg-chno="4089" tvg-id="MX47000026H" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX47000026H_20261201T052623.png" tvg-country="MX" group-title="Mexico",[Entertainment] 4089. Holiday Fireplace Vibes
-https://jmp2.uk/stvp-MX47000026H
-
 #EXTINF:-1 tvg-chno="4046" tvg-id="MX2800002B3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX2800002B3_20250910T005313SQUARE.png" tvg-country="MX" group-title="Mexico",[Entretenimiento] 4046. Canal Claro
 https://jmp2.uk/stvp-MX2800002B3
 
@@ -8320,9 +8284,6 @@ https://jmp2.uk/stvp-MXBD1300007AV
 
 #EXTINF:-1 tvg-chno="4094" tvg-id="MXBD1700017ZR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700017ZR_20260915T034226SQUARE.png" tvg-country="MX" group-title="Mexico",[Infantil] 4094. BABY SHARK TV
 https://jmp2.uk/stvp-MXBD1700017ZR
-
-#EXTINF:-1 tvg-chno="4095" tvg-id="MXBD3900013F4" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD3900013F4_20260128T011209SQUARE.png" tvg-country="MX" group-title="Mexico",[Infantil] 4095. Car City Adventures
-https://jmp2.uk/stvp-MXBD3900013F4
 
 #EXTINF:-1 tvg-chno="4096" tvg-id="MX300015JQ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX300015JQ_20260128T010848SQUARE.png" tvg-country="MX" group-title="Mexico",[Infantil] 4096. TAYO+
 https://jmp2.uk/stvp-MX300015JQ
@@ -8614,9 +8575,6 @@ https://jmp2.uk/stvp-MXBA49001049I
 
 #EXTINF:-1 tvg-chno="4116" tvg-id="MXBB2600001O9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBB2600001O9_20260128T011031SQUARE.png" tvg-country="MX" group-title="Mexico",[Televisión Abierta] 4116. Canal 6 Monterrey
 https://jmp2.uk/stvp-MXBB2600001O9
-
-#EXTINF:-1 tvg-chno="4088" tvg-id="MX470000172" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX470000172_20261201T052612.png" tvg-country="MX" group-title="Mexico",[Travel] 4088. Christmas Vibes
-https://jmp2.uk/stvp-MX470000172
 
 
 ################################################################################
@@ -9256,9 +9214,6 @@ https://jmp2.uk/stvp-NLBD700005LM
 #EXTINF:-1 tvg-chno="4204" tvg-id="NLBD1400001W6" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1400001W6_20261110T044356SQUARE.png" tvg-country="NL" group-title="Netherlands",[Entertainment] 4204. Homes Under the Hammer
 https://jmp2.uk/stvp-NLBD1400001W6
 
-#EXTINF:-1 tvg-chno="4205" tvg-id="NL500004O9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL500004O9_20260804T052539SQUARE.png" tvg-country="NL" group-title="Netherlands",[Entertainment] 4205. Project Runway
-https://jmp2.uk/stvp-NL500004O9
-
 #EXTINF:-1 tvg-chno="4206" tvg-id="NLBB160000996" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB160000996_20260407T040358SQUARE.png" tvg-country="NL" group-title="Netherlands",[Entertainment] 4206. Hell's Kitchen
 https://jmp2.uk/stvp-NLBB160000996
 
@@ -9399,9 +9354,6 @@ https://jmp2.uk/stvp-NL2100002P4
 
 #EXTINF:-1 tvg-chno="4254" tvg-id="NLBB4900003KU" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB4900003KU_20250114T081136SQUARE.png" tvg-country="NL" group-title="Netherlands",[Kids] 4254. MojiTV
 https://jmp2.uk/stvp-NLBB4900003KU
-
-#EXTINF:-1 tvg-chno="4255" tvg-id="NL2000002WC" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2000002WC_20250114T081903SQUARE.png" tvg-country="NL" group-title="Netherlands",[Kids] 4255. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-NL2000002WC
 
 #EXTINF:-1 tvg-chno="4256" tvg-id="NLBC47000050K" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC47000050K_20250114T081247SQUARE.png" tvg-country="NL" group-title="Netherlands",[Kids] 4256. duckTV
 https://jmp2.uk/stvp-NLBC47000050K
@@ -9863,9 +9815,6 @@ https://jmp2.uk/stvp-NZ170001129
 
 #EXTINF:-1 tvg-chno="4581" tvg-id="NZBD800004YH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD800004YH_20260812T031721SQUARE.png" tvg-country="NZ" group-title="New Zealand",[Kids] 4581. PBS Kids
 https://jmp2.uk/stvp-NZBD800004YH
-
-#EXTINF:-1 tvg-chno="4582" tvg-id="NZ16000045S" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ16000045S_20260812T031305SQUARE.png" tvg-country="NZ" group-title="New Zealand",[Kids] 4582. Car City Adventures
-https://jmp2.uk/stvp-NZ16000045S
 
 #EXTINF:-1 tvg-chno="4583" tvg-id="NZ10000059K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ10000059K_20260812T033916SQUARE.png" tvg-country="NZ" group-title="New Zealand",[Kids] 4583. Sonic the Hedgehog
 https://jmp2.uk/stvp-NZ10000059K
@@ -10591,9 +10540,6 @@ https://jmp2.uk/stvp-NO360000185
 
 #EXTINF:-1 tvg-chno="4451" tvg-id="NO1600004IN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO1600004IN_20260622T064443SQUARE.png" tvg-country="NO" group-title="Norway",[Reality] 4451. World of Love Island
 https://jmp2.uk/stvp-NO1600004IN
-
-#EXTINF:-1 tvg-chno="4452" tvg-id="NO500005JI" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500005JI_20260505T040211SQUARE.png" tvg-country="NO" group-title="Norway",[Reality] 4452. Project Runway
-https://jmp2.uk/stvp-NO500005JI
 
 #EXTINF:-1 tvg-chno="4453" tvg-id="NO500003L3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500003L3_20260707T053858SQUARE.png" tvg-country="NO" group-title="Norway",[Reality] 4453. Escape to the Country
 https://jmp2.uk/stvp-NO500003L3
@@ -14377,9 +14323,6 @@ https://jmp2.uk/stvp-SE2200023KV
 #EXTINF:-1 tvg-chno="4934" tvg-id="SE2200024EW" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2200024EW_20261026T043030SQUARE.png" tvg-country="SE" group-title="Sweden",[Barnprogram] 4934. Maya The Bee
 https://jmp2.uk/stvp-SE2200024EW
 
-#EXTINF:-1 tvg-chno="4941" tvg-id="SE2000003EM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2000003EM_20250415T021028SQUARE.png" tvg-country="SE" group-title="Sweden",[Barnprogram] 4941. CAR CITY ADVENTURES
-https://jmp2.uk/stvp-SE2000003EM
-
 #EXTINF:-1 tvg-chno="4942" tvg-id="SEBC4700006HA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC4700006HA_20250708T031821SQUARE.png" tvg-country="SE" group-title="Sweden",[Barnprogram] 4942. duckTV
 https://jmp2.uk/stvp-SEBC4700006HA
 
@@ -14700,9 +14643,6 @@ https://jmp2.uk/stvp-SE3600001QG
 
 #EXTINF:-1 tvg-chno="4995" tvg-id="SEBD19000021H" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD19000021H_20260901T055834SQUARE.png" tvg-country="SE" group-title="Sweden",[Reality] 4995. World of Love Island
 https://jmp2.uk/stvp-SEBD19000021H
-
-#EXTINF:-1 tvg-chno="4996" tvg-id="SE50000393" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE50000393_20260113T032702SQUARE.png" tvg-country="SE" group-title="Sweden",[Reality] 4996. Project Runway
-https://jmp2.uk/stvp-SE50000393
 
 #EXTINF:-1 tvg-chno="4892" tvg-id="SE21000017M" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE21000017M_20250808T153522SQUARE.png" tvg-country="SE" group-title="Sweden",[TV Series] 4892. Rookie Blue
 https://jmp2.uk/stvp-SE21000017M
@@ -15156,6 +15096,9 @@ https://jmp2.uk/stvp-CH1000001V1
 #EXTINF:-1 tvg-chno="2708" tvg-id="CH1100008WA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH1100008WA_20260528T053236SQUARE.png" tvg-country="CH" group-title="Switzerland",[Dokus & Wissen] 2708. ARD Plus Zoo
 https://jmp2.uk/stvp-CH1100008WA
 
+#EXTINF:-1 tvg-chno="3016" tvg-id="CH1600006QM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" tvg-country="CH" group-title="Switzerland",[Educational] 3016. Talk?Now!
+https://jmp2.uk/stvp-CH1600006QM
+
 #EXTINF:-1 tvg-chno="345" tvg-id="CHBD3700001XS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD3700001XS_20261110T042902SQUARE.png" tvg-country="CH" group-title="Switzerland",[Entertainment] 345. X-MAS Mix
 https://jmp2.uk/stvp-CHBD3700001XS
 
@@ -15548,9 +15491,6 @@ https://jmp2.uk/stvp-CH4900001Q7
 
 #EXTINF:-1 tvg-chno="2952" tvg-id="CH1100007FL" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH1100007FL_20261026T041735SQUARE.png" tvg-country="CH" group-title="Switzerland",[Serien] 2952. ARD Plus Sturm der Liebe
 https://jmp2.uk/stvp-CH1100007FL
-
-#EXTINF:-1 tvg-chno="3016" tvg-id="CH1600006QM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" tvg-country="CH" group-title="Switzerland",[Talk] 3016. Talk?Now!
-https://jmp2.uk/stvp-CH1600006QM
 
 
 ################################################################################
@@ -16530,9 +16470,6 @@ https://jmp2.uk/stvp-GB12000037Y
 #EXTINF:-1 tvg-chno="874" tvg-id="GBBD1100009M9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100009M9_20260317T034230SQUARE.png" tvg-country="GB" group-title="United Kingdom",[Reality] 874. So…Real
 https://jmp2.uk/stvp-GBBD1100009M9
 
-#EXTINF:-1 tvg-chno="997" tvg-id="GBBB4600001IK" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB4600001IK_20260915T043023SQUARE.png" tvg-country="GB" group-title="United Kingdom",[Reality] 997. Project Runway
-https://jmp2.uk/stvp-GBBB4600001IK
-
 #EXTINF:-1 tvg-chno="998" tvg-id="GBBC2300002GG" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC2300002GG_20261006T034108SQUARE.png" tvg-country="GB" group-title="United Kingdom",[Reality] 998. America's Got Talent
 https://jmp2.uk/stvp-GBBC2300002GG
 
@@ -16847,9 +16784,6 @@ https://jmp2.uk/stvp-US27000062U
 #EXTINF:-1 tvg-chno="2391" tvg-id="US15000032I" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US15000032I_20260421T141933SQUARE.png" tvg-country="US" group-title="United States",[Anime & Gaming] 2391. ANIME x HIDIVE
 https://jmp2.uk/stvp-US15000032I
 
-#EXTINF:-1 tvg-chno="2308" tvg-id="US3300005V2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300005V2_20260421T143403.png" tvg-country="US" group-title="United States",[Basketball] 2308. CHGO Sports
-https://jmp2.uk/stvp-US3300005V2
-
 #EXTINF:-1 tvg-chno="1501" tvg-id="US2900006IV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900006IV_20260727T081413SQUARE.png" tvg-country="US" group-title="United States",[Comedy] 1501. Hot Ones
 https://jmp2.uk/stvp-US2900006IV
 
@@ -16928,12 +16862,6 @@ https://jmp2.uk/stvp-US4100038R9
 #EXTINF:-1 tvg-chno="2590" tvg-id="US4700029QM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700029QM_20260421T143107SQUARE.png" tvg-country="US" group-title="United States",[Comedy] 2590. Gotham Comedy Live
 https://jmp2.uk/stvp-US4700029QM
 
-#EXTINF:-1 tvg-chno="5228" tvg-id="USBC3600016PW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png" tvg-country="US" group-title="United States",[Cooking] 5228. Very South Florida by WPBF
-https://jmp2.uk/stvp-USBC3600016PW
-
-#EXTINF:-1 tvg-chno="5302" tvg-id="USBC60000489" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC60000489_20261125T213822.png" tvg-country="US" group-title="United States",[Cooking] 5302. Very Kansas City by KMBC/KCWE
-https://jmp2.uk/stvp-USBC60000489
-
 #EXTINF:-1 tvg-chno="1519" tvg-id="USBC24000223S" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000223S_20261023T182409SQUARE.png" tvg-country="US" group-title="United States",[Crime] 1519. ION Mystery
 https://jmp2.uk/stvp-USBC24000223S
 
@@ -17000,9 +16928,6 @@ https://jmp2.uk/stvp-USBA34000049Z
 #EXTINF:-1 tvg-chno="1950" tvg-id="US37000036P" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png" tvg-country="US" group-title="United States",[Crime] 1950. TruBlu
 https://jmp2.uk/stvp-US37000036P
 
-#EXTINF:-1 tvg-chno="1960" tvg-id="USBD3300003ZH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3300003ZH_20260421T144200.png" tvg-country="US" group-title="United States",[Crime] 1960. 11ALIVE
-https://jmp2.uk/stvp-USBD3300003ZH
-
 #EXTINF:-1 tvg-chno="2123" tvg-id="US160000159" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US160000159_20261109T015518SQUARE.png" tvg-country="US" group-title="United States",[Crime] 2123. Live PD Presents
 https://jmp2.uk/stvp-US160000159
 
@@ -17014,9 +16939,6 @@ https://jmp2.uk/stvp-US35000201T
 
 #EXTINF:-1 tvg-chno="2392" tvg-id="US2600022YJ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600022YJ_20260421T133748SQUARE.png" tvg-country="US" group-title="United States",[Crime] 2392. BuzzFeed Unsolved
 https://jmp2.uk/stvp-US2600022YJ
-
-#EXTINF:-1 tvg-chno="2493" tvg-id="US1400004HN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1400004HN_20260421T144031.png" tvg-country="US" group-title="United States",[Crime] 2493. WCNC
-https://jmp2.uk/stvp-US1400004HN
 
 #EXTINF:-1 tvg-chno="2591" tvg-id="US2001109K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2001109K_20260421T133742SQUARE.png" tvg-country="US" group-title="United States",[Crime] 2591. Killer Mysteries
 https://jmp2.uk/stvp-US2001109K
@@ -17036,47 +16958,14 @@ https://jmp2.uk/stvp-US46000120T
 #EXTINF:-1 tvg-chno="2927" tvg-id="US2600027AI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600027AI_20261006T051031SQUARE.png" tvg-country="US" group-title="United States",[Crime] 2927. Silent Witness & New Tricks
 https://jmp2.uk/stvp-US2600027AI
 
-#EXTINF:-1 tvg-chno="5258" tvg-id="US1700006DM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700006DM_20260421T134025.png" tvg-country="US" group-title="United States",[Crime] 5258. First Coast News
-https://jmp2.uk/stvp-US1700006DM
-
-#EXTINF:-1 tvg-chno="5259" tvg-id="US1700007WX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700007WX_20261215T094745.png" tvg-country="US" group-title="United States",[Crime] 5259. 13 On Your Side
-https://jmp2.uk/stvp-US1700007WX
-
-#EXTINF:-1 tvg-chno="5262" tvg-id="US1700011Z3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700011Z3_20260421T134051.png" tvg-country="US" group-title="United States",[Crime] 5262. FOX61
-https://jmp2.uk/stvp-US1700011Z3
-
-#EXTINF:-1 tvg-chno="5263" tvg-id="US1700012IE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700012IE_20261215T094735.png" tvg-country="US" group-title="United States",[Crime] 5263. Fox43
-https://jmp2.uk/stvp-US1700012IE
-
-#EXTINF:-1 tvg-chno="5265" tvg-id="US17000141O" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000141O_20261215T094709.png" tvg-country="US" group-title="United States",[Crime] 5265. 13 News Now
-https://jmp2.uk/stvp-US17000141O
-
-#EXTINF:-1 tvg-chno="5275" tvg-id="US3300001TG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300001TG_20260421T143927.png" tvg-country="US" group-title="United States",[Crime] 5275. WFMY News 2
-https://jmp2.uk/stvp-US3300001TG
-
-#EXTINF:-1 tvg-chno="5276" tvg-id="US33000033N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US33000033N_20261125T213945.png" tvg-country="US" group-title="United States",[Crime] 5276. WNEP
-https://jmp2.uk/stvp-US33000033N
-
-#EXTINF:-1 tvg-chno="5283" tvg-id="US3900002Q7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3900002Q7_20260421T143914.png" tvg-country="US" group-title="United States",[Crime] 5283. 10TV
-https://jmp2.uk/stvp-US3900002Q7
-
-#EXTINF:-1 tvg-chno="5339" tvg-id="USBC3600018E1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600018E1_20260727T081004.png" tvg-country="US" group-title="United States",[Crime] 5339. Very Pittsburgh by WTAE
-https://jmp2.uk/stvp-USBC3600018E1
-
 #EXTINF:-1 tvg-chno="5359" tvg-id="USBD4200001LI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200001LI_20241112T001628.png" tvg-country="US" group-title="United States",[Crime] 5359. WUSA 9
 https://jmp2.uk/stvp-USBD4200001LI
 
-#EXTINF:-1 tvg-chno="5363" tvg-id="USBD4200005LE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200005LE_20260421T144204.png" tvg-country="US" group-title="United States",[Crime] 5363. 10 TAMPA BAY
-https://jmp2.uk/stvp-USBD4200005LE
-
-#EXTINF:-1 tvg-chno="5367" tvg-id="USBD420001406" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD420001406_20260421T143842.png" tvg-country="US" group-title="United States",[Crime] 5367. 13 WTHR
-https://jmp2.uk/stvp-USBD420001406
+#EXTINF:-1 tvg-chno="5228" tvg-id="USBC3600016PW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png" tvg-country="US" group-title="United States",[Documentary] 5228. Very South Florida by WPBF
+https://jmp2.uk/stvp-USBC3600016PW
 
 #EXTINF:-1 tvg-chno="5306" tvg-id="USBC600008HZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600008HZ_20261125T214031.png" tvg-country="US" group-title="United States",[Documentary] 5306. Very Pennsylvania by WGAL
 https://jmp2.uk/stvp-USBC600008HZ
-
-#EXTINF:-1 tvg-chno="5365" tvg-id="USBD42000100A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000100A_20260421T144053.png" tvg-country="US" group-title="United States",[Documentary] 5365. KHOU 11
-https://jmp2.uk/stvp-USBD42000100A
 
 #EXTINF:-1 tvg-chno="1726" tvg-id="USBD2700019N0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700019N0_20260421T144210.png" tvg-country="US" group-title="United States",[Drama] 1726. FOX LOCAL San Francisco
 https://jmp2.uk/stvp-USBD2700019N0
@@ -17177,23 +17066,20 @@ https://jmp2.uk/stvp-USBC1500013VJ
 #EXTINF:-1 tvg-chno="5226" tvg-id="USBC2100001V8" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC2100001V8_20260421T144315.png" tvg-country="US" group-title="United States",[Entertainment] 5226. WN Cleveland
 https://jmp2.uk/stvp-USBC2100001V8
 
+#EXTINF:-1 tvg-chno="5227" tvg-id="USBC21000187L" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000187L_20261125T213646.png" tvg-country="US" group-title="United States",[Entertainment] 5227. Very Maine by WMTW
+https://jmp2.uk/stvp-USBC21000187L
+
 #EXTINF:-1 tvg-chno="5229" tvg-id="USBC4400021Q3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400021Q3_20260421T142236.png" tvg-country="US" group-title="United States",[Entertainment] 5229. Telemundo Noreste
 https://jmp2.uk/stvp-USBC4400021Q3
 
-#EXTINF:-1 tvg-chno="5301" tvg-id="USBC600003ZY" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600003ZY_20261125T214022.png" tvg-country="US" group-title="United States",[Entertainment] 5301. Very Baltimore by WBAL-TV
-https://jmp2.uk/stvp-USBC600003ZY
+#EXTINF:-1 tvg-chno="5307" tvg-id="USBC6000095O" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000095O_20261125T214026.png" tvg-country="US" group-title="United States",[Entertainment] 5307. Very Carolina by WXII
+https://jmp2.uk/stvp-USBC6000095O
 
 #EXTINF:-1 tvg-chno="5338" tvg-id="USBC3600017DT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600017DT_20260727T081010.png" tvg-country="US" group-title="United States",[Entertainment] 5338. Very Orlando by WESH 2
 https://jmp2.uk/stvp-USBC3600017DT
 
-#EXTINF:-1 tvg-chno="5346" tvg-id="USBC4400019I1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400019I1_20260421T142239.png" tvg-country="US" group-title="United States",[Entertainment] 5346. Telemundo Florida
-https://jmp2.uk/stvp-USBC4400019I1
-
-#EXTINF:-1 tvg-chno="5354" tvg-id="USBD2500014ON" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2500014ON_20261125T213719.png" tvg-country="US" group-title="United States",[Entertainment] 5354. ABC11 North Carolina
-https://jmp2.uk/stvp-USBD2500014ON
-
-#EXTINF:-1 tvg-chno="5202" tvg-id="US3300007XN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300007XN_20260421T143357.png" tvg-country="US" group-title="United States",[Football] 5202. DNVR Sports
-https://jmp2.uk/stvp-US3300007XN
+#EXTINF:-1 tvg-chno="5339" tvg-id="USBC3600018E1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600018E1_20260727T081004.png" tvg-country="US" group-title="United States",[Entertainment] 5339. Very Pittsburgh by WTAE
+https://jmp2.uk/stvp-USBC3600018E1
 
 #EXTINF:-1 tvg-chno="1540" tvg-id="USBD700021WG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700021WG_20260609T035129SQUARE.png" tvg-country="US" group-title="United States",[Game Shows] 1540. BUZZR
 https://jmp2.uk/stvp-USBD700021WG
@@ -17224,9 +17110,6 @@ https://jmp2.uk/stvp-US490000330
 
 #EXTINF:-1 tvg-chno="2788" tvg-id="US1400019FA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1400019FA_20260922T055745SQUARE.png" tvg-country="US" group-title="United States",[Game Shows] 2788. Scrambled Up
 https://jmp2.uk/stvp-US1400019FA
-
-#EXTINF:-1 tvg-chno="5231" tvg-id="US3300006EC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300006EC_20260421T143400.png" tvg-country="US" group-title="United States",[Hockey] 5231. PHLY Sports
-https://jmp2.uk/stvp-US3300006EC
 
 #EXTINF:-1 tvg-chno="1545" tvg-id="USBC21000142T" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC21000142T_20260901T055821SQUARE.png" tvg-country="US" group-title="United States",[Home & Food] 1545. Home Refresh
 https://jmp2.uk/stvp-USBC21000142T
@@ -17572,15 +17455,6 @@ https://jmp2.uk/stvp-US4000069ML
 
 #EXTINF:-1 tvg-chno="2814" tvg-id="US19000247F" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US19000247F_20260707T035852SQUARE.png" tvg-country="US" group-title="United States",[Latino] 2814. Lifetime Cine Selecto
 https://jmp2.uk/stvp-US19000247F
-
-#EXTINF:-1 tvg-chno="5303" tvg-id="USBC600005A0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600005A0_20261125T214123.png" tvg-country="US" group-title="United States",[Lifestyle] 5303. Very Milwaukee by WISN 12
-https://jmp2.uk/stvp-USBC600005A0
-
-#EXTINF:-1 tvg-chno="5304" tvg-id="USBC600006OO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600006OO_20261125T214407.png" tvg-country="US" group-title="United States",[Lifestyle] 5304. Very Oklahoma by KOCO
-https://jmp2.uk/stvp-USBC600006OO
-
-#EXTINF:-1 tvg-chno="5307" tvg-id="USBC6000095O" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000095O_20261125T214026.png" tvg-country="US" group-title="United States",[Lifestyle] 5307. Very Carolina by WXII
-https://jmp2.uk/stvp-USBC6000095O
 
 #EXTINF:-1 tvg-chno="1638" tvg-id="US26000201N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US26000201N_20260616T032055SQUARE.png" tvg-country="US" group-title="United States",[Lifestyle & Pop Culture] 1638. Biography: The Icons
 https://jmp2.uk/stvp-US26000201N
@@ -17957,6 +17831,9 @@ https://jmp2.uk/stvp-US700006QS
 #EXTINF:-1 tvg-chno="1959" tvg-id="USBD45000015M" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD45000015M_20260421T144130.png" tvg-country="US" group-title="United States",[News] 1959. FOX LOCAL Atlanta
 https://jmp2.uk/stvp-USBD45000015M
 
+#EXTINF:-1 tvg-chno="1960" tvg-id="USBD3300003ZH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3300003ZH_20260421T144200.png" tvg-country="US" group-title="United States",[News] 1960. 11ALIVE
+https://jmp2.uk/stvp-USBD3300003ZH
+
 #EXTINF:-1 tvg-chno="1999" tvg-id="USBC15000058Z" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000058Z_20261125T213846.png" tvg-country="US" group-title="United States",[News] 1999. NBC Dallas Fort Worth News
 https://jmp2.uk/stvp-USBC15000058Z
 
@@ -17977,6 +17854,9 @@ https://jmp2.uk/stvp-USBD7000081I
 
 #EXTINF:-1 tvg-chno="2492" tvg-id="US700004OA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700004OA_20260421T143852.png" tvg-country="US" group-title="United States",[News] 2492. WBTV News
 https://jmp2.uk/stvp-US700004OA
+
+#EXTINF:-1 tvg-chno="2493" tvg-id="US1400004HN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1400004HN_20260421T144031.png" tvg-country="US" group-title="United States",[News] 2493. WCNC
+https://jmp2.uk/stvp-US1400004HN
 
 #EXTINF:-1 tvg-chno="5203" tvg-id="USBD250001581" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD250001581_20261125T214431.png" tvg-country="US" group-title="United States",[News] 5203. ABC30 Central CA
 https://jmp2.uk/stvp-USBD250001581
@@ -18059,14 +17939,29 @@ https://jmp2.uk/stvp-US1600010WN
 #EXTINF:-1 tvg-chno="5257" tvg-id="US1600012X9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1600012X9_20261125T214157.png" tvg-country="US" group-title="United States",[News] 5257. KERO 23 Bakersfield
 https://jmp2.uk/stvp-US1600012X9
 
+#EXTINF:-1 tvg-chno="5258" tvg-id="US1700006DM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700006DM_20260421T134025.png" tvg-country="US" group-title="United States",[News] 5258. First Coast News
+https://jmp2.uk/stvp-US1700006DM
+
+#EXTINF:-1 tvg-chno="5259" tvg-id="US1700007WX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700007WX_20261215T094745.png" tvg-country="US" group-title="United States",[News] 5259. 13 On Your Side
+https://jmp2.uk/stvp-US1700007WX
+
 #EXTINF:-1 tvg-chno="5260" tvg-id="US1700009YI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700009YI_20261215T094726.png" tvg-country="US" group-title="United States",[News] 5260. CBS8
 https://jmp2.uk/stvp-US1700009YI
 
 #EXTINF:-1 tvg-chno="5261" tvg-id="US1700010GT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700010GT_20261215T094717.png" tvg-country="US" group-title="United States",[News] 5261. KENS 5
 https://jmp2.uk/stvp-US1700010GT
 
+#EXTINF:-1 tvg-chno="5262" tvg-id="US1700011Z3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700011Z3_20260421T134051.png" tvg-country="US" group-title="United States",[News] 5262. FOX61
+https://jmp2.uk/stvp-US1700011Z3
+
+#EXTINF:-1 tvg-chno="5263" tvg-id="US1700012IE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700012IE_20261215T094735.png" tvg-country="US" group-title="United States",[News] 5263. Fox43
+https://jmp2.uk/stvp-US1700012IE
+
 #EXTINF:-1 tvg-chno="5264" tvg-id="US17000130I" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000130I_20260421T134100.png" tvg-country="US" group-title="United States",[News] 5264. KVUE
 https://jmp2.uk/stvp-US17000130I
+
+#EXTINF:-1 tvg-chno="5265" tvg-id="US17000141O" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000141O_20261215T094709.png" tvg-country="US" group-title="United States",[News] 5265. 13 News Now
+https://jmp2.uk/stvp-US17000141O
 
 #EXTINF:-1 tvg-chno="5266" tvg-id="US2400001L5" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US2400001L5_20260421T143959.png" tvg-country="US" group-title="United States",[News] 5266. KMPH News Fresno
 https://jmp2.uk/stvp-US2400001L5
@@ -18095,6 +17990,12 @@ https://jmp2.uk/stvp-US3200006RV
 #EXTINF:-1 tvg-chno="5274" tvg-id="US3200007XN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200007XN_20261125T214341.png" tvg-country="US" group-title="United States",[News] 5274. WTOV News Steubenville
 https://jmp2.uk/stvp-US3200007XN
 
+#EXTINF:-1 tvg-chno="5275" tvg-id="US3300001TG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300001TG_20260421T143927.png" tvg-country="US" group-title="United States",[News] 5275. WFMY News 2
+https://jmp2.uk/stvp-US3300001TG
+
+#EXTINF:-1 tvg-chno="5276" tvg-id="US33000033N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US33000033N_20261125T213945.png" tvg-country="US" group-title="United States",[News] 5276. WNEP
+https://jmp2.uk/stvp-US33000033N
+
 #EXTINF:-1 tvg-chno="5277" tvg-id="US380000137" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US380000137_20260421T134032.png" tvg-country="US" group-title="United States",[News] 5277. CBS 6 Richmond WTVR
 https://jmp2.uk/stvp-US380000137
 
@@ -18112,6 +18013,9 @@ https://jmp2.uk/stvp-US380000501
 
 #EXTINF:-1 tvg-chno="5282" tvg-id="US3800006HR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800006HR_20260421T143744.png" tvg-country="US" group-title="United States",[News] 5282. KTNV 13 Action News
 https://jmp2.uk/stvp-US3800006HR
+
+#EXTINF:-1 tvg-chno="5283" tvg-id="US3900002Q7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3900002Q7_20260421T143914.png" tvg-country="US" group-title="United States",[News] 5283. 10TV
+https://jmp2.uk/stvp-US3900002Q7
 
 #EXTINF:-1 tvg-chno="5284" tvg-id="US4000065HN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4000065HN_20261106T175019.png" tvg-country="US" group-title="United States",[News] 5284. N+ Univision 24/7 Los Angeles
 https://jmp2.uk/stvp-US4000065HN
@@ -18163,6 +18067,12 @@ https://jmp2.uk/stvp-USBC500010IP
 
 #EXTINF:-1 tvg-chno="5300" tvg-id="USBC600002A6" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600002A6_20260727T081047.png" tvg-country="US" group-title="United States",[News] 5300. Very Sacramento by KCRA
 https://jmp2.uk/stvp-USBC600002A6
+
+#EXTINF:-1 tvg-chno="5301" tvg-id="USBC600003ZY" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600003ZY_20261125T214022.png" tvg-country="US" group-title="United States",[News] 5301. Very Baltimore by WBAL-TV
+https://jmp2.uk/stvp-USBC600003ZY
+
+#EXTINF:-1 tvg-chno="5302" tvg-id="USBC60000489" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC60000489_20261125T213822.png" tvg-country="US" group-title="United States",[News] 5302. Very Kansas City by KMBC/KCWE
+https://jmp2.uk/stvp-USBC60000489
 
 #EXTINF:-1 tvg-chno="5305" tvg-id="USBC600007NW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600007NW_20261125T213734.png" tvg-country="US" group-title="United States",[News] 5305. Very New Mexico by KOAT
 https://jmp2.uk/stvp-USBC600007NW
@@ -18236,6 +18146,9 @@ https://jmp2.uk/stvp-USBC1500007HN
 #EXTINF:-1 tvg-chno="5330" tvg-id="USBC1500008Z8" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500008Z8_20261125T213744.png" tvg-country="US" group-title="United States",[News] 5330. WAVE News
 https://jmp2.uk/stvp-USBC1500008Z8
 
+#EXTINF:-1 tvg-chno="5331" tvg-id="USBC210001762" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC210001762_20261125T213919.png" tvg-country="US" group-title="United States",[News] 5331. Very Iowa by KCCI
+https://jmp2.uk/stvp-USBC210001762
+
 #EXTINF:-1 tvg-chno="5332" tvg-id="USBC21000192C" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000192C_20261125T214013.png" tvg-country="US" group-title="United States",[News] 5332. Hawaii News Now
 https://jmp2.uk/stvp-USBC21000192C
 
@@ -18272,6 +18185,9 @@ https://jmp2.uk/stvp-USBC39000078O
 #EXTINF:-1 tvg-chno="5345" tvg-id="USBC4400009WT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400009WT_20261125T213951.png" tvg-country="US" group-title="United States",[News] 5345. ABC13 Houston
 https://jmp2.uk/stvp-USBC4400009WT
 
+#EXTINF:-1 tvg-chno="5346" tvg-id="USBC4400019I1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400019I1_20260421T142239.png" tvg-country="US" group-title="United States",[News] 5346. Telemundo Florida
+https://jmp2.uk/stvp-USBC4400019I1
+
 #EXTINF:-1 tvg-chno="5347" tvg-id="USBD1200014PF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200014PF_20260421T144137.png" tvg-country="US" group-title="United States",[News] 5347. CBS News Boston
 https://jmp2.uk/stvp-USBD1200014PF
 
@@ -18292,6 +18208,9 @@ https://jmp2.uk/stvp-USBD1200031DR
 
 #EXTINF:-1 tvg-chno="5353" tvg-id="USBD1700013GB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1700013GB_20260421T143849.png" tvg-country="US" group-title="United States",[News] 5353. CBS News Colorado
 https://jmp2.uk/stvp-USBD1700013GB
+
+#EXTINF:-1 tvg-chno="5354" tvg-id="USBD2500014ON" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2500014ON_20261125T213719.png" tvg-country="US" group-title="United States",[News] 5354. ABC11 North Carolina
+https://jmp2.uk/stvp-USBD2500014ON
 
 #EXTINF:-1 tvg-chno="5355" tvg-id="USBD2500020ST" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2500020ST_20260421T144038.png" tvg-country="US" group-title="United States",[News] 5355. WPTV West Palm Beach
 https://jmp2.uk/stvp-USBD2500020ST
@@ -18314,8 +18233,20 @@ https://jmp2.uk/stvp-USBD4200003KA
 #EXTINF:-1 tvg-chno="5362" tvg-id="USBD4200004MV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200004MV_20260421T144157.png" tvg-country="US" group-title="United States",[News] 5362. KING 5
 https://jmp2.uk/stvp-USBD4200004MV
 
+#EXTINF:-1 tvg-chno="5363" tvg-id="USBD4200005LE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200005LE_20260421T144204.png" tvg-country="US" group-title="United States",[News] 5363. 10 TAMPA BAY
+https://jmp2.uk/stvp-USBD4200005LE
+
 #EXTINF:-1 tvg-chno="5364" tvg-id="USBD4200006QZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200006QZ_20250304T041409.png" tvg-country="US" group-title="United States",[News] 5364. 12NEWS
 https://jmp2.uk/stvp-USBD4200006QZ
+
+#EXTINF:-1 tvg-chno="5365" tvg-id="USBD42000100A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000100A_20260421T144053.png" tvg-country="US" group-title="United States",[News] 5365. KHOU 11
+https://jmp2.uk/stvp-USBD42000100A
+
+#EXTINF:-1 tvg-chno="5366" tvg-id="USBD4200013QY" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200013QY_20260421T144009.png" tvg-country="US" group-title="United States",[News] 5366. 5 On Your Side
+https://jmp2.uk/stvp-USBD4200013QY
+
+#EXTINF:-1 tvg-chno="5367" tvg-id="USBD420001406" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD420001406_20260421T143842.png" tvg-country="US" group-title="United States",[News] 5367. 13 WTHR
+https://jmp2.uk/stvp-USBD420001406
 
 #EXTINF:-1 tvg-chno="5368" tvg-id="USBD42000153D" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000153D_20260421T143952.png" tvg-country="US" group-title="United States",[News] 5368. KGW
 https://jmp2.uk/stvp-USBD42000153D
@@ -18409,6 +18340,9 @@ https://jmp2.uk/stvp-US1700030R0
 
 #EXTINF:-1 tvg-chno="5232" tvg-id="USAJ1600001J9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ1600001J9_20261104T180453SQUARE.png" tvg-country="US" group-title="United States",[News & Opinion] 5232. CBS News 24/7
 https://jmp2.uk/stvp-USAJ1600001J9
+
+#EXTINF:-1 tvg-chno="5303" tvg-id="USBC600005A0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600005A0_20261125T214123.png" tvg-country="US" group-title="United States",[Politics] 5303. Very Milwaukee by WISN 12
+https://jmp2.uk/stvp-USBC600005A0
 
 #EXTINF:-1 tvg-chno="1741" tvg-id="USBB52000246M" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000246M_20260721T032926SQUARE.png" tvg-country="US" group-title="United States",[Reality Competition] 1741. Deal Zone
 https://jmp2.uk/stvp-USBB52000246M
@@ -18664,9 +18598,6 @@ https://jmp2.uk/stvp-USBC32000177I
 
 #EXTINF:-1 tvg-chno="5394" tvg-id="USBC3200018Z2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200018Z2_20260421T144309.png" tvg-country="US" group-title="United States",[Weather] 5394. WN Salt Lake City
 https://jmp2.uk/stvp-USBC3200018Z2
-
-#EXTINF:-1 tvg-chno="5331" tvg-id="USBC210001762" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC210001762_20261125T213919.png" tvg-country="US" group-title="United States",[Western] 5331. Very Iowa by KCCI
-https://jmp2.uk/stvp-USBC210001762
 
 #EXTINF:-1 tvg-chno="1832" tvg-id="USBA300005MK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300005MK_20261016T175548SQUARE.png" tvg-country="US" group-title="United States",[Western & Classic TV] 1832. Classic Movie Westerns
 https://jmp2.uk/stvp-USBA300005MK
