@@ -62,6 +62,21 @@ https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:-1 tvg-id="La8Mediterraneo.es@SD" tvg-logo="https://tbsfibra.es/wp-content/uploads/2022/07/17-8-MEDITERRANEO.png" group-title="Spain",La 8 Mediterraneo (1080p)
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 
+#EXTINF:-1 tvg-id="RTVECocina.es@SD" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png" group-title="Spain",RTVE Cocina (1080p) [Geo-blocked]
+https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVELaModerna.es@SD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png" group-title="Spain",RTVE La Moderna (1080p) [Geo-blocked]
+https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVELaPromesa.es@SD" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png" group-title="Spain",RTVE La Promesa (1080p) [Geo-blocked]
+https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVESaberyGanar.es@SD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png" group-title="Spain",RTVE Saber y Ganar (1080p) [Geo-blocked]
+https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVESomosCine.es@SD" tvg-logo="https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png" group-title="Spain",RTVE Somos Cine (1080p) [Geo-blocked]
+https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SolMusica.es@SD" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="Spain",Sol Musica (720p)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 

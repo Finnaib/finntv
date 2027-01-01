@@ -789,14 +789,14 @@ https://radio.0472.org/?id=734
 # South Korea
 ################################################################################
 
-#EXTINF:-1 tvg-chno="3897" tvg-id="KR3800001FI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" tvg-country="KR" group-title="South Korea",[Comedy] 3897. 숏폼 드라마
-https://jmp2.uk/stvp-KR3800001FI
-
 #EXTINF:-1 tvg-chno="3012" tvg-id="KR4600014LF" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR4600014LF_20261208T045905.png" tvg-country="KR" group-title="South Korea",[Entertainment] 3012. Holiday Fireplace Vibes
 https://jmp2.uk/stvp-KR4600014LF
 
 #EXTINF:-1 tvg-chno="3013" tvg-id="KR4600013AW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR4600013AW_20261208T045853.png" tvg-country="KR" group-title="South Korea",[Entertainment] 3013. Christmas Vibes
 https://jmp2.uk/stvp-KR4600013AW
+
+#EXTINF:-1 tvg-chno="3897" tvg-id="KR3800001FI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png" tvg-country="KR" group-title="South Korea",[Romance] 3897. 숏폼 드라마
+https://jmp2.uk/stvp-KR3800001FI
 
 #EXTINF:-1 tvg-chno="1321" tvg-id="KRBD1400001ED" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD1400001ED_20260422T014054SQUARE.png" tvg-country="KR" group-title="South Korea",[뉴스] 1321. 연합뉴스TV
 https://jmp2.uk/stvp-KRBD1400001ED
